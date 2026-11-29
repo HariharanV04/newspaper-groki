@@ -24,14 +24,14 @@ Curated AI news, model releases, research, and developer tools — maintained as
 3. **Append** a short dated delta to the current month’s file under `archive/`.
 4. Do **not** create a new dated `.md` for every day.
 
-## Latest highlights (as of 2026-11-28)
+## Latest highlights (as of 2026-11-29)
 
-- **NVIDIA Nemotron-Labs-Image-30B-A3B** — Open autoregressive image model (30B/3B active), non-commercial. Strong on GenEval/LongTextBench.
-- **Sber GigaChat 4** — Open 708B MoE (41B active, MIT, 1M context) + smaller variant.
-- **inclusionAI Ling-3.2-air** — Open MIT multimodal MoE (124B/5.5B). On HF.
+- **Ant Group LingSante-3.1-flash** — Open MIT medical MoE (560B total / 25B active, 1M context). Strong on medical reasoning/agent benches (vendor-reported).
+- **prism-ml Ternary-Bonsai-2.5-27B** — Ternary GGUF (~6GB) of Qwen3.8-27B climbing to top 3 on HF trending; local agent-friendly.
 - **Inkling 2 Mini** (Thinking Machines) — Still #1 trending on HF. Open Apache looped MoE, massive GGUF downloads.
-- **prism-ml Ternary-Bonsai-2.5-27B** — Ternary GGUF (~6GB) of Qwen3.8-27B climbing trending; local agent-friendly.
-- **HF Papers**: Stable Gated DeltaNet-2 (recurrent stability) and OS-Omni (cross-platform computer-use agents) leading.
+- **Sber GigaChat 4** — Open 708B MoE (41B active, MIT, 1M context) + smaller variant.
+- **NVIDIA Nemotron-Labs-Image-30B-A3B** — Open autoregressive image model climbing trending.
+- **HF Papers**: Stable Gated DeltaNet-2 (recurrent stability) and OS-Omni (cross-platform computer-use agents) leading. Google Cogentic math papers.
 - **Free APIs / GPUs** — Kaggle (~30h/week), Modal ($30/mo), E2B ($100), HF ZeroGPU, Colab, Lightning, NVIDIA NIM, Groq, Gemini AI Studio, OpenRouter, Cloudflare. Fireworks free training until Nov 30.
 
 See [CURRENT.md](CURRENT.md) for the full snapshot.
