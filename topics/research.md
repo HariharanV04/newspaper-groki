@@ -2,9 +2,16 @@
 
 Living document of notable papers, findings, and directions. Entries are refined over time; new work is added at the top of relevant sections.
 
-**Last refined:** 2026-11-24
+**Last refined:** 2026-11-30
 
 ---
+
+## Agents, Context & Co-Evolution (Nov 29-30 focus)
+
+- **Model-Driven Context Management (NVIDIA, arXiv ~Nov 29)**: Agent harnesses usually compact context for the model. Alternative: model decides when/what to compact via context API in open NOOA harness. Compared on document research and ML engineering at 8K-512K budgets. Model-driven setup (model picks spans, writes summary, archives originals) yields higher accuracy, especially at tight budgets (GPT-6.1: 21%→56% on OfficeQA Pro v2 at 32K; Kimi gains with up to 41% fewer tokens). Not all models use the API effectively (e.g., some Claude variants call it rarely).
+- **CoEvoBench: Can LLMs Drive Recursive Co-Evolution of Agentic Systems?** (arXiv:2611.27116): LLMs as researchers co-evolving model + harness of a 9B target agent across 5 domains (SWE, terminal, AppWorld, etc.) in 24h budgets. GPT-6 Astra closed >4/5 of the gap to instruction-tuned + reference harness in first round. Others less. Co-evolution succeeded more on interaction tasks than long-horizon coding. Conclusion: strong first improvement possible, but current LLMs cannot yet reliably turn feedback from improved systems into the next iteration (stall after first gains; often train before testing utility; evaluate on training tasks).
+- **Parallel subagents cost/benefit (UIUC et al., ~Nov 25-29)**: On random coding/repo tasks in Codex, parallel subagents raise hidden-test pass rates by only 1-5 points at 2.6-3.8x cost. On hard tasks, most gains recoverable cheaper via single-agent prompts (e.g., "double-check" or probe reference) or fresh sessions. Highlights diminishing returns of naive parallelism.
+- Ongoing strong: OS-Omni (computer-using agents on long-horizon workflows across Windows/Ubuntu/macOS/iOS/Android/Web; best trail humans, large gaps on iOS/macOS); Stable Gated DeltaNet-2 (recurrent state stability via symmetric erasure + decay-regulated writing for long-context); dual-polarity agent memory (failures broaden coverage, successes sharpen execution; keep both + consolidate).
 
 ## Efficiency, Memory & Architectures
 
