@@ -2,7 +2,7 @@
 
 Living reference for free/low-cost GPUs, hosting, inference stacks, and developer tooling. Quotas and offerings change; update entries in place.
 
-**Last refined:** 2026-11-26
+**Last refined:** 2026-11-30
 
 ---
 
@@ -26,12 +26,14 @@ Living reference for free/low-cost GPUs, hosting, inference stacks, and develope
 | AMD Developer Cloud | $100 complimentary credit on Instinct MI300X | Approved developers via AI Developer Program |
 | IteraCompute / others | Free token routes (e.g. up to 30M tokens/month Auto on open models) | No card for some; rate limited |
 | NVIDIA Run:ai (open-sourced) | Full GPU orchestration (Apache 2.0) | Self-host; supply own K8s/GPUs |
-| Startup programs | Credit grants | Vary (e.g. Inference.net up to $10k, Hostkey GPU grants, Novita, Google/AWS/Microsoft, GMI Cloud, fal, Together AI, Baseten, etc.) |
+| Startup programs | Credit grants | Vary (e.g. Inference.net up to $10k, Hostkey GPU grants, Novita, Google/AWS/Microsoft, GMI Cloud, fal, Together AI, Baseten, etc.). Denvr AI, Runpod Growth, Modal for Startups, NVIDIA Inception, Vast.ai match open. |
 | RunPod / Vast.ai / Lambda / Nebius | Cheap spot / on-demand GPUs | H100 ~$3.8-4.5/hr typical; Shadeform marketplace from ~$2.73/hr H100 |
 | **Together AI Preemptible** | Same NVIDIA GPUs as on-demand at flat 50% rate | Interruptible; 5-min drain/SIGTERM for checkpoint; auto-refill; sub-hourly billing. For training/batch/sweeps. K8s/Slurm. |
 | Leafcloud (emerging) | Free Blackwell slices (waitlist) | 50h/month planned for RTX PRO 6000 slices |
 | SageMaker Studio Lab | Limited GPU hours | ~4h/day approved accounts |
 | ModelScope / Baidu AI Studio / Paperspace Gradient | Additional free quotas / public GPU notebooks | Check current daily/one-time limits |
+
+**Notes (Nov 30):** Fireworks AI free training of Muse Glimmer 30B (SFT/DPO/RL) ends Nov 30. New local routes: grant-ai EXL3 builds of Inkling 2 Mini fitting under 16GB with drafter.
 
 ## Hosting & Serving
 
@@ -40,8 +42,8 @@ Living reference for free/low-cost GPUs, hosting, inference stacks, and develope
 - **Claude Ship** (Anthropic, Nov 23): Suite of GitHub-integrated agents (Code Review, PR Steward, Claude Approvals) for automated routine PR review, patching, and approval based on repo policies.
 - **GLM-5.4**: Hosted in Z.ai Coding Plan / ZCode / Chat. API and weights after safety.
 - **ERNIE 5.5 Flash Preview**: Open Apache 2.0 on HF. Day-0 vLLM/SGLang plugin. FP8/FP4 options + speculative decoding.
-- **Inkling 2 Mini**: Open Apache 2.0 on HF (~20GB). Day-0 support in Transformers, vLLM, SGLang, Unsloth, llama.cpp, MLX, Ollama. Practical local on 32GB+ unified memory. Heavy GGUF activity. Still #1 trending.
-- **Ternary Bonsai 2.5 27B**: Open GGUF ternary (~5.9GB). llama.cpp / MLX. Optimized for agents.
+- **Inkling 2 Mini**: Open Apache 2.0 on HF (~20GB). Day-0 support in Transformers, vLLM, SGLang, Unsloth, llama.cpp, MLX, Ollama. Practical local on 32GB+ unified memory. Heavy GGUF activity. Still #1 trending. New EXL3/quant routes under 16GB. Variants (3D-Coder, RingLoop, Verre) emerging.
+- **Ternary Bonsai 2.5 27B**: Open GGUF ternary (~5.9GB). llama.cpp / MLX. Optimized for agents. High on HF trending.
 - **Ling / LingSante**: Open MIT weights on HF for multimodal and medical models.
 - **Hy-MT3 / SenseNova U1.6**: Open Apache translation and self-correcting image models on HF.
 - **Qwen4-Max** — Closed flagship. API on QwenCloud ($1.50/$4.50). Smaller open weights planned.
@@ -49,7 +51,7 @@ Living reference for free/low-cost GPUs, hosting, inference stacks, and develope
 - **MiniMax H3-Image** — Open weights on HF for native 4K T2I + multi-ref editing. ComfyUI native; quantized options emerging. Community license (regional exclusions). API also available.
 - **Unsloth Dynamic V3.1 GGUFs** — Highest-accuracy local builds for Qwen3.8-27B (and related) on 12GB+ RAM via llama.cpp / Unsloth Desktop. Improvements for Inkling decoding.
 - **Inkling 2 Small** — Open Apache 2.0 weights on HF (594B/17B MoE). Day-0 vLLM/SGLang/Unsloth support. API available.
-- **Claude Fable 5.2 / Mythos 5.2** — Closed frontier. API on Anthropic, AWS, Google Cloud, Microsoft Foundry. $8/$40. Mythos gated. Brushstroke image gen capability.
+- **Claude Fable 5.2 / Mythos 5.2** — Closed frontier. API on Anthropic, AWS, Google Cloud, Microsoft Foundry. $8/$40. Mythos gated. Brushstroke image gen capability. Note: claude-sonnet-4.5 retired from models list Nov 30.
 - **Gemini 4 Hydrogen / Carbon / Neon** — Closed. Hydrogen $1.50/$7.50 widely available incl. free AI Studio; Neon $3/$15; Carbon intro pricing ends Nov 30.
 - **Muse Ember** — Closed small agent model. API $0.10/$0.50.
 - **Kimi K3.1 Pro** — Open weights on HF (2.8T MoE, ~1.56TB). Serve with vLLM, SGLang, or TokenSpeed. Multi-node recommended; quantized options emerging. API also available. Dominating HF.
@@ -70,7 +72,7 @@ Living reference for free/low-cost GPUs, hosting, inference stacks, and develope
 - **Hugging Face Spaces + Hub + Inference** — models, ZeroGPU, demos.
 - **Diffusers + ComfyUI** — image/video pipelines (MiniMax-H3-Image native 4K, PAN 2, LTX-2.5, Kandinsky, Pika, SenseNova U1.6, etc.)
 - Voice agent SDKs; specialized scientific models.
-- Coding agents with free tiers: GitHub Copilot Free, Cline (open), Kilo Code, opencode, Claude Code, Cursor, Google Antigravity, OpenHands, etc. Rankings (Nov 2026): Claude Code top by usage/merge rates, followed by Codex, Copilot, Cursor.
+- Coding agents with free tiers: GitHub Copilot Free, Cline (open), Kilo Code, opencode, Claude Code, Cursor, Google Antigravity, OpenHands, etc. Rankings (Nov 2026): Claude Code top by usage/merge rates, followed by Codex, Copilot, Cursor. HungerG testing on OpenCode/Qoder.
 - Cloudflare Pages + Workers for free full-stack AI app hosting.
 - Ranked hosting platforms: Baseten (managed APIs, free plan, top ranked), BentoML, NVIDIA Triton Inference Server (open-source).
 - Tools like gpu-free-serve: Tunnel Colab/Kaggle free GPUs as local OpenAI-compatible endpoints via cloudflared/ngrok for editor integration.
@@ -85,7 +87,7 @@ Living reference for free/low-cost GPUs, hosting, inference stacks, and develope
 - **Agensh** — open decentralized multi-agent harness for scaling coding agent organizations (up to 1,024)
 - Local coding agents (Flint on laptop)
 - Local conversational agents / NPCs (Nemotron Bolt E4B)
-- Agent harnesses for Flash models and new teachers; self-hosted options for Mistral Large 4, Kimi K3.1 Pro, Inkling 2 Mini/Small, LongCat-2.5, Ling family, ERNIE, Bonsai
+- Agent harnesses for Flash models and new teachers; self-hosted options for Mistral Large 4, Kimi K3.1 Pro, Inkling 2 Mini/Small, LongCat-2.5, Ling family, ERNIE, Bonsai, Step 5 Preview
 - MCP, tool-calling, memory systems
 - On-device stacks (LFM3, Flint, Muse Glimmer, Bolt E4B, FreeToken for larger MoEs, Unsloth GGUFs, Inkling Mini, Ternary Bonsai)
 - TRL for post-training (v1.19 multi-teacher distillation, faster SFT); accelerator backends
@@ -101,8 +103,8 @@ Living reference for free/low-cost GPUs, hosting, inference stacks, and develope
 - Testing GLM-5.4 Loop Transformer for generalized coding (vision + code for creative/3D tasks) once API/weights available
 - Evaluating Qwen4-Max efficiency claims vs Gemini 4 Neon / Claude Fable 5.2 on long-horizon agentic and coding tasks
 - Experimenting with newly open LongCat-2.5 (MIT, large VRAM) for self-hosted multimodal agents
-- Running high-accuracy local Qwen3.8-27B, Inkling 2 Mini, and Ternary Bonsai via Unsloth/GGUF on consumer hardware
-- Experimenting with Inkling 2 Mini/Small, ERNIE 5.5 Flash, Ling-3.2-air, and continuing Kimi K3.1 Pro / Ripple-65B for self-hosted agentic coding
+- Running high-accuracy local Qwen3.8-27B, Inkling 2 Mini (incl. EXL3/sub-16GB), and Ternary Bonsai via Unsloth/GGUF on consumer hardware
+- Experimenting with Inkling 2 Mini/Small, ERNIE 5.5 Flash, Ling-3.2-air, Step 5 Preview / HungerG context, and continuing Kimi K3.1 Pro / Ripple-65B for self-hosted agentic coding
 - Authorized use of GPT-6 Cyber for defensive vulnerability research (restricted access); Mythos 5.2 for vetted programs
 - Experimenting with local coding agents (dsh-superagent, Cline, LoopForge, Claude Ship) and decision layers (Drex Max, joey-1) for efficient agent workflows
 - Running large MoEs locally via FreeToken on consumer hardware (GPU+CPU+RAM pooling)
