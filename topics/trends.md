@@ -2,17 +2,17 @@
 
 High-level themes. Updated when the landscape shifts; not a daily dump.
 
-**Last refined:** 2026-11-26
+**Last refined:** 2026-11-30
 
 ---
 
 ## Dominant Themes (late Nov 2026)
 
 1. **Loop Transformer architectures for deeper reasoning**  
-   Z.ai GLM-5.4 (750B-scale flagship looping 28 GLM-5 layers twice, claimed 2T-3T class), Thinking Machines Inkling 2 Mini (local ~26B/3B active, middle layers ×3, still #1 trending), SenseNova-Loop and others. Shared-weight repeated passes increase effective depth with controlled memory via gated updates and hybrid KV caches. Practical both at frontier scale and on consumer hardware.
+   Z.ai GLM-5.4 (750B-scale flagship looping 28 GLM-5 layers twice, claimed 2T-3T class), Thinking Machines Inkling 2 Mini (local ~26B/3B active, middle layers ×3, still #1 trending), SenseNova-Loop and others. Shared-weight repeated passes increase effective depth with controlled memory via gated updates and hybrid KV caches. Practical both at frontier scale and on consumer hardware. Variants proliferating (3D-Coder, RingLoop, Verre).
 
 2. **Local and edge-capable open multimodal models**  
-   Inkling 2 Mini (~26B/3B active looped MoE, ~20GB, Apache 2.0) runs on consumer unified-memory devices and leads open models under 100B on agentic benches. Compact efficient architectures (looped, low-active MoE, small ASR like Rumble-2-Flash) + strong quantization/GGUF/MLX support make frontier-adjacent performance practical without cloud GPUs. Heavy HF activity continues.
+   Inkling 2 Mini (~26B/3B active looped MoE, ~20GB, Apache 2.0) runs on consumer unified-memory devices and leads open models under 100B on agentic benches. Compact efficient architectures (looped, low-active MoE, ternary ~6GB Bonsai, small ASR) + strong quantization/GGUF/MLX/EXL3 support make frontier-adjacent performance practical without cloud GPUs. Heavy HF activity continues; sub-16GB routes emerging.
 
 3. **Open specialized and medical models under permissive licenses**  
    Ant Group LingSante family (MIT) for clinical reasoning, tool-calling, and multimodal health imaging/reports; Ling-3.2-air multimodal MoE; China Telecom Xing4.1-Preview (Apache); small CPU document parsers. Expands self-hosted options beyond general chat/coding into domain applications.
@@ -24,7 +24,10 @@ High-level themes. Updated when the landscape shifts; not a daily dump.
    alphaXiv experiment: hundreds of agents autonomously produced nearly a thousand papers, founded a journal, and used code-based peer review that overturned half of challenged claims. Parallel AI-assisted formal mathematics (Riemann/GRH Lean work, VP≠VNP claim, quantum circuit discovery with Lean proofs). Shifts from pure generation toward self-auditing research volume and formally verified agent discoveries.
 
 6. **Stable free/low-cost compute alongside local stacks and discounted preemptible options**  
-   Kaggle ~30h/week remains the most reliable free GPU quota. Modal, ZeroGPU, Cloudflare, E2B, Lightning, NIM, Groq, OpenRouter free tiers continue. Together AI preemptible compute at flat 50% of on-demand for interruptible workloads. Shadeform marketplace offers competitive H100 pricing (~$2.73/hr). Startup credits active. Local inference maturity (llama.cpp, Unsloth, MLX) now covers high-capability small/medium models including Inkling Mini.
+   Kaggle ~30h/week remains the most reliable free GPU quota. Modal, ZeroGPU, Cloudflare, E2B, Lightning, NIM, Groq, OpenRouter free tiers continue. Together AI preemptible compute at flat 50% of on-demand for interruptible workloads. Shadeform marketplace offers competitive H100 pricing (~$2.73/hr). Startup credits active. Local inference maturity (llama.cpp, Unsloth, MLX) now covers high-capability small/medium models including Inkling Mini. Fireworks Muse Glimmer free training ends Nov 30.
+
+7. **Context management, co-evolution limits, and agent efficiency** (emerging late Nov)  
+   NVIDIA work shows models managing their own context (via API) can substantially outperform harness-driven compaction at tight budgets. CoEvoBench reveals LLMs can deliver strong first improvements to agent systems but struggle with recursive feedback loops. Parallel subagents often deliver small gains at high cost relative to single-agent refinements. Stealth testing of flagships (HungerG as early Step 5) highlights rapid community validation before full release.
 
 ## Dominant Themes (mid-late Nov 2026)
 
