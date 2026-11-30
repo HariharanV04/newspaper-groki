@@ -2,9 +2,26 @@
 
 Living document. New entries go at the top. Older entries are refined or marked superseded rather than duplicated.
 
-**Last refined:** 2026-11-25
+**Last refined:** 2026-11-30
 
 ---
+
+## New / Stabilizing Infrastructure (Nov 29-30)
+
+### StepFun HungerG / Step 5 (claimed Nov 30, 2026)
+- **Type:** Stealth/early test version of Step 5 flagship (same sparse MoE architecture as Step 5 Preview: ~600B total / ~27B active, 1M context, multimodal in → text). Open weights for Preview previously released (FP8/BF16 on HF).
+- **Role:** Strong coding/agent performance; HungerG was free/testable on Qoder and OpenCode, ranked high in weekly calls, noted for speed, efficiency, and tool-use loops without heavy monologues.
+- **Status:** Officially claimed by StepFun on Nov 30 ("HungerG, step into the light. Step 5 is coming."). Preview open; full Step 5 imminent. Strong developer feedback. Check HF/StepFun for latest weights/API.
+
+### HF Official Benchmarks snapshot (Nov 30)
+- 65 official benchmarks, 1,589 entries. New finance_agent #1: deepseek-ai/DeepSeek-V4.1-Flash.
+- Top orgs by #1 spots: FINAL-Bench (11), moonshotai (6), zai-org (6).
+- Examples: Intern-S2-Preview-397B (MMLU-Pro), Darwin-180B-RSI (GPQA), Kimi-K3.1-Pro (HLE), Ornith-1.5-397B (SWE-Verified), Inkling-2-Small (SWE-Pro), Qwen3.8-2.4T-A95B, Seshat-agent-pro, OCRia-1.
+- Self-reported; evaluation settings differ. Useful for tracking relative movement.
+
+### Inkling ecosystem & local variants (ongoing, new Nov 29)
+- thinkingmachines/Inkling-2-Mini still #1 trending. New: ccore/Inkling-2-Mini-3D-Coder (interactive Three.js generation, token-efficient), webbrain-one/WebBrain-RingLoop-16B-A1.4B (looped on Ring-mini-2.0), moeru-ai/Verre-26B-A3B-Preview (post-trained on Inkling), quant/abliterated GGUFs, EXL3 builds fitting under 16GB.
+- Ternary-Bonsai-2.5-27B-GGUF remains high on trending (local ~6GB agent model).
 
 ## New / Stabilizing Infrastructure (Nov 24-25)
 
@@ -21,7 +38,7 @@ Living document. New entries go at the top. Older entries are refined or marked 
 ### PrismML Ternary Bonsai 2.5 27B (Nov 24, 2026)
 - **Type:** Open weights GGUF ternary-quantized (~5.9GB). Built on Qwen3.8-27B.
 - **Role:** Long-horizon agent runs with reduced overthinking/tokens. SWE-bench Verified gains reported.
-- **Status:** Available for llama.cpp (NVIDIA/Intel) and MLX (Mac). Local-friendly.
+- **Status:** Available for llama.cpp (NVIDIA/Intel) and MLX (Mac). Local-friendly. Still high on HF trending.
 
 ### Ant Group Ling-3.2-air (Nov 23-24, 2026)
 - **Type:** Open MIT multimodal MoE (124B total / 5.5B active), 1M context.
@@ -39,7 +56,7 @@ Living document. New entries go at the top. Older entries are refined or marked 
 - **Status:** Weights + LoRAs/FP8/GGUF/ComfyUI on HF.
 
 ### Other recent (Nov 24)
-- NVIDIA Nemotron-Labs-Image-30B-A3B: Open visual model on HF.
+- NVIDIA Nemotron-Labs-Image-30B-A3B: Open visual model on HF. Still trending.
 - Sand AI MAGI-2: 480B video gen (1080p + audio); open weights soon.
 - Cognition SWE-2.1: RL-trained coding model (free on Devin tiers).
 
@@ -57,7 +74,7 @@ Living document. New entries go at the top. Older entries are refined or marked 
 
 ### Other recent (Nov 22-23)
 - MemTensor MemT-1.0-Pro: Memory-native model (554B/59B on Nemotron base), open weights.
-- OCRia-nano-1 (LlamaIndex): Tiny 8.1M CPU document models (modified Open RAIL).
+- OCRia-nano-1 (LlamaIndex): Tiny 8.1M CPU document models (modified Open RAIL). Still relevant on trending.
 - Clover-35B-A3B-Preview: Diffusion LM (35B/3B), claimed strong SWE scores.
 - Upstage Solar Mini 4.5 Preview: 35B/3B MoE, 512K context.
 
@@ -66,7 +83,7 @@ Living document. New entries go at the top. Older entries are refined or marked 
 ### Thinking Machines Inkling 2 Mini (Nov 20, 2026)
 - **Type:** Open Apache 2.0 looped MoE multimodal (~26.4B total / 3.4B active; research varloop option). Text+image in, text out, 1M context. ~20GB checkpoint.
 - **Role:** High-capability local/edge model for agents, coding, chat, RAG. Leads open models <100B on several agent benches. Still #1 trending on HF.
-- **Status:** Weights on HF. Supports Transformers, llama.cpp, MLX, SGLang, Ollama. Available on Tinker. Designed for 32GB+ unified memory devices. Heavy GGUF activity.
+- **Status:** Weights on HF. Supports Transformers, llama.cpp, MLX, SGLang, Ollama. Available on Tinker. Designed for 32GB+ unified memory devices. Heavy GGUF activity. New derivatives and sub-16GB quant routes emerging.
 
 ### Tencent Hy4 full open weights (Nov 20, 2026)
 - **Type:** Natively multimodal MoE flagship (770B total / 49B active + vision). 1M context, vision + computer use.
