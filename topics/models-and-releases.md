@@ -2,9 +2,31 @@
 
 Living document. New entries go at the top. Older entries are refined or marked superseded rather than duplicated.
 
-**Last refined:** 2026-11-30
+**Last refined:** 2026-12-01
 
 ---
+
+## New / Stabilizing Infrastructure (Nov 30 - Dec 1)
+
+### Ai2 Olmicro (Nov 30, 2026)
+- **Type:** Fully open Apache 2.0 hybrid base language models (five sizes: 275M, 450M, 810M, 1.4B, 2.7B). 80% recurrent Gated DeltaNet layers + 20% full attention; no positional encodings; 64K context.
+- **Role:** Accessible testbed for modern language model research at modest compute. 2.7B matches SmolLM3 3B on OlmoBaseEval (56.5 vs 56.7) with less than half the training tokens (5.27T vs 11.2T). Strong post-training potential (RL doubles MATH-500 at small sizes).
+- **Status:** Weights, training data, code, evaluation results, and 1,707 intermediate checkpoints (with optimizer state) on HF (allenai/olmicro-*) and GitHub. First of Ai2's "Beyond the Model" series. Designed for transparency and reproducibility.
+
+### Hugging Face Fall 2026 State of Open Source (Nov 30)
+- Open models trail proprietary frontier by only a few months at roughly one-tenth the cost.
+- Qwen3.8-27B: fastest likes ever (13k+ first month, 18k+ in three). Majority of most-liked open models from Chinese labs (Qwen, Kimi, DeepSeek).
+- Coding/agents close (GLM-5.3/Kimi K3 ~69% DeepSWE vs Fable 5 70% at much lower cost). Science lags (Intelligence Index ~32 vs Claude Opus 5.5 58).
+- Hub >3M models; agent activity high. Western open strong (Inkling-2-Mini fastest Western debut). Nemotron 3.5 Lightning leads downloads.
+
+### HF Official Benchmarks snapshot (Nov 30)
+- 65 official benchmarks, 1,589 entries. New finance_agent #1: deepseek-ai/DeepSeek-V4.1-Flash.
+- Top orgs by #1 spots: FINAL-Bench (11), moonshotai (6), zai-org (6).
+- Examples: Intern-S2-Preview-397B (MMLU-Pro), Darwin-180B-RSI (GPQA), Kimi-K3.1-Pro (HLE), Ornith-1.5-397B (SWE-Verified), Inkling-2-Small (SWE-Pro), Qwen3.8-2.4T-A95B, Seshat-agent-pro, OCRia-1.
+- Self-reported; evaluation settings differ. Useful for tracking relative movement.
+
+### Inkling ecosystem & local variants (ongoing)
+- thinkingmachines/Inkling-2-Mini still #1 trending. Ternary-Bonsai-2.5-27B-GGUF remains high on trending (local ~6GB agent model). Heavy GGUF/quant/abliterated activity.
 
 ## New / Stabilizing Infrastructure (Nov 29-30)
 
@@ -12,12 +34,6 @@ Living document. New entries go at the top. Older entries are refined or marked 
 - **Type:** Stealth/early test version of Step 5 flagship (same sparse MoE architecture as Step 5 Preview: ~600B total / ~27B active, 1M context, multimodal in → text). Open weights for Preview previously released (FP8/BF16 on HF).
 - **Role:** Strong coding/agent performance; HungerG was free/testable on Qoder and OpenCode, ranked high in weekly calls, noted for speed, efficiency, and tool-use loops without heavy monologues.
 - **Status:** Officially claimed by StepFun on Nov 30 ("HungerG, step into the light. Step 5 is coming."). Preview open; full Step 5 imminent. Strong developer feedback. Check HF/StepFun for latest weights/API.
-
-### HF Official Benchmarks snapshot (Nov 30)
-- 65 official benchmarks, 1,589 entries. New finance_agent #1: deepseek-ai/DeepSeek-V4.1-Flash.
-- Top orgs by #1 spots: FINAL-Bench (11), moonshotai (6), zai-org (6).
-- Examples: Intern-S2-Preview-397B (MMLU-Pro), Darwin-180B-RSI (GPQA), Kimi-K3.1-Pro (HLE), Ornith-1.5-397B (SWE-Verified), Inkling-2-Small (SWE-Pro), Qwen3.8-2.4T-A95B, Seshat-agent-pro, OCRia-1.
-- Self-reported; evaluation settings differ. Useful for tracking relative movement.
 
 ### Inkling ecosystem & local variants (ongoing, new Nov 29)
 - thinkingmachines/Inkling-2-Mini still #1 trending. New: ccore/Inkling-2-Mini-3D-Coder (interactive Three.js generation, token-efficient), webbrain-one/WebBrain-RingLoop-16B-A1.4B (looped on Ring-mini-2.0), moeru-ai/Verre-26B-A3B-Preview (post-trained on Inkling), quant/abliterated GGUFs, EXL3 builds fitting under 16GB.
