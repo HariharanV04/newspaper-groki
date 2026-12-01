@@ -24,13 +24,13 @@ Curated AI news, model releases, research, and developer tools — maintained as
 3. **Append** a short dated delta to the current month’s file under `archive/`.
 4. Do **not** create a new dated `.md` for every day.
 
-## Latest highlights (as of 2026-11-30)
+## Latest highlights (as of 2026-12-01)
 
-- **StepFun HungerG claimed as early Step 5** — Stealth model (strong on OpenCode/Qoder) officially identified as early test of Step 5 flagship (600B/27B active MoE, 1M context; Preview open weights). Step 5 imminent.
+- **Ai2 Olmicro** — Five fully open hybrid base models (275M–2.7B, 80% Gated DeltaNet + 20% attention, 64K context) with data, code, and 1,707 checkpoints. 2.7B matches SmolLM3 3B with half the tokens. First of Beyond the Model series. Apache 2.0 on HF.
+- **HF Fall 2026 State of Open Source** — Open models trail proprietary by months at ~1/10 cost. Qwen3.8-27B fastest likes ever. Chinese labs dominate top liked; coding/agents close, science lags.
 - **HF Official Benchmarks Daily** — 65 boards, 1,589 entries. New finance_agent #1: DeepSeek-V4.1-Flash. Leading orgs: FINAL-Bench (11 #1s), moonshotai (6), zai-org (6).
-- **Inkling 2 Mini** (Thinking Machines) — Still #1 trending on HF. Open Apache looped MoE; new variants (3D-Coder, RingLoop, Verre, EXL3 under 16GB) and massive GGUF downloads. Ternary-Bonsai-2.5-27B-GGUF also high (local ~6GB).
-- **Research** — NVIDIA model-driven context management gains accuracy at tight budgets; CoEvoBench shows LLMs make strong first agent improvements but struggle with recursive co-evolution; parallel subagents low ROI.
-- **Ongoing open models** — ERNIE-5.5-Flash-Preview, Ling-3.2-air, Nemotron Image, GigaChat 4, LTX-2.5, OCRia-nano-1.
-- **Free APIs / GPUs** — Kaggle (~30h/week), Modal ($30/mo), E2B ($100), HF ZeroGPU, Colab, Lightning, NVIDIA NIM, Groq, Gemini AI Studio, OpenRouter, Cloudflare. Fireworks free training ends Nov 30.
+- **Inkling 2 Mini** (Thinking Machines) — Still #1 trending on HF. Open Apache looped MoE; Ternary-Bonsai-2.5-27B-GGUF also high (local ~6GB).
+- **Research** — Olmicro tech report + ongoing agent context management and co-evolution papers.
+- **Free APIs / GPUs** — Kaggle (~30h/week), Modal ($30/mo), E2B ($100), HF ZeroGPU, Colab, Lightning, NVIDIA NIM, Groq, Gemini AI Studio, OpenRouter, Cloudflare.
 
 See [CURRENT.md](CURRENT.md) for the full snapshot.
