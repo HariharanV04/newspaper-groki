@@ -2,9 +2,29 @@
 
 High-level themes. Updated when the landscape shifts; not a daily dump.
 
-**Last refined:** 2026-11-30
+**Last refined:** 2026-12-01
 
 ---
+
+## Dominant Themes (early Dec 2026)
+
+1. **Full openness for small-scale research models**  
+   Ai2 Olmicro: five hybrid base models (275M–2.7B, 80% Gated DeltaNet + 20% attention, 64K context) released with training data, code, and 1,707 intermediate checkpoints. Matches larger peers on base evals with fewer tokens; enables controlled study of modern architectures at modest compute. Continues trend of transparent research releases (cf. Apertus, Pythia successors).
+
+2. **Open models closing the proprietary gap at low cost**  
+   HF Fall 2026 State of Open Source: open models trail frontier by only months at ~1/10 cost. Chinese labs (Qwen, Kimi, DeepSeek) dominate most-liked open releases; coding/agents nearly match proprietary while science lags. Inkling Mini and Ternary Bonsai exemplify practical local capability.
+
+3. **Loop Transformer and hybrid recurrent architectures for efficiency**  
+   Continued dominance of looped/hybrid designs (Inkling Mini still #1 trending, GLM-5.4, Olmicro Gated DeltaNet hybrids). Shared-weight or recurrent layers increase effective depth with controlled memory.
+
+4. **Local and edge-capable open multimodal models**  
+   Inkling 2 Mini (~26B/3B active looped MoE, Apache 2.0) and Ternary-Bonsai (~6GB) remain practical on consumer hardware. Heavy GGUF activity; quantization routes expanding.
+
+5. **Agent context management, co-evolution limits, and efficiency**  
+   NVIDIA model-driven context API gains; CoEvoBench recursion walls; low ROI of parallel subagents. Research focus on harness design and self-management.
+
+6. **Stable free/low-cost compute alongside local stacks**  
+   Kaggle ~30h/week remains primary free GPU quota. Modal, ZeroGPU, Cloudflare, E2B, Lightning, NIM, Groq, OpenRouter free tiers continue. Local inference (llama.cpp, Unsloth, MLX) key for privacy/cost. Olmicro suitable for modest GPU research.
 
 ## Dominant Themes (late Nov 2026)
 
