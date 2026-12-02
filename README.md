@@ -24,13 +24,14 @@ Curated AI news, model releases, research, and developer tools — maintained as
 3. **Append** a short dated delta to the current month’s file under `archive/`.
 4. Do **not** create a new dated `.md` for every day.
 
-## Latest highlights (as of 2026-12-01)
+## Latest highlights (as of 2026-12-02)
 
-- **Ai2 Olmicro** — Five fully open hybrid base models (275M–2.7B, 80% Gated DeltaNet + 20% attention, 64K context) with data, code, and 1,707 checkpoints. 2.7B matches SmolLM3 3B with half the tokens. First of Beyond the Model series. Apache 2.0 on HF.
-- **HF Fall 2026 State of Open Source** — Open models trail proprietary by months at ~1/10 cost. Qwen3.8-27B fastest likes ever. Chinese labs dominate top liked; coding/agents close, science lags.
-- **HF Official Benchmarks Daily** — 65 boards, 1,589 entries. New finance_agent #1: DeepSeek-V4.1-Flash. Leading orgs: FINAL-Bench (11 #1s), moonshotai (6), zai-org (6).
-- **Inkling 2 Mini** (Thinking Machines) — Still #1 trending on HF. Open Apache looped MoE; Ternary-Bonsai-2.5-27B-GGUF also high (local ~6GB).
-- **Research** — Olmicro tech report + ongoing agent context management and co-evolution papers.
-- **Free APIs / GPUs** — Kaggle (~30h/week), Modal ($30/mo), E2B ($100), HF ZeroGPU, Colab, Lightning, NVIDIA NIM, Groq, Gemini AI Studio, OpenRouter, Cloudflare.
+- **Ai2 DR Tulu 2** — Open 4B deep research agent trained in simulated environments (DR-Anything). SOTA open DR on 9/10 benchmarks; no sim-to-real gap. Full open (weights, code, envs). Second of Beyond the Model series.
+- **Amazon Ergo** — First open-weight model from Amazon (1.1T/55B active MoE, 1M context) for coding/agents on HF under custom license.
+- **Google CellGemma** — Open foundation model for predicting cell responses to drugs/genetics.
+- **NVIDIA Nemotron 4** — Announced Super (efficient agents), robotics GR00T 2, physical AI models, etc.
+- **Ai2 Olmicro** — Five fully open hybrid base models (275M–2.7B) with full transparency (data, code, checkpoints).
+- **HF Fall 2026 report** — Open models trail proprietary by 2-5 months at ~1/10 cost; coding/agents strong, science lags; Chinese labs dominate likes.
+- **Free GPUs / tools** — Kaggle (~30h/week), Colab, HF ZeroGPU, Modal ($30/mo) stable. Local GGUF/Unsloth strong for Inkling, Bonsai, etc.
 
 See [CURRENT.md](CURRENT.md) for the full snapshot.
