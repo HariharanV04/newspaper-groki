@@ -2,9 +2,39 @@
 
 Living document. New entries go at the top. Older entries are refined or marked superseded rather than duplicated.
 
-**Last refined:** 2026-12-01
+**Last refined:** 2026-12-02
 
 ---
+
+## New / Stabilizing Infrastructure (Dec 1-2)
+
+### Ai2 DR Tulu 2 (Dec 1, 2026)
+- **Type:** Fully open deep research agent. DR-Tulu2-4B (4B params, no distillation, RL from Qwen3.5-4B). 128k context, up to 150 tool calls.
+- **Role:** SOTA among open DR agents on 9/10 benchmarks. +9.7 pts avg over Tongyi DeepResearch (+ summarizer) across web/finance/science. Beats larger Nemotron-based agent by >8 pts. Trained in simulated environments (DR-Anything: local docs + BM25) with no sim-to-real gap. Costs ~$17 vs thousands on live APIs.
+- **Status:** Weights, code, simulated environments, tech report fully released (HF/GitHub). Second of Ai2 Beyond the Model series. Full reproducibility for researchers.
+
+### Amazon Ergo (Dec 1, 2026)
+- **Type:** Open-weight MoE (1.1T total / 55B active), 1M context. Custom Amazon Ergo license (not standard OSS).
+- **Role:** Software engineering and long-running agent work. Positioned as best US open model at coding. ~$1/M input tokens on Bedrock.
+- **Status:** Weights on HF (MXFP4/MXFP8/BF16). First open-weight from Amazon Frontier Model Research team.
+
+### Google DeepMind CellGemma (Dec 1, 2026)
+- **Type:** Open foundation model for cellular biology.
+- **Role:** Predicts human cell responses to drugs, immune signals, genetic perturbations. Enables in-silico screening; applications in oncology (e.g., resistant tumors + CAR-T).
+- **Status:** Open weights released.
+
+### NVIDIA Nemotron 4 family (Dec 1, 2026)
+- **Type:** Open models. Nemotron 4 Super (efficient agentic, 5x faster tokens, early 2027). Domain models for finance, self-driving, healthcare. GR00T 2 (robotics world action on Cosmos). Alpamayo 2 Edge (physical AI). CodonFM 5B available now.
+- **Role:** Enterprise agents, robotics, physical AI, specialized domains. Highest efficiency in class claims for Super.
+- **Status:** Announced; some available on HF/OpenRouter now; others staged.
+
+### Mistral Clipstral (Dec 1, 2026)
+- **Type:** Open-weights multimodal embedding model.
+- **Status:** Released.
+
+### Other Dec 1
+- GLM-5.4 API live (Z.ai Loop Transformer).
+- HF Transformers Jinja2Shell patch (v5.22.2).
 
 ## New / Stabilizing Infrastructure (Nov 30 - Dec 1)
 
