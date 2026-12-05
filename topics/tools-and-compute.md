@@ -2,7 +2,7 @@
 
 Living reference for free/low-cost GPUs, hosting, inference stacks, and developer tooling. Quotas and offerings change; update entries in place.
 
-**Last refined:** 2026-11-30
+**Last refined:** 2026-12-05
 
 ---
 
@@ -12,7 +12,7 @@ Living reference for free/low-cost GPUs, hosting, inference stacks, and develope
 |----------|--------------|----------------|
 | Google Colab (free) | Hosted notebook, limited T4 (16GB) | Session limits (~12h); quota fluctuates; signed-out sees CPU/T4/v5e TPU |
 | Kaggle Notebooks | 2×T4, ~30h/week (sometimes higher) | Phone verification; sessions ≤12h GPU; best reliable free quota for experiments |
-| Hugging Face ZeroGPU | Shared RTX Pro 6000 Blackwell for Gradio Spaces | Short daily quota (5 min free); demo-oriented |
+| Hugging Face ZeroGPU | Shared RTX Pro 6000 Blackwell for Gradio Spaces | Short daily quota (~5 min free); demo-oriented. Free accounts can host limited ZeroGPU Spaces. PRO increases quota. |
 | NVIDIA NIM / build.nvidia.com | Free endpoints for many open models (Nemotron, DeepSeek-V4.1-Flash, GLM, Muse, Gemma, etc.) | OpenAI-compatible; NVIDIA Developer Program key (phone verification in supported countries). Rate limits vary. |
 | Groq free tier | Fast inference on supported models (gpt-oss, Qwen3.8-27B, etc.) | Rate limits (e.g. 30 RPM / 1k RPD for coding models); no card |
 | Google AI Studio / Gemini free | Flash/Hydrogen models (Gemini family + Omni), Gemma 4 | May train on prompts; usage per model; no card for free tier. Hydrogen available. |
@@ -33,7 +33,7 @@ Living reference for free/low-cost GPUs, hosting, inference stacks, and develope
 | SageMaker Studio Lab | Limited GPU hours | ~4h/day approved accounts |
 | ModelScope / Baidu AI Studio / Paperspace Gradient | Additional free quotas / public GPU notebooks | Check current daily/one-time limits |
 
-**Notes (Nov 30):** Fireworks AI free training of Muse Glimmer 30B (SFT/DPO/RL) ends Nov 30. New local routes: grant-ai EXL3 builds of Inkling 2 Mini fitting under 16GB with drafter.
+**Notes (Dec 5):** Free GPU landscape remains stable. Kaggle continues as the most reliable weekly quota for training/experiments. Hugging Face ZeroGPU on Blackwell is excellent for short high-VRAM demos. Day-0 local support (llama.cpp / Ollama / Unsloth / MLX) is strong for new open models including Qwen4-35B-A3B and Molmo 3.
 
 ## Hosting & Serving
 
@@ -42,7 +42,7 @@ Living reference for free/low-cost GPUs, hosting, inference stacks, and develope
 - **Claude Ship** (Anthropic, Nov 23): Suite of GitHub-integrated agents (Code Review, PR Steward, Claude Approvals) for automated routine PR review, patching, and approval based on repo policies.
 - **GLM-5.4**: Hosted in Z.ai Coding Plan / ZCode / Chat. API and weights after safety.
 - **ERNIE 5.5 Flash Preview**: Open Apache 2.0 on HF. Day-0 vLLM/SGLang plugin. FP8/FP4 options + speculative decoding.
-- **Inkling 2 Mini**: Open Apache 2.0 on HF (~20GB). Day-0 support in Transformers, vLLM, SGLang, Unsloth, llama.cpp, MLX, Ollama. Practical local on 32GB+ unified memory. Heavy GGUF activity. Still #1 trending. New EXL3/quant routes under 16GB. Variants (3D-Coder, RingLoop, Verre) emerging.
+- **Inkling 2 Mini**: Open Apache 2.0 on HF (~20GB). Day-0 support in Transformers, vLLM, SGLang, Unsloth, llama.cpp, MLX, Ollama. Practical local on 32GB+ unified memory. Heavy GGUF activity. Still high on trending. New EXL3/quant routes under 16GB. Variants (3D-Coder, RingLoop, Verre) emerging.
 - **Ternary Bonsai 2.5 27B**: Open GGUF ternary (~5.9GB). llama.cpp / MLX. Optimized for agents. High on HF trending.
 - **Ling / LingSante**: Open MIT weights on HF for multimodal and medical models.
 - **Hy-MT3 / SenseNova U1.6**: Open Apache translation and self-correcting image models on HF.
@@ -67,9 +67,9 @@ Living reference for free/low-cost GPUs, hosting, inference stacks, and develope
 - **LFM3 local stacks** — GGUF/MLX/ONNX/FP8 for LiquidAI LFM3 family; single-GPU fine-tune + edge inference (llama.cpp, MLX, vLLM, Transformers). High recent HF activity.
 - **DeepInfer** — DeepSeek production stack; high efficiency; dual hardware. NVFP4 variants for reduced download/size on Blackwell.
 - **FreeToken** — Apache-2.0 edge-native MoE serving engine. Pools GPU + CPU + system RAM for large models (DeepSeek Flash, Qwen, GLM) on gaming PCs/laptops. OpenAI/Anthropic-compatible APIs. Strong for models that don't fully fit in VRAM. Desktop app + CLI available.
-- **vLLM / SGLang / llama.cpp / TensorRT-LLM** — primary for large open MoEs and dense models. llama.cpp v1.0.0 adds API stability, FP8 KV, MoE expert cache. Day-0 support for new releases including Inkling 2 Mini/Small, ERNIE.
-- **Ollama / Unsloth / llama.cpp / MLX** — excellent for local small models and Dynamic V3.1 GGUFs (Qwen3.8-27B high accuracy on 12GB+). Inkling Mini and Ternary Bonsai practical.
-- **Hugging Face Spaces + Hub + Inference** — models, ZeroGPU, demos.
+- **vLLM / SGLang / llama.cpp / TensorRT-LLM** — primary for large open MoEs and dense models. llama.cpp v1.0.0 adds API stability, FP8 KV, MoE expert cache. Day-0 support for new releases including Inkling 2 Mini/Small, ERNIE, Qwen4, Molmo 3.
+- **Ollama / Unsloth / llama.cpp / MLX** — excellent for local small models and Dynamic V3.1 GGUFs (Qwen3.8-27B high accuracy on 12GB+). Inkling Mini, Ternary Bonsai, and new Qwen4-35B-A3B practical.
+- **Hugging Face Spaces + Hub + Inference** — models, ZeroGPU, demos. Native Transformers support for Molmo 3 and Qwen4.
 - **Diffusers + ComfyUI** — image/video pipelines (MiniMax-H3-Image native 4K, PAN 2, LTX-2.5, Kandinsky, Pika, SenseNova U1.6, etc.)
 - Voice agent SDKs; specialized scientific models.
 - Coding agents with free tiers: GitHub Copilot Free, Cline (open), Kilo Code, opencode, Claude Code, Cursor, Google Antigravity, OpenHands, etc. Rankings (Nov 2026): Claude Code top by usage/merge rates, followed by Codex, Copilot, Cursor. HungerG testing on OpenCode/Qoder.
@@ -87,9 +87,9 @@ Living reference for free/low-cost GPUs, hosting, inference stacks, and develope
 - **Agensh** — open decentralized multi-agent harness for scaling coding agent organizations (up to 1,024)
 - Local coding agents (Flint on laptop)
 - Local conversational agents / NPCs (Nemotron Bolt E4B)
-- Agent harnesses for Flash models and new teachers; self-hosted options for Mistral Large 4, Kimi K3.1 Pro, Inkling 2 Mini/Small, LongCat-2.5, Ling family, ERNIE, Bonsai, Step 5 Preview
+- Agent harnesses for Flash models and new teachers; self-hosted options for Mistral Large 4, Kimi K3.1 Pro, Inkling 2 Mini/Small, LongCat-2.5, Ling family, ERNIE, Bonsai, Step 5 Preview, Qwen4-35B-A3B, Molmo 3
 - MCP, tool-calling, memory systems
-- On-device stacks (LFM3, Flint, Muse Glimmer, Bolt E4B, FreeToken for larger MoEs, Unsloth GGUFs, Inkling Mini, Ternary Bonsai)
+- On-device stacks (LFM3, Flint, Muse Glimmer, Bolt E4B, FreeToken for larger MoEs, Unsloth GGUFs, Inkling Mini, Ternary Bonsai, VisionPsy2)
 - TRL for post-training (v1.19 multi-teacher distillation, faster SFT); accelerator backends
 - Microsoft TokenEconomizer: free tool cutting AI coding token costs by up to 31%
 - DeepMind agent demos and scientific automation
@@ -100,18 +100,19 @@ Living reference for free/low-cost GPUs, hosting, inference stacks, and develope
 
 ## Developer Focus Areas (current)
 
-- Testing GLM-5.4 Loop Transformer for generalized coding (vision + code for creative/3D tasks) once API/weights available
+- Testing new open models: Qwen4-35B-A3B (multimodal MoE, 1M context), Molmo 3 (3D VLM for robotics/spatial), MedGemma 2 (medical tool use)
+- Evaluating GLM-5.4 Loop Transformer for generalized coding (vision + code for creative/3D tasks) once API/weights available
 - Evaluating Qwen4-Max efficiency claims vs Gemini 4 Neon / Claude Fable 5.2 on long-horizon agentic and coding tasks
 - Experimenting with newly open LongCat-2.5 (MIT, large VRAM) for self-hosted multimodal agents
-- Running high-accuracy local Qwen3.8-27B, Inkling 2 Mini (incl. EXL3/sub-16GB), and Ternary Bonsai via Unsloth/GGUF on consumer hardware
+- Running high-accuracy local Qwen3.8-27B, Inkling 2 Mini (incl. EXL3/sub-16GB), Ternary Bonsai, and Qwen4-35B-A3B via Unsloth/GGUF on consumer hardware
 - Experimenting with Inkling 2 Mini/Small, ERNIE 5.5 Flash, Ling-3.2-air, Step 5 Preview / HungerG context, and continuing Kimi K3.1 Pro / Ripple-65B for self-hosted agentic coding
 - Authorized use of GPT-6 Cyber for defensive vulnerability research (restricted access); Mythos 5.2 for vetted programs
 - Experimenting with local coding agents (dsh-superagent, Cline, LoopForge, Claude Ship) and decision layers (Drex Max, joey-1) for efficient agent workflows
 - Running large MoEs locally via FreeToken on consumer hardware (GPU+CPU+RAM pooling)
-- Testing open video/image generation stacks (MiniMax H3-Image native 4K via ComfyUI/Diffusers, Pika H3 Flex, LTX-2.5, SenseNova U1.6, Fable brushstroke method, Gemini Omni API) and trending HF models (Inkling, idol, uncensored variants, Qwen, Arete)
+- Testing open video/image generation stacks (MiniMax H3-Image native 4K via ComfyUI/Diffusers, Pika H3 Flex, LTX-2.5, SenseNova U1.6, Fable brushstroke method, Gemini Omni API) and trending HF models (Qwen4, Inkling, idol, uncensored variants, Qwen, Arete)
 - Leveraging free tiers, NIM, Run:ai self-host, non-NVIDIA options; cost optimization with TokenEconomizer; Shadeform for cheap H100 access; Together AI preemptible for 50% savings on interruptible jobs
-- Scientific and public-sector agent tools; medical models (LingSante)
-- Robotics world-action models and formal verification agents
+- Scientific and public-sector agent tools; medical models (LingSante, MedGemma 2)
+- Robotics world-action models and formal verification agents (Molmo 3 relevant)
 - Evaluating Shirudo for agent-native runtime security on Linux
 - Testing Claude Code / Codex / Cursor rankings for real merge rates and agent workflows
 - Using TRL multi-teacher distillation for efficient post-training
