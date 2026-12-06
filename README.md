@@ -24,12 +24,12 @@ Curated AI news, model releases, research, and developer tools — maintained as
 3. **Append** a short dated delta to the current month’s file under `archive/`.
 4. Do **not** create a new dated `.md` for every day.
 
-## Latest highlights (as of 2026-12-05)
+## Latest highlights (as of 2026-12-06)
 
-- **Ai2 Molmo 3** — Open 4B/8B VLM with 3D perception, depth, surface normals, native segmentation, and 3D grounding. Weights + datasets + code. Native in Transformers 5.26.0. 98.2% LIBERO. Final major Beyond the Model release.
-- **Qwen4-35B-A3B** — First open-weight Qwen4 (multimodal MoE 35B total / ~3B active, 1M context, Apache 2.0). Day-1 inference support. Currently #1 on HF trending.
-- **Google MedGemma 2** — Open healthcare models (Gemma 4 base) with native medical tool calling.
-- **Salesforce SOV-Omni-1-Mini** and **Tether VisionPsy2** — Notable open speech and sub-1B edge VLM releases.
+- **Black Forest Labs FLUNG 8B** — Language flow model (variational flow matching) trained from scratch on ~1T open tokens. Parallel 128-token decoding, competitive with discrete diffusion, distillable for speedups. Weights on HF (CC BY-NC).
+- **Multiverse Computing Ash** — Compact VLA from π0.5 (~1.5B params) for edge robotics. Runs offline on 8GB Jetson; higher sim scores than original.
+- **Qwen4-35B-A3B** — Continues #1 on HF trending. Multimodal MoE (35B/~3B active, 1M context, Apache 2.0) with FP8/GGUF support.
+- **NASA BridgeRNA** — Open gene-expression foundation model on HF for spaceflight/cancer research.
 - **HF trending** — Led by Qwen4-35B-A3B, Amazon Ergo, baidu/Unlimited-SVG.
 - **Free GPUs / tools** — Kaggle (~30h/week), Colab, HF ZeroGPU (Blackwell), Modal ($30/mo) stable. Strong local support for new open models.
 
