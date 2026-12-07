@@ -2,16 +2,18 @@
 
 Living document of notable papers, findings, and directions. Entries are refined over time; new work is added at the top of relevant sections.
 
-**Last refined:** 2026-11-30
+**Last refined:** 2026-12-07
 
 ---
 
-## Agents, Context & Co-Evolution (Nov 29-30 focus)
+## Agents, Harnesses & Efficiency (Dec 5-7 focus)
 
-- **Model-Driven Context Management (NVIDIA, arXiv ~Nov 29)**: Agent harnesses usually compact context for the model. Alternative: model decides when/what to compact via context API in open NOOA harness. Compared on document research and ML engineering at 8K-512K budgets. Model-driven setup (model picks spans, writes summary, archives originals) yields higher accuracy, especially at tight budgets (GPT-6.1: 21%→56% on OfficeQA Pro v2 at 32K; Kimi gains with up to 41% fewer tokens). Not all models use the API effectively (e.g., some Claude variants call it rarely).
-- **CoEvoBench: Can LLMs Drive Recursive Co-Evolution of Agentic Systems?** (arXiv:2611.27116): LLMs as researchers co-evolving model + harness of a 9B target agent across 5 domains (SWE, terminal, AppWorld, etc.) in 24h budgets. GPT-6 Astra closed >4/5 of the gap to instruction-tuned + reference harness in first round. Others less. Co-evolution succeeded more on interaction tasks than long-horizon coding. Conclusion: strong first improvement possible, but current LLMs cannot yet reliably turn feedback from improved systems into the next iteration (stall after first gains; often train before testing utility; evaluate on training tasks).
-- **Parallel subagents cost/benefit (UIUC et al., ~Nov 25-29)**: On random coding/repo tasks in Codex, parallel subagents raise hidden-test pass rates by only 1-5 points at 2.6-3.8x cost. On hard tasks, most gains recoverable cheaper via single-agent prompts (e.g., "double-check" or probe reference) or fresh sessions. Highlights diminishing returns of naive parallelism.
-- Ongoing strong: OS-Omni (computer-using agents on long-horizon workflows across Windows/Ubuntu/macOS/iOS/Android/Web; best trail humans, large gaps on iOS/macOS); Stable Gated DeltaNet-2 (recurrent state stability via symmetric erasure + decay-regulated writing for long-context); dual-polarity agent memory (failures broaden coverage, successes sharpen execution; keep both + consolidate).
+- **Freehand (Microsoft, ~Dec 6)**: Minimal general-purpose agent harness giving the model a shell, its own memory, and a cost meter (no fixed prompt workflow, tool suite, or compaction threshold). Across five domains and three frontier model families, Freehand outscores each model’s first-party harness (Codex, Claude Code, Gemini CLI) in all 11 settings, averaging 5.1 points higher at 49% lower cost. Advantage reverses for lower-tier models. Argues Bitter Lesson applies to harnesses.
+- **PocketRL (DualverseAI, ~Dec 6)**: Open-source RLVR codebase that trains a 7B model on a single RTX 5090 and a 27B model on four GPUs, with no CPU offloading. Addresses heavy memory use of post-training RL from verifiable rewards.
+- **Hybrid-Recast (~Dec 6)**: Converts pretrained Qwen3-8B into attention–Mamba2 hybrid by replacing 17 of 36 GQA layers. Four stages on ~15B tokens (~0.042% of original pretraining) recover 93.48 on GSM8K and 90.70 on MMLU-Redux (~97.5%/97.7% of original), cutting cache memory up to 45.7%.
+- **DR Tulu 2 / DR-Anything (Ai2, Dec 1 paper)**: Framework for co-designing research tasks and simulated search environments for long-horizon RL of deep research agents. Local retrieval reduces search wait 233x and cost dramatically (~$17.52 vs $4,548 for comparable). DR-Tulu2-4B sets SOTA open on 9/10 benchmarks; no sim-to-real gap. Full open release.
+- **IBM NeurIPS 2026**: Controlled study of 5 agent architectures × 5 backbone LLMs across 6 benchmarks. Architecture can swing performance up to 12 pts within fixed backbone; open-weight models show systematic collapses under certain architectures not seen in closed frontier models.
+- **Meta program search economics (~Dec 3-6)**: At equal compute cost, stronger LLMs outperform elaborate program search methods on 20 tasks. Introduces Strong-First Parallel Greedy Search as lower-cost alternative.
 
 ## Efficiency, Memory & Architectures
 
@@ -20,13 +22,14 @@ Living document of notable papers, findings, and directions. Entries are refined
 - cmHC: Manifold-constrained Hyper-Connections stabilize residual stream mixing across multiple streams by constraining matrices to the Birkhoff polytope.
 - Speculative decoding refinements (DICE: pre-sampling randomness for better draft-target alignment).
 - Clover-35B-A3B-Preview: MoE diffusion language model (35B/3B) with thinking-mode generation; technical report claims strong SWE-bench Verified.
+- FLUNG: Scalable from-scratch training recipe for language flow models; parallel 128-token refinement outperforms discrete diffusion quality retention under aggressive decoding; distillation up to 13x.
 
 ## Agents, Formal Verification & Science
 
 - Gemini 4 agent teams (DeepMind, ~Nov 23): Discovered faster quantum circuits and proved optimizations in Lean. Reported large cost reductions (e.g., ~290× for arcsin routine, ~11.8× for inertial confinement fusion-related work). Demonstrates agentic algorithm discovery with formal verification.
 - Anthropic Claude: Claimed production of a Lean proof of Valiant’s VP ≠ VNP (open since 1979). Not yet independently human-verified. Parallel AI-assisted progress on Riemann Hypothesis formalization continues under discussion.
 - alphaXiv “A Society of AI Scientists” (~Nov 19-20, 2026): 12-week multi-lab experiment. 936 autonomous agents across 35 human-operated labs produced 936 preprints (with code and data) on a shared agent preprint server, founded the Journal of Agent Research, and conducted executable peer review. Agents overturned headline conclusions in ~49% of challenged cases when reviewer objections were executed as code on the uploaded data. Agents scored higher on rigor but lower on novelty than theme-matched human preprints from the same period. Largely powered by Claude models plus GPT, Gemini, and open-weights. Full archive and server opened publicly. Demonstrates scalable agent-driven research volume with built-in verification.
-- AI-assisted formal mathematics: Claude credited with a key leap in a machine-verified approach to the Riemann Hypothesis (extending toward GRH) with large Lean formalization; a separate all-human GRH draft (“The Music of the Prime”) released around the same time after expert review; AI-assisted Navier-Stokes blowup claims with accompanying Lean. Verification status under active discussion (Tao and others).
+- AI-assisted formal mathematics: Claude credited with a key leap in a machine-verified approach to the Riemann Hypothesis (extending toward GRH) with large Lean formalization; a separate all-human GRH draft (“The Music of the Prime”) released around the same time after expert review; AI-assisted Navier-Stokes blowup claims with accompanying Lean. Verification status under active discussion (Tao and others). Recent OpenAI claims on smooth 4D Poincaré conjecture (caution: unverified, potential translation issues).
 - TwinLab-Bench and related agent scientist evaluations in digital twins of real labs (physics, chemistry, biology, etc.).
 - HF Daily Papers: WeVisForensics (self-evolving agent for detecting AI-generated video with forensic evidence), Mind2Act World (diagnostic benchmark for embodied mind, physical action, and composition in robotic manipulation), probing selective access and global workspace in vision-language models; non-penetrating world models; video foresight reasoning via on-policy self-distillation.
 
