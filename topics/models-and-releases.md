@@ -2,16 +2,31 @@
 
 Living document. New entries go at the top. Older entries are refined or marked superseded rather than duplicated.
 
-**Last refined:** 2026-12-06
+**Last refined:** 2026-12-07
 
 ---
 
-## New / Stabilizing Infrastructure (Dec 4-6)
+## New / Stabilizing Infrastructure (Dec 6-7)
 
-### Black Forest Labs FLUNG 8B (Dec 4-5, 2026)
+### Black Forest Labs FLUNG 8B (Dec 4-6, 2026) — continued attention
 - **Type:** Language flow model (variational flow matching). First text model from the FLUX team. Trained from scratch on ~1T open-source tokens. 7.9B params (9.0B with embeddings). Qwen3 tokenizer.
-- **Role:** Non-autoregressive generation via parallel refinement of 128-token blocks (drafts as noise, refines in parallel). ~4.8 tokens/fwd default (up to 6.5 with early stop/32 steps). Competitive with open discrete diffusion on math, code, instruction following. Distillable for up to 13x speedup vs full model. Better parallel decoding quality retention than discrete diffusion at matched 1B scale.
-- **Status:** Weights on HF (black-forest-labs/flung-8b). CC BY-NC 4.0 (non-commercial research artifact). Paper on arXiv ("Towards Training Your Language Flow Model from Scratch"). Live Space demo available. Research-oriented; not for production.
+- **Role:** Non-autoregressive generation via parallel refinement of 128-token blocks (drafts as noise, refines in parallel). ~4.8 tokens/fwd default (up to 6.5 with early stop/32 steps). Competitive with open discrete diffusion on math, code, instruction following. Distillable for up to 13x speedup vs full model. Better parallel decoding quality retention than discrete diffusion at matched scale.
+- **Status:** Weights on HF (black-forest-labs/flung-8b). CC BY-NC 4.0 (non-commercial research artifact). Paper on arXiv ("Towards Training Your Language Flow Model from Scratch", 2612.06003). Live Space demo available. Research-oriented; not for production. Gaining discussion as viable alternative paradigm.
+
+### Ai2 DR Tulu 2 (Dec 1, ongoing)
+- **Type:** Fully open deep research agent. DR-Tulu2-4B (4B params, no distillation, RL from Qwen3.5-4B). 128k context, up to 150 tool calls. Built with DR-Anything for simulated environments.
+- **Role:** SOTA among open DR agents on 9/10 benchmarks. +9.7 pts avg over Tongyi DeepResearch (+ summarizer) across web/finance/science. Beats larger Nemotron-based agent by >8 pts. Within 0.9 of Qwen3.5-397B on average. Trained in simulated environments with no observed sim-to-real gap. Costs ~$17 vs thousands on live APIs.
+- **Status:** Weights, code, simulated environments, tech report fully released (HF/GitHub). Full reproducibility for researchers. Apache-friendly.
+
+### Qwen4-35B-A3B (Alibaba / Qwen, Dec 3-4, ongoing as of Dec 7)
+- **Type:** First open-weight model in the Qwen4 series. Native multimodal Mixture-of-Experts (35B total / ~3B active parameters per token), 1,048,576-token context. Supports text, image, and video inputs. Apache 2.0.
+- **Role:** Efficient high-capability multimodal reasoning and long-context work. Designed for deployment trade-offs around memory, latency, and capability. Early community feedback strong; GGUF and FP8 variants available. Still #1 on HF trending.
+- **Status:** Weights on Hugging Face. Day-1 support in Transformers, llama.cpp, Ollama, and vLLM. FP8 quantized weights released (compatible with major frameworks). API pricing ~$0.06 input / $0.36 output per million tokens. Strong GGUF activity including uncensored variants.
+
+### Hugging Face Transformers v5.26.0 (Dec 4)
+- Native support for Qwen4 / Qwen4 MoE, Ai2 Molmo 3, WeatherNext 2, Liquid Codec. No trust_remote_code needed for these. Breaking refactors to RotaryEmbedding and Indexers; kernels to mamba-ssm v6 and flash-attn4 v2.
+
+## New / Stabilizing Infrastructure (Dec 4-6)
 
 ### Multiverse Computing Ash (Dec 4, 2026)
 - **Type:** Compact vision-language-action (VLA) models derived from Physical Intelligence π0.5 via CompactifAI compression. Ash-Droid (1.51B generalist) and Ash-Libero (1.46B specialist). ~60% smaller than 3.62B original.
@@ -22,11 +37,6 @@ Living document. New entries go at the top. Older entries are refined or marked 
 - **Type:** Open-source ~45.6M parameter foundation model for gene expression (Transformer, 12 layers). Trained on NASA spaceflight + NIH/public human/mouse data.
 - **Role:** Biological research: astronaut health (spaceflight effects), cancer survival prediction, drug sensitivity, gene association, missing data imputation. Near-0.90 correlation with 70% data masked; outperforms some larger models in tests.
 - **Status:** Weights, config, gene tables on HF (nasa-compbio/NASA-BridgeRNA-Foundation-Model). Code on GitHub. Visualization portal. Open for community research.
-
-### Qwen4-35B-A3B (Alibaba / Qwen, Dec 3-4, ongoing)
-- **Type:** First open-weight model in the Qwen4 series. Native multimodal Mixture-of-Experts (35B total / ~3B active parameters per token), 1,048,576-token context. Supports text, image, and video inputs. Apache 2.0.
-- **Role:** Efficient high-capability multimodal reasoning and long-context work. Designed for deployment trade-offs around memory, latency, and capability. Early community feedback strong; GGUF and FP8 variants available.
-- **Status:** Weights on Hugging Face. Day-1 support in Transformers, llama.cpp, Ollama, and vLLM. FP8 quantized weights released (compatible with major frameworks). API pricing ~$0.06 input / $0.36 output per million tokens. Currently leading HF trending (#1). Strong GGUF activity.
 
 ### Ai2 Molmo 3 (Dec 3-4, 2026)
 - **Type:** Open vision-language model family (4B + 8B). Adds 3D perception, depth estimation, surface normals, multi-view point matching, native segmentation, and 3D grounding (points, segmentation masks, or 3D bounding boxes with confidence scores).
@@ -49,11 +59,6 @@ Living document. New entries go at the top. Older entries are refined or marked 
 - **Type:** Sub-1B on-device vision-language models (VisionPsy2-850M and compressed 490M).
 - **Role:** Edge multimodal understanding. Useful case study in evaluation discipline, post-training, pruning, and deployment constraints below 1B parameters. Strong average scores for size.
 - **Status:** Released for on-device use.
-
-### Ai2 DR Tulu 2 (Dec 1, 2026)
-- **Type:** Fully open deep research agent. DR-Tulu2-4B (4B params, no distillation, RL from Qwen3.5-4B). 128k context, up to 150 tool calls.
-- **Role:** SOTA among open DR agents on 9/10 benchmarks. +9.7 pts avg over Tongyi DeepResearch (+ summarizer) across web/finance/science. Beats larger Nemotron-based agent by >8 pts. Trained in simulated environments (DR-Anything: local docs + BM25) with no sim-to-real gap. Costs ~$17 vs thousands on live APIs.
-- **Status:** Weights, code, simulated environments, tech report fully released (HF/GitHub). Second of Ai2 Beyond the Model series. Full reproducibility for researchers.
 
 ### Amazon Ergo (Dec 1, 2026)
 - **Type:** Open-weight MoE (1.1T total / 55B active), 1M context. Custom Amazon Ergo license (not standard OSS).
