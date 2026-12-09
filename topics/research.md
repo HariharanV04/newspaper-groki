@@ -2,13 +2,21 @@
 
 Living document of notable papers, findings, and directions. Entries are refined over time; new work is added at the top of relevant sections.
 
-**Last refined:** 2026-12-07
+**Last refined:** 2026-12-09
 
 ---
 
+## Agents, Harnesses & Efficiency (Dec 8-9 focus)
+
+- **OmAI VLX-Decide (~Dec 8)**: Edge-native multimodal model completing the perception-to-decision-to-action loop. Direct-scoring design cuts edge decision latency from over 2,000ms to 97ms. 27B tops MADI benchmark at 85.9. Open-sourced on HF/GitHub.
+- **Nemotron-Cascade (NVIDIA, NeurIPS 2026 Best Paper)**: Sequential domain-wise Cascade RL (SFT → RLHF → IF → Math → Code → SWE) yields 14B model that outperforms 671B DeepSeek-R1-0528 on LiveCodeBench and reaches IOI 2025 silver. Demonstrates domain-sequential training preserves and improves skills. Open checkpoints and data.
+- **Spirit v1.8 (Spirit AI, ~Dec 7-8)**: Embodied foundation model with superior data efficiency — lower prediction error with 500h pretraining than prior v1.5 with 5,000h. Steeper scaling via data quality/diversity. Strong zero-shot robotics results (Moz1 40.4%).
+- **Ai2 SPECTER3 (~Dec 8)**: Scientific/patent embedding family (270M-4B) trained on SPECTER-Bench, outperforming SPECTER2. Apache 2.0 on HF. Supports whole-paper contexts.
+- **Meta Mini-Frontier-Lab (~Dec 6-8)**: Benchmark giving agents 8 GPUs and open-ended LLM training tasks. Best agents reach expert performance bar on only ~3.4% of attempts (2/58). Highlights current limits of full agentic automation of model training.
+- **Freehand (Microsoft, ~Dec 6-7)**: Minimal general-purpose agent harness giving the model a shell, its own memory, and a cost meter. Outscores first-party harnesses by ~5.1 pts at 49% lower cost on frontier models.
+
 ## Agents, Harnesses & Efficiency (Dec 5-7 focus)
 
-- **Freehand (Microsoft, ~Dec 6)**: Minimal general-purpose agent harness giving the model a shell, its own memory, and a cost meter (no fixed prompt workflow, tool suite, or compaction threshold). Across five domains and three frontier model families, Freehand outscores each model’s first-party harness (Codex, Claude Code, Gemini CLI) in all 11 settings, averaging 5.1 points higher at 49% lower cost. Advantage reverses for lower-tier models. Argues Bitter Lesson applies to harnesses.
 - **PocketRL (DualverseAI, ~Dec 6)**: Open-source RLVR codebase that trains a 7B model on a single RTX 5090 and a 27B model on four GPUs, with no CPU offloading. Addresses heavy memory use of post-training RL from verifiable rewards.
 - **Hybrid-Recast (~Dec 6)**: Converts pretrained Qwen3-8B into attention–Mamba2 hybrid by replacing 17 of 36 GQA layers. Four stages on ~15B tokens (~0.042% of original pretraining) recover 93.48 on GSM8K and 90.70 on MMLU-Redux (~97.5%/97.7% of original), cutting cache memory up to 45.7%.
 - **DR Tulu 2 / DR-Anything (Ai2, Dec 1 paper)**: Framework for co-designing research tasks and simulated search environments for long-horizon RL of deep research agents. Local retrieval reduces search wait 233x and cost dramatically (~$17.52 vs $4,548 for comparable). DR-Tulu2-4B sets SOTA open on 9/10 benchmarks; no sim-to-real gap. Full open release.
@@ -23,6 +31,7 @@ Living document of notable papers, findings, and directions. Entries are refined
 - Speculative decoding refinements (DICE: pre-sampling randomness for better draft-target alignment).
 - Clover-35B-A3B-Preview: MoE diffusion language model (35B/3B) with thinking-mode generation; technical report claims strong SWE-bench Verified.
 - FLUNG: Scalable from-scratch training recipe for language flow models; parallel 128-token refinement outperforms discrete diffusion quality retention under aggressive decoding; distillation up to 13x.
+- MiniMax MSA2: Sparse attention for M4, 4x smaller KV cache, large FP8 throughput gains.
 
 ## Agents, Formal Verification & Science
 
@@ -83,6 +92,7 @@ Living document of notable papers, findings, and directions. Entries are refined
 - OlmoEarth satellite embeddings.
 - Geometry of metaphor representations; multimodal brain disorder diagnosis graphs.
 - HF Papers: FLOMSS (generative music source separation by flow matching); Easy-3Dfy (object-level geometric composition for single-image 3D); DirCast (live esports directing with streaming VLM); Omni-Woodpecker (hallucination correction for omni LLMs); Echo (coupled action/task status signal denoising for VLAs); StreamEval for interactive streaming video. Idol image-to-3D Gaussian splats. TorchCurves differentiable parametric curves.
+- SPECTER3: Improved scientific embeddings (see above).
 
 ## Safety, Evaluation & Other
 
