@@ -24,15 +24,15 @@ Curated AI news, model releases, research, and developer tools — maintained as
 3. **Append** a short dated delta to the current month’s file under `archive/`.
 4. Do **not** create a new dated `.md` for every day.
 
-## Latest highlights (as of 2026-12-10)
+## Latest highlights (as of 2026-12-11)
 
-- **Sophon-Realtime-v2-29B** — Full-duplex audio model (Apache-2.0). Single checkpoint for speaking + private reasoning.
-- **Kairos 3.2** — Open world-action model from 200k hours egocentric human video. Tops multiple embodied benchmarks. On-device capable.
-- **MiniCPM5-15B-A2.5B** — On-device agent model hitting IMO/CMO gold-medal level. Strong local agent support.
-- **Meta Universal Brain Model** — Unified neuroimaging encoder (EEG/MEG/fMRI/etc.). Tops NeuralBench.
-- **Qwen4-35B-A3B** — Continues #1 on HF trending. Multimodal MoE (35B/~3B active, 1M context, Apache 2.0) with excellent local support.
-- **LOrE** — New training method for orchestrating exploration; large gains on hard proof benchmarks.
-- **HF trending** — Led by Qwen4 variants, Ergo, MiniCPM5, Unlimited-SVG, etc.
+- **Zyphra ZAYA1.5-8B-Diffusion** — Apache 2.0 self-speculative diffusion LM. 61.1% SWE-bench Verified, up to 2.1× faster decoding.
+- **Theta** — First foundation model of neural-network weights (3B autoencoder). Compresses and reconstructs models.
+- **Liquid AI LFM3** — Six open 2B-class multimodal edge models from one backbone. Strong on-device performance.
+- **Nanbeige4.3-3B** — Tops open-weight models under 20B on AA Intelligence Index. Strong coding/reasoning.
+- **Kakao Kanana-2-o-1.3b** — On-device omnimodal (text/image/audio). Commercial-friendly.
+- **FreeGround** — Continuous 3D free-space grounding, +22 pts over GPT-6 tools.
+- **Qwen4-35B-A3B** — Continues #1 on HF trending. Multimodal MoE with excellent local support.
 - **Free GPUs / tools** — Kaggle (~30h/week), Colab, HF ZeroGPU (Blackwell), Modal ($30/mo) stable. Strong local support for new open models.
 
 See [CURRENT.md](CURRENT.md) for the full snapshot.
