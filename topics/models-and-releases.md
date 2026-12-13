@@ -2,9 +2,56 @@
 
 Living document. New entries go at the top. Older entries are refined or marked superseded rather than duplicated.
 
-**Last refined:** 2026-12-11
+**Last refined:** 2026-12-13
 
 ---
+
+## New / Stabilizing Infrastructure (Dec 12-13)
+
+### OpenAI GPT-6.3 Astra (Dec 11-12, 2026)
+- **Type:** Proprietary frontier model. Native audio/video tokens. Persistent mode (>24h autonomous).
+- **Role:** Strong coding (Terminal-Bench 4.1 67.3% at low cost), AA Index 64 (#2). 3x ChatGPT limits, same API pricing. Available in ChatGPT, Codex, API, GitHub Copilot.
+- **Status:** Rolling out. System card Critical cyber / High bio/self-improve.
+
+### ACE-Music-V1-Flash (Dec 12, 2026)
+- **Type:** Local song generator. Qwen3.5-2B looped transformer. Runs on 8GB GPU.
+- **Role:** Claims top on Artificial Analysis vocals. Prompt-to-song.
+- **Status:** Open on Hugging Face. Rising in trending.
+
+### thinkingmachines/Inkling-2-Mini-Base (Dec 11-12, 2026)
+- **Type:** Pretrained base of Inkling 2 Mini (26.4B MoE). Apache-2.0, unaligned.
+- **Role:** Foundation for character/post-training research. Text+image in.
+- **Status:** Open on Hugging Face.
+
+### SteelmanLabs/Dexter-1-0.8B (Dec 12, 2026)
+- **Type:** Vision-language-action for computer use. 0.8B. MCP server included.
+- **Role:** Watches screen video, executes mouse actions from instruction.
+- **Status:** Open on Hugging Face.
+
+### Cloudflare Clef 2 (Dec 11, 2026)
+- **Type:** Decision model (Qwen4 MoE backbone, 65k context, 32 images). Apache 2.0.
+- **Role:** Choice scoring with images/JSON. Faster/cheaper on Workers AI.
+- **Status:** Hosted on Cloudflare Workers AI; weights open.
+
+### Aleph Alpha Bienenelfe-Mini (Dec 12, 2026)
+- **Type:** Small English-German MoE. All training stages published (Apache 2.0).
+- **Role:** Research recipe testing. Not for production.
+- **Status:** Multiple repos on Hugging Face.
+
+### InclusionAI Ling-3.2-flash (recent)
+- **Type:** 560B MoE (25B active), 1M context, multimodal.
+- **Role:** Strong multi-step coding/engineering benchmarks.
+- **Status:** Open on Hugging Face.
+
+### Ai2 Molmo 3 (Dec 3 / details Dec 12)
+- **Type:** Open 4B/8B VLMs with 3D spatial (depth, normals, grounding).
+- **Role:** Beats larger APIs on internal 3D evals. Full open (data/code/datasets).
+- **Status:** Apache 2.0 on Hugging Face.
+
+### Qwen4-35B-A3B (ongoing as of Dec 13)
+- Continues as clear #1 on HF trending with strong GGUF/FP8/uncensored activity. Multimodal MoE (~35B total / ~3B active), 1M context, Apache 2.0. Excellent local inference support.
+
+[Prior entries from Dec 10-11 retained below for continuity. See git history for complete prior content.]
 
 ## New / Stabilizing Infrastructure (Dec 10-11)
 
@@ -37,40 +84,5 @@ Living document. New entries go at the top. Older entries are refined or marked 
 - **Type:** Multimodal model for continuous 3D free-space grounding (Amazon/CMU/MIT).
 - **Role:** +22 pts over GPT-6 Astra with tools on free-space grounding. New SOTA among RGB-only methods on ScanRefer.
 - **Status:** Paper and data pipeline on Hugging Face.
-
-### Qwen4-35B-A3B (ongoing as of Dec 11)
-- Continues as clear #1 on HF trending with strong GGUF/FP8/uncensored activity. Multimodal MoE (~35B total / ~3B active), 1M context, Apache 2.0. Excellent local inference support.
-
-## New / Stabilizing Infrastructure (Dec 9-10)
-
-### Sophon-Realtime-v2-29B (Dec 9, 2026)
-- **Type:** Full-duplex audio / voice model (29B). Apache-2.0. 4-bit variant available.
-- **Role:** Single checkpoint serves as both speaking "anchor" (clause-by-clause) and private reasoning "executive producer". Practical for real-time conversational agents.
-- **Status:** Open weights on Hugging Face. High Daily Papers visibility.
-
-### ZGCM-1.5-27B (Dec 9, 2026)
-- **Type:** Multimodal agent post-trained from Qwen3.8-27B. Apache-2.0.
-- **Role:** Full open release (weights + training data + code). Strong multimodal agent capabilities.
-- **Status:** On Hugging Face. Daily Papers #1 at time of release.
-
-### Kairos 3.2 (Dec 9, 2026)
-- **Type:** Open foundation world-action model for physical agents / robotics.
-- **Role:** Pretrained on 200k hours egocentric human video + hierarchical actions. Tops multiple embodied benchmarks with zero-shot + in-context learning. Real-time on-device.
-- **Status:** Weights and code open on GitHub and Hugging Face.
-
-### Meta Universal Brain Model (Dec 9, 2026)
-- **Type:** Unified encoder for five neuroimaging modalities. Multiple sizes (1.6M–85M). CC BY-NC.
-- **Role:** Pretrained on 113k hours. Tops NeuralBench across devices. Useful for brain-signal foundation work.
-- **Status:** Weights on Hugging Face.
-
-### MiniCPM5-15B-A2.5B (Dec 8-9, 2026)
-- **Type:** Native on-device agentic foundation model (~15B / 2.5B active class).
-- **Role:** First on-device model to reach gold-medal standard on IMO and CMO. Strong tool use, coding, and multi-step workflows. Practical for local agents.
-- **Status:** Open weights with day-0 support across vLLM, SGLang, llama.cpp, Ollama, HF. Rising rapidly on trending.
-
-### Molmo3-8B (Dec 9, 2026)
-- **Type:** Multimodal VLM with spatial reasoning and 3D grounding (OLMo-based).
-- **Role:** Excels at locating objects in cluttered scenes and spatial understanding.
-- **Status:** Open on Hugging Face with safetensors.
 
 [Prior entries retained below for continuity. See git history for complete prior content.]

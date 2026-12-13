@@ -2,9 +2,19 @@
 
 Living document of notable papers, findings, and directions. Entries are refined over time; new work is added at the top of relevant sections.
 
-**Last refined:** 2026-12-11
+**Last refined:** 2026-12-13
 
 ---
+
+## New Directions (Dec 12-13)
+
+- **OpenAI GPT-6.3 Astra**: Native multimodal (audio/video as tokens) + persistent mode enables long-horizon autonomous work (>24h), lifting hard math research scores. Cost-efficient frontier coding performance.
+- **FM-Pochi-32B**: First fully open 32B LLM (weights + data + code + checkpoints) to reach IMO medal level. Enables study of emergent math reasoning.
+- **Mini-Frontier-Lab**: Agents can attempt full AI research automation including training LLMs from scratch, but reach expert thresholds on only ~3.4% of tasks. Highlights limits of current RSI.
+- **Diffusion LLMs (ZAYA1.5, SC-dLLM)**: Self-speculative / block drafting + verification delivers speedups without separate draft models while preserving distribution.
+- **Dexter-1-0.8B**: Small VLA for screen understanding and cursor control with MCP. Advances practical computer-use agents.
+- **Bienenelfe-Mini stages**: Full publication of training stages for small MoE enables recipe research.
+- Ongoing high activity: agentic systems, physical video generation, 3D coding/representations (top HF Daily Papers), belief-grounded skill retrieval.
 
 ## New Directions (Dec 10-11)
 
@@ -15,14 +25,5 @@ Living document of notable papers, findings, and directions. Entries are refined
 - **FreeGround**: Continuous 3D free-space grounding from multi-view scenes. Large gains over tool-augmented frontier models. Advances language-to-3D density mapping for robotics/spatial reasoning.
 - **Kakao Kanana-2-o-1.3b**: On-device omnimodal processing (text/image/audio) at 1.3B scale with commercial license. Strong specialized language performance.
 - Ongoing high activity: agentic systems (Mini-Frontier-Lab on automating research), non-AR generation, 3D reconstruction, scientific agent evaluation.
-
-## Agents, Harnesses & Efficiency (Dec 8-9 focus)
-
-- **OmAI VLX-Decide (~Dec 8)**: Edge-native multimodal model completing the perception-to-decision-to-action loop. Direct-scoring design cuts edge decision latency from over 2,000ms to 97ms. 27B tops MADI benchmark at 85.9. Open-sourced on HF/GitHub.
-- **Nemotron-Cascade (NVIDIA, NeurIPS 2026 Best Paper)**: Sequential domain-wise Cascade RL (SFT → RLHF → IF → Math → Code → SWE) yields 14B model that outperforms 671B DeepSeek-R1-0528 on LiveCodeBench and reaches IOI 2025 silver. Demonstrates domain-sequential training preserves and improves skills. Open checkpoints and data.
-- **Spirit v1.8 (Spirit AI, ~Dec 7-8)**: Embodied foundation model with superior data efficiency — lower prediction error with 500h pretraining than prior v1.5 with 5,000h. Steeper scaling via data quality/diversity. Strong zero-shot robotics results (Moz1 40.4%).
-- **Ai2 SPECTER3 (~Dec 8)**: Scientific/patent embedding family (270M-4B) trained on SPECTER-Bench, outperforming SPECTER2. Apache 2.0 on HF. Supports whole-paper contexts.
-- **Meta Mini-Frontier-Lab (~Dec 6-8)**: Benchmark giving agents 8 GPUs and open-ended LLM training tasks. Best agents reach expert performance bar on only ~3.4% of attempts (2/58). Highlights current limits of full agentic automation of model training.
-- **Freehand (Microsoft, ~Dec 6-7)**: Minimal general-purpose agent harness giving the model a shell, its own memory, and a cost meter. Outscores first-party harnesses by ~5.1 pts at 49% lower cost on frontier models.
 
 [Prior sections and entries retained below for continuity. Prefer refining existing bullets over duplication.]
