@@ -2,9 +2,56 @@
 
 Living document. New entries go at the top. Older entries are refined or marked superseded rather than duplicated.
 
-**Last refined:** 2026-12-13
+**Last refined:** 2026-12-14
 
 ---
+
+## New / Stabilizing Infrastructure (Dec 13-14)
+
+### OpenAI GPT-6.3 Astra (continuing, Dec 11+)
+- **Type:** Proprietary frontier model. Native audio/video tokens. Persistent mode (>24h autonomous).
+- **Role:** Strong coding (Terminal-Bench 4.1 67.3% at low cost), high Agent Arena / BenchLeader (~84.9). 3x ChatGPT limits, same API pricing. Available in ChatGPT, Codex, API, GitHub Copilot, Amp, Perplexity.
+- **Status:** Widely rolling out / adopted. System card Critical cyber / High bio/self-improve.
+
+### UkisAI Swift-Qwen4-35B-A3B-Basalt (Dec 13)
+- **Type:** Single-file packs of reasoning-efficient Qwen4-35B-A3B fork for Blackwell (sm_120). Includes MTP + DFlash drafter.
+- **Role:** NVFP4 34GB fits experts on 32GB cards; claims fewer thinking tokens + better Terminal-Bench. Apache-2.0.
+- **Status:** Open on Hugging Face. GGUF also available.
+
+### QUASAR-QAT Qwen4-35B-A3B-GGUF (Dec 13)
+- **Type:** Quantization-aware-training GGUFs of Qwen4-35B-A3B. Standard GGML.
+- **Role:** Q4_K_M claims BF16-level GPQA and better AIME. Multiple sizes (14GB+). Apache-2.0.
+- **Status:** Open on Hugging Face. Claims independent of post-training rounding.
+
+### Ai2 MolmoAct2 (Dec 13)
+- **Type:** Open robot action reasoning model + 720h dual-arm dataset.
+- **Role:** Strong embodied reasoning (63.8% avg on 13 benchmarks). Full open.
+- **Status:** Weights, code, datasets on Hugging Face.
+
+### Shanghai ETA0-27B (Dec 13)
+- **Type:** Open robot arm control (look-think-act-check) based on Qwen3.8-27B. Apache 2.0.
+- **Role:** ~80% valid sim success. Compressed version on RTX 5090. Issues simple commands.
+- **Status:** Open on Hugging Face + GitHub OpenETA.
+
+### Aleph Alpha Bienenelfe-Mini post-training (Dec 12-13)
+- **Type:** English-German research MoE (~11.9B / 0.65B active). All stages open.
+- **Role:** Research recipe testing. Apache 2.0.
+- **Status:** Checkpoints (base/SFT/RL) on Hugging Face.
+
+### mrfakename/overtone (Dec 13)
+- **Type:** Small (18-30M) audio restorer (MP3/AAC → 48kHz stereo). Flow-matching.
+- **Role:** Runs on laptop/CPU. Experimental. Apache-2.0.
+- **Status:** Open on Hugging Face + demo Space.
+
+### Google Magenta Realtime 3 / Nano Banana 3 / MoGe (Dec 13-14)
+- **Type:** Audio-to-audio (Magenta Realtime 3, CC-BY), image (Nano Banana 3), depth estimation (MoGe-2/3).
+- **Role:** Open releases on Hugging Face.
+- **Status:** Available on HF.
+
+### Qwen4-35B-A3B (ongoing as of Dec 14)
+- Continues as clear #1 on HF trending with strong GGUF/FP8/Basalt/QAT/uncensored activity. Multimodal MoE (~35B total / ~3B active), 1M context, Apache 2.0. Excellent local inference support. Direct3D-v3 and other specialized models rising.
+
+[Prior entries from Dec 12-13 retained below for continuity. See git history for complete prior content.]
 
 ## New / Stabilizing Infrastructure (Dec 12-13)
 
@@ -48,41 +95,4 @@ Living document. New entries go at the top. Older entries are refined or marked 
 - **Role:** Beats larger APIs on internal 3D evals. Full open (data/code/datasets).
 - **Status:** Apache 2.0 on Hugging Face.
 
-### Qwen4-35B-A3B (ongoing as of Dec 13)
-- Continues as clear #1 on HF trending with strong GGUF/FP8/uncensored activity. Multimodal MoE (~35B total / ~3B active), 1M context, Apache 2.0. Excellent local inference support.
-
 [Prior entries from Dec 10-11 retained below for continuity. See git history for complete prior content.]
-
-## New / Stabilizing Infrastructure (Dec 10-11)
-
-### Zyphra ZAYA1.5-8B-Diffusion (Dec 10, 2026)
-- **Type:** Self-speculative diffusion language model. Apache 2.0. 8.8B total / 1.3B active.
-- **Role:** 61.1% SWE-bench Verified (level with much larger models); 49.5% avg across 16 evals. Up to 2.1× faster decoding; >25k tokens/sec on B200. Practical for local and subagent use.
-- **Status:** Open weights on Hugging Face. Day-0 vLLM support.
-
-### Theta (WeightSpace Labs, Dec 10, 2026)
-- **Type:** Foundation model of neural-network weights. 3B transformer autoencoder (plus 200M/1B variants).
-- **Role:** Trained on 50k curated HF models. Tokenizes weights, 2× compression into latent space. Reconstructs unseen models (ResNet-18, ViT-S, small GPT-2-style) with high fidelity after refinement.
-- **Status:** Open on Hugging Face and GitHub. First of its kind for weight-space modeling.
-
-### Liquid AI LFM3 (Dec 10, 2026)
-- **Type:** Six open 2B-class multimodal models from one ~1.7B backbone.
-- **Role:** Edge-focused (phones, laptops, robots). Covers text/tools/agents, vision, speech, omni, classification. Text model beats larger Qwen3.5-9B on average. Speech codec 87× realtime on one CPU thread.
-- **Status:** Full collection on HF with GGUF/MLX/ONNX/FP8/NVFP4. Technical report released.
-
-### Nanbeige4.3-3B (Dec 10, 2026)
-- **Type:** Dense 3B looped transformer. Apache 2.0. 524k context.
-- **Role:** Tops open-weight models under 20B on Artificial Analysis Intelligence Index (score 15). Strong self-reported coding/reasoning scores. Non-thinking mode for latency.
-- **Status:** Open weights on Hugging Face. Rising on trending.
-
-### Kakao Kanana-2-o-1.3b (Dec 11, 2026)
-- **Type:** On-device omnimodal (text + image + audio) 1.3B.
-- **Role:** Strong Korean multimodal performance. Commercial-friendly license. 4-bit + draft variants for phones.
-- **Status:** Open on Hugging Face.
-
-### FreeGround (Dec 10, 2026)
-- **Type:** Multimodal model for continuous 3D free-space grounding (Amazon/CMU/MIT).
-- **Role:** +22 pts over GPT-6 Astra with tools on free-space grounding. New SOTA among RGB-only methods on ScanRefer.
-- **Status:** Paper and data pipeline on Hugging Face.
-
-[Prior entries retained below for continuity. See git history for complete prior content.]

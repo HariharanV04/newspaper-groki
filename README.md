@@ -24,14 +24,12 @@ Curated AI news, model releases, research, and developer tools — maintained as
 3. **Append** a short dated delta to the current month’s file under `archive/`.
 4. Do **not** create a new dated `.md` for every day.
 
-## Latest highlights (as of 2026-12-13)
+## Latest highlights (as of 2026-12-14)
 
-- **OpenAI GPT-6.3 Astra** — Native audio/video + persistent mode (>24h autonomous). Strong coding at low cost (AA Index 64, #2). 3x ChatGPT limits, same pricing. In Copilot.
-- **ACE-Music-V1-Flash** — Local song generator on 8GB GPU, claims top vocals leaderboard. Rising on HF trending.
-- **Dexter-1-0.8B** — Small VLA for computer use (watches screen, moves cursor) with MCP.
-- **FM-Pochi-32B** — Fully open 32B reaching IMO medal level.
-- **Inkling-2-Mini-Base**, **Clef 2**, **Bienenelfe-Mini** stages, **Ling-3.2-flash** — Additional open releases.
-- **Qwen4-35B-A3B** — Continues #1 on HF trending. Multimodal MoE with excellent local support.
-- **Free GPUs / tools** — Kaggle (~30h/week), Colab, HF ZeroGPU (Blackwell), Modal ($30/mo) stable. Claude Duet out of preview; Midjourney V9.
+- **OpenAI GPT-6.3 Astra** — Continues leading: native audio/video + persistent mode (>24h), tops Terminal-Bench 4.1 at low cost, high Agent/BenchLeader scores. 3x limits, in Copilot/Amp.
+- **Qwen4 quant wave** — Basalt single-file Blackwell packs + QUASAR-QAT GGUFs claiming near-BF16 quality. Still #1 on HF trending.
+- **Robotics** — Ai2 MolmoAct2 (action reasoning + dataset), Shanghai ETA0-27B open robot arm control, HF Microduck robots shipping.
+- **Research** — CMU Structured Agent Distillation; Mini-Frontier-Lab low expert success on full automation; 3D Coding top HF papers.
+- **Free GPUs / tools** — Kaggle (~30h/week), Colab, HF ZeroGPU (Blackwell), Modal ($30/mo) stable. Strong local stacks (Unsloth, llama.cpp, etc.).
 
 See [CURRENT.md](CURRENT.md) for the full snapshot.

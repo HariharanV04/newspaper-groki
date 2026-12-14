@@ -2,9 +2,31 @@
 
 High-level themes. Updated when the landscape shifts; not a daily dump.
 
-**Last refined:** 2026-12-13
+**Last refined:** 2026-12-14
 
 ---
+
+## Dominant Themes (mid-Dec 2026, updated Dec 14)
+
+1. **Persistent long-horizon frontier agents**  
+   GPT-6.3 Astra's native audio/video perception and persistent mode (>24h autonomous) continue to advance practical long-running agent workflows at competitive cost, leading coding and agent benchmarks.
+
+2. **Efficient open models, quantization, and local deployment**  
+   Qwen4-35B-A3B dominance with new Basalt single-file Blackwell packs and QAT GGUFs claiming near-BF16 quality. Local inference remains highly practical. Specialized models (ACE-Music, Dexter, ETA0) show edge viability.
+
+3. **Robotics and embodied AI**  
+   MolmoAct2, ETA0-27B robot arm control, Microduck hardware shipping, and world-action models advance practical robot-use and spatial reasoning.
+
+4. **3D, spatial, and multimodal advances**  
+   Direct3D-v3 rising, MoGe depth models, spatial VLMs (Molmo 3), and 3D coding research continue to expand generative and grounding capabilities.
+
+5. **Fully open research models and limits of automation**  
+   Mini-Frontier-Lab shows agents still struggle to fully automate open-ended research (low expert-bar success). Structured distillation and full-stage open models (Bienenelfe-Mini, FM-Pochi) enable study of capabilities.
+
+6. **Stable free/low-cost compute alongside local stacks**  
+   Kaggle ~30h/week remains primary free GPU quota. HF ZeroGPU (Blackwell), Modal $30/mo, Colab, Lightning, NIM, Groq, OpenRouter free tiers continue. Local inference (llama.cpp, Unsloth GGUFs, MLX, vLLM) critical for privacy, cost, and edge.
+
+[Prior historical theme sections retained below for continuity.]
 
 ## Dominant Themes (mid-Dec 2026, updated Dec 13)
 
@@ -21,28 +43,6 @@ High-level themes. Updated when the landscape shifts; not a daily dump.
    FM-Pochi-32B is the first fully open model to reach IMO medal level. Mini-Frontier-Lab shows agents still struggle to fully automate open-ended LLM training (low expert-bar success rates).
 
 5. **Stable free/low-cost compute alongside local stacks**  
-   Kaggle ~30h/week remains primary free GPU quota. HF ZeroGPU (Blackwell), Modal $30/mo, Colab, Lightning, NIM, Groq, OpenRouter free tiers continue. Local inference (llama.cpp, Unsloth GGUFs, MLX, vLLM) critical for privacy, cost, and edge.
-
-[Prior historical theme sections retained below for continuity.]
-
-## Dominant Themes (mid-Dec 2026, updated Dec 11)
-
-1. **Efficient small/open models punching above weight class**  
-   ZAYA1.5 diffusion (8.8B/1.3B active, high SWE-bench, fast decoding), Nanbeige4.3-3B (top sub-20B AA Index), LFM3 edge multimodal family (2B-class beating larger models), and Kanana 1.3B on-device omni demonstrate continued progress in practical high-capability open weights. Local and edge deployment remains highly viable.
-
-2. **Weight-space foundation models**  
-   Theta introduces neural-network weights as a first-class data modality. Enables compression, reconstruction, and potential generation/editing of models. New research direction beyond text/image/video.
-
-3. **Continued Qwen4 dominance on open uptake**  
-   Qwen4-35B-A3B remains clear #1 on HF trending with strong quantized (GGUF/FP8) and local support. Multimodal MoE with 1M context continues as the practical high-capability open baseline.
-
-4. **3D grounding and free-space understanding**  
-   FreeGround advances continuous 3D density grounding from language with large gains over tool-augmented frontier models. Complements spatial VLMs and robotics world-action models.
-
-5. **Edge multimodal and on-device agents**  
-   LFM3, Kanana, MiniCPM5, and related releases push capable multimodal and agentic models onto phones, laptops, and robots. Commercial-friendly licenses on some accelerate adoption.
-
-6. **Stable free/low-cost compute alongside local stacks**  
    Kaggle ~30h/week remains primary free GPU quota. HF ZeroGPU (Blackwell), Modal $30/mo, Colab, Lightning, NIM, Groq, OpenRouter free tiers continue. Local inference (llama.cpp, Unsloth GGUFs, MLX, vLLM) critical for privacy, cost, and edge.
 
 [Prior historical theme sections retained below for continuity.]

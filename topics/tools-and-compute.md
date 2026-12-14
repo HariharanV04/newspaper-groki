@@ -2,7 +2,7 @@
 
 Living reference for free/low-cost GPUs, hosting, inference stacks, and developer tooling. Quotas and offerings change; update entries in place.
 
-**Last refined:** 2026-12-13
+**Last refined:** 2026-12-14
 
 ---
 
@@ -33,13 +33,13 @@ Living reference for free/low-cost GPUs, hosting, inference stacks, and develope
 | SageMaker Studio Lab | Limited GPU hours | ~4h/day approved accounts |
 | ModelScope / Baidu AI Studio / Paperspace Gradient | Additional free quotas / public GPU notebooks | Check current daily/one-time limits |
 
-**Notes (Dec 13):** Free GPU landscape remains stable. Kaggle continues as the most reliable weekly quota for training/experiments. Hugging Face ZeroGPU on Blackwell is excellent for short high-VRAM demos. Day-0 local support (llama.cpp / Ollama / Unsloth / MLX / vLLM) is strong for new open models including Qwen4-35B-A3B, ZAYA1.5, Nanbeige4.3, LFM3, Kanana, ACE-Music, and Dexter.
+**Notes (Dec 14):** Free GPU landscape remains stable. Kaggle continues as the most reliable weekly quota for training/experiments. Hugging Face ZeroGPU on Blackwell is excellent for short high-VRAM demos. Day-0 local support (llama.cpp / Ollama / Unsloth / MLX / vLLM) is strong for new open models including Qwen4-35B-A3B (Basalt/QAT GGUFs), ZAYA1.5, Nanbeige4.3, LFM3, Kanana, ACE-Music, ETA0, and Dexter. Claude Duet $500/week promo active for eligible users.
 
 ## Hosting & Serving
 
-- Strong day-0 support continues for recent opens: ZAYA1.5 (vLLM), Nanbeige4.3, LFM3 (GGUF/MLX/ONNX), Kanana, Qwen4 variants, ACE-Music, etc.
+- Strong day-0 support continues for recent opens: Qwen4 variants (Basalt, QAT GGUF, Unsloth), ZAYA1.5 (vLLM), Nanbeige4.3, LFM3 (GGUF/MLX/ONNX), Kanana, ACE-Music, ETA0, etc.
 - Local stacks (llama.cpp, Ollama, Unsloth GGUFs, MLX) critical for edge and privacy use of new small/efficient models.
 - HF Spaces + ZeroGPU remain the best free high-end demo path.
-- Coding agents: GitHub Copilot now with GPT-6.3 Astra generally available; Claude Duet (own cloud computer) out of preview; Crush v1.0 terminal agent released.
+- Coding agents: GitHub Copilot with GPT-6.3 Astra generally available + Decision Models preview; Claude Duet (own cloud computer) out of preview with $500/week credit; Amp persistent mode; Hermes Agent v1.0.3; Crush v1.0 terminal agent.
 
 [Prior detailed entries retained below for continuity. Edit in place when offerings change.]
