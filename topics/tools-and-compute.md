@@ -2,7 +2,7 @@
 
 Living reference for free/low-cost GPUs, hosting, inference stacks, and developer tooling. Quotas and offerings change; update entries in place.
 
-**Last refined:** 2026-12-14
+**Last refined:** 2026-12-16
 
 ---
 
@@ -33,13 +33,14 @@ Living reference for free/low-cost GPUs, hosting, inference stacks, and develope
 | SageMaker Studio Lab | Limited GPU hours | ~4h/day approved accounts |
 | ModelScope / Baidu AI Studio / Paperspace Gradient | Additional free quotas / public GPU notebooks | Check current daily/one-time limits |
 
-**Notes (Dec 14):** Free GPU landscape remains stable. Kaggle continues as the most reliable weekly quota for training/experiments. Hugging Face ZeroGPU on Blackwell is excellent for short high-VRAM demos. Day-0 local support (llama.cpp / Ollama / Unsloth / MLX / vLLM) is strong for new open models including Qwen4-35B-A3B (Basalt/QAT GGUFs), ZAYA1.5, Nanbeige4.3, LFM3, Kanana, ACE-Music, ETA0, and Dexter. Claude Duet $500/week promo active for eligible users.
+**Notes (Dec 16):** Free GPU landscape remains stable. Kaggle continues as the most reliable weekly quota for training/experiments. Hugging Face ZeroGPU on Blackwell is excellent for short high-VRAM demos (DeepSeek EXL3, large VLMs). Day-0 local support (llama.cpp / Ollama / Unsloth / MLX / vLLM) is strong for new open models including DeepSeek-V4.1-Flash (GGUF/EXL3), Qwen4 variants, Nemotron Decision, Phonon TTS, Kreflux Reward. New: Diffusers.js for browser WebGPU generation; Copilot cloud computer use.
 
 ## Hosting & Serving
 
-- Strong day-0 support continues for recent opens: Qwen4 variants (Basalt, QAT GGUF, Unsloth), ZAYA1.5 (vLLM), Nanbeige4.3, LFM3 (GGUF/MLX/ONNX), Kanana, ACE-Music, ETA0, etc.
+- Strong day-0 support continues for recent opens: DeepSeek V4.1 Flash (Unsloth/EXL3), Qwen4 variants, Nemotron Decision, etc.
 - Local stacks (llama.cpp, Ollama, Unsloth GGUFs, MLX) critical for edge and privacy use of new small/efficient models.
 - HF Spaces + ZeroGPU remain the best free high-end demo path.
-- Coding agents: GitHub Copilot with GPT-6.3 Astra generally available + Decision Models preview; Claude Duet (own cloud computer) out of preview with $500/week credit; Amp persistent mode; Hermes Agent v1.0.3; Crush v1.0 terminal agent.
+- Browser-native: Diffusers.js (WebGPU diffusion from Hub).
+- Coding agents: GitHub Copilot cloud computer use; free Gemini Agent; OpenAI Skydive (Mac); Claude Code / others.
 
 [Prior detailed entries retained below for continuity. Edit in place when offerings change.]

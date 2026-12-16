@@ -1,6 +1,6 @@
 # Current AI Briefing
 
-**Last updated:** 2026-12-14
+**Last updated:** 2026-12-16
 
 This file is always overwritten with the latest full snapshot. For history and refined topic tracking, see `topics/` and `archive/`.
 
@@ -8,63 +8,60 @@ This file is always overwritten with the latest full snapshot. For history and r
 
 ## Major Frontier & Open Model Releases (Past 24h focus)
 
-### New / notable in past ~24h (Dec 13 - Dec 14)
-- **OpenAI GPT-6.3 Astra** (continuing rollout/impact): Tops Terminal-Bench 4.1 (67.3%), strong Agent Arena (#2 or close, 1385 pts in one report), BenchLeader Index ~84.9 (max). Native audio/video, persistent mode (>24h autonomous), 3x ChatGPT limits at same pricing ($8/$40). Available in ChatGPT, Codex, API, GitHub Copilot, Amp, Perplexity. Low cost per task vs rivals. System card notes Critical cyber / High bio/self-improve.
-- **Amazon Ergo 1.0 1211**: Added to BenchLeader (Dec 13); open-weight frontier MoE (1.1T / 55B active, 1M context). No independent results yet.
-- **UkisAI Swift-Qwen4-35B-A3B-Basalt**: Single-file packs (weights + tokenizer + vision + MTP drafter + DFlash) for NVIDIA Blackwell (sm_120). NVFP4 34.38 GB (fits experts on 32GB RTX 5090/DGX Spark), MXFP8 61.87 GB. Claims fewer thinking tokens, better Terminal-Bench. Apache-2.0. Also GGUF from bartowski.
-- **QUASAR-QAT Qwen4-35B-A3B-GGUF**: First quantization-aware-training GGUFs. Q4_K_M (21.54 GB) claims exact BF16 tie on GPQA-Diamond (81.8%) and better AIME. Standard GGML types, Apache-2.0. Multiple sizes.
-- **Ai2 MolmoAct2**: Open robot action reasoning model + 720-hour dual-arm dataset. Vision-language core strong on embodied reasoning (63.8% avg vs GPT-5 45%).
-- **Shanghai Innovation Institute ETA0-27B**: Open robot arm control model (Apache 2.0, based on Qwen3.8-27B). Look-think-act-check loop; ~80% sim success. Compressed version on RTX 5090. HF + GitHub OpenETA.
-- **Aleph Alpha Bienenelfe-Mini**: Post-training checkpoints (SFT + RL stages) opened for the English-German research MoE (~11.9B / 0.65B active). Apache 2.0.
-- **mrfakename/overtone**: Small (18-30M) audio restorer for MP3/AAC/etc. to 48kHz stereo. Flow-matching, runs on laptop/CPU. Apache-2.0, experimental.
-- **Google**: Magenta Realtime 3 (audio-to-audio, CC-BY-4.0), Nano Banana 3 (image with transparency), MoGe-2/3 depth estimation models on HF.
-- **Hugging Face**: Shipping first Microduck robots (small bipeds); aiming for 5k in December. Transformers 5.27+ support, TRL tree-packing for Qwen4 (6.4x faster), Unsloth Qwen4 fixes.
-- Ongoing: Qwen4-35B-A3B and variants (including ThinkingCap, Fable-5-Coding-Distilled) dominate HF trending and downloads. Direct3D-v3 rising for 3D. ACE-Music-V1-Flash, Nanbeige, Cohere Transcribe still active.
+### New / notable in past ~24h (Dec 15 - Dec 16)
+- **DeepSeek-V4.1-Flash-1214**: Continues as the gravity well / #1 trending on HF. MIT-licensed open weights, ~763B total params, 1M-token context. Major gains reported on Terminal-Bench 4.1 (to 61.1 from prior), SWE-sweep, OSWorld. Strong packaging: Unsloth Dynamic 3.0 GGUF ladder; diffbot EXL3 3bpw build (measured ~1M token prefill in 91.7s on dual RTX PRO 6000, experts pinned in host RAM). Still dominating downloads and community attention.
+- **NVIDIA Nemotron 3.5 Decision (8B)**: Open decision model (not text gen). Takes state + question + options, returns calibrated probabilities for each. Fast mode single-pass for multiple questions. Median ~18ms latency on RTX PRO 6000 (lowest in class on Decision Index). OpenMDW 1.1 license. Available on HF (NVFP4/BF16), OpenRouter, NVIDIA NIM, vLLM, etc. Aimed at agent routing/safety checks.
+- **Google Gemini Decision 2**: Frontier decision model (probabilities, multimodal inputs). Live in Gemini Decisions API / AI Studio (~$0.10/1M input, $0 output). Companion to free Gemini Agent rollout.
+- **Google Lyria 4**: New music model. Plans song (tempo, instruments, sections, lyrics) first; supports editing single parts while preserving the rest. 48kHz tracks up to 5 min. Rolling out in Flow Music, Gemini API, AI Studio, YouTube Shorts Dream Track.
+- **Kreflux-Reward-9B**: Scalar reward model based on Qwen3.5-9B (vision stripped). Apache-2.0, ~7.94B params, single forward-pass scoring. Strong on RewardBench 2 (Factuality +11.79, Safety gains). Runs on single 24GB card.
+- **SLM4ALL-v1**: 135M open-weights model optimized for fast local/edge inference (Llama-compatible).
+- **Phonon TTS family** (Gradium): Tiny open English TTS (4.5M/6.8M/13M). 4.5M is 11.5MB, runs real-time on Raspberry Pi 5 core; 13M lower WER than prior larger models. Aimed at microcontrollers/edge.
+- **Diffusers.js**: HF open-source library for running diffusion models (image/video/music) in browser via WebGPU. Supports Qwen-Image, FLUX.3 Klein, Wan, ACE-Step etc. from Hub. No server needed.
+- **Mistral Crashstral**: Physics model for vehicle crash simulation (predicts frontal impact deformation/trajectories). Trained on 40k sims; transfers across vehicles/meshes; needs far fewer sims for adaptation.
+- Ongoing: Qwen4-35B-A3B and uncensored/GGUF variants remain high in HF trending (often #2). Ideogram-4.6-dev, ACE-Music-V1-Flash, Nanbeige4.3-3B active. DeepSeek packaging (GGUF/EXL3) driving local runs.
 
-### Hugging Face trending (as of Dec 14, 2026)
-1. **Qwen/Qwen4-35B-A3B** (and FP8/GGUF/quant variants) — still clear leader
-2. Quantized/distilled variants (ISTA-DASLab, unsloth, AtomicChat, Basalt, QUASAR-QAT, ThinkingCap, Fable coding)
-3. **Direct3D-v3** (Comfy-Org, image-to-3D) — newly rising
-4. ideogram-ai/Ideogram-4.6-dev, Cohere Transcribe 2, Nanbeige4.3-3B, ACE-Music-V1-Flash
-(Strong Qwen4 dominance + rising 3D and specialized audio/robotics models.)
+### Hugging Face trending (as of Dec 16, 2026)
+1. **deepseek-ai/DeepSeek-V4.1-Flash-1214** — clear #1 (image-text-to-text, high likes/downloads)
+2. **Qwen/Qwen4-35B-A3B** (and uncensored/GGUF/quant variants: AtomicChat, ISTA-DASLab, unsloth, etc.)
+3. ideogram-ai/Ideogram-4.6-dev (+ Comfy), ACE-Music-V1-Flash, Nanbeige4.3-3B, SteelmanLabs/Dexter-1-0.8B
+(DeepSeek V4.1 Flash has taken the top spot; strong continued Qwen4 activity + specialized image/audio/robotics models.)
 
 ## Hugging Face & Ecosystem Updates
-- Quantization wave for Qwen4: Basalt single-file Blackwell packs + QAT GGUFs claiming near-BF16 quality.
-- Robotics/action models: MolmoAct2, ETA0-27B, Microduck hardware shipping.
-- Audio: Overtone restorer, Magenta Realtime 3, ACE-Music continuing.
-- Day-0/strong support in Transformers, vLLM, llama.cpp, Unsloth, Ollama for recent opens.
-- HF Hub: Container Repos, Inference Providers via OpenRouter, improved search.
+- DeepSeek V4.1 Flash packaging wave (Unsloth GGUF, EXL3 for dual high-VRAM cards with CPU offload).
+- Decision model category heating up: NVIDIA Nemotron 3.5 Decision, Google Gemini Decision 2, plus prior Clef 2 / others.
+- Browser-native diffusion (Diffusers.js) and tiny TTS (Phonon).
+- Reward models and edge SLMs continuing.
+- Day-0/strong support expected for new opens in vLLM, llama.cpp, Unsloth.
+- HF Hub continues high model volume (millions of derivatives).
 
-## Research (recent arXiv / HF Papers ~Dec 13-14 focus)
-- **CMU Structured Agent Distillation**: Splits ReAct into [REASON]/[ACT] spans with separate KL + gradient projection. Small students retain teacher decision quality (e.g. +4.3% on ALFWorld). Accepted AAMAS 2026.
-- **Mini-Frontier-Lab**: Agents automating full AI research + training LLMs from scratch reach expert bar on only ~1-3.4% of tasks (preprint arXiv:2612.17333).
-- HF Daily Papers: 3D Coding: Foundations... still high/top; PyRUA-Coder (real-time robot-use agent); Understanding Latent Knowledge in Foundation Models.
-- Meta Universal Brain Model (five types of brain signals / neuroimaging).
-- Ongoing: agent harnesses (Harness² from Google/Northwestern — rule screening without weight changes), belief-grounded agents, video generation consistency (Object Anchor), multimodal search.
+## Research (recent arXiv / HF Papers ~Dec 15-16 focus)
+- **OpenPhysics-Bench** (arXiv:2612.18501, HF Daily Papers #1): Benchmark of 50 physics research tasks (41 open problems) with programmatic verifiers. Across 1,200 six-hour agent runs (20 model-harness configs), agents advanced beyond literature references on 30/41 open problems and produced 35 new verified scientific results (e.g., optimal distances for quantum error-correcting codes, proofs of periodic three-body orbits, charge configurations beating Maxwell conjecture). Stronger on proofs/certified computations than pure new constructions. Top models (GPT-6.x, Claude, Gemini) lead.
+- **ArtRL (Meta Superintelligence Labs / UC Berkeley / Princeton)**: Coding-agent-in-the-loop RL that rewrites tasks (instruction, env, solution, verifier) when signal dies. Boosts Qwen3.5-9B from 22.2% to 40.2% on Terminal-Bench 2.1 (vs 31% fixed-task RL). Gains scale to larger models.
+- **NexTron**: GPU-agnostic training engine for frontier models (Physion Labs). New paradigm claims.
+- Other: Verified GPU kernels (KCert), continued agent/robotics/world-model activity. HF papers led by OpenPhysics-Bench.
 
 ## Free GPUs, Hosting & Developer Tools
-**Free / low-cost compute (as of Dec 14 2026):**
+**Free / low-cost compute (as of Dec 16 2026):**
 - **Kaggle Notebooks**: ~30 GPU hours/week on 2×T4 (sessions ≤12h). Most reliable free quota for experiments and fine-tuning.
 - Google Colab free: T4 when available; session/quota limits (not guaranteed, up to ~12h).
-- Hugging Face ZeroGPU: Shared NVIDIA RTX Pro 6000 Blackwell. Free accounts ~5 minutes/day for Gradio Spaces demos; PRO increases. Free accounts can host limited ZeroGPU Spaces.
+- Hugging Face ZeroGPU: Shared NVIDIA RTX Pro 6000 Blackwell (48/96GB slices). Free accounts ~5 minutes/day for Gradio Spaces demos; can host up to 2 ZeroGPU Spaces (account >30 days). PRO ~40 min. Excellent for short high-VRAM demos.
 - Modal: $30 free compute credits/month on Starter.
 - Lightning AI: Free studios + credits (up to ~50 GPU hours on T4 + free Studio).
-- Others: Cloudflare Workers AI (10k neurons/day), Groq free tier, Google AI Studio, OpenRouter free models, NVIDIA NIM free endpoints, Paperspace limited, SageMaker Studio Lab limited.
-- Local stacks: llama.cpp, Ollama, vLLM, SGLang, MLX, Unsloth GGUFs. Excellent day-0 support for new open models including Qwen4-35B-A3B (Basalt/QAT), ZAYA, Nanbeige, LFM3, Kanana, ACE-Music, ETA0, etc.
-- Promos: Claude Duet $500/week credit (Dec 10–Jan 8 for eligible paid users); various startup GPU credits (Together, fal, Baseten, etc.).
+- Others: Cloudflare Workers AI (10k neurons/day), Groq free tier (fast LPU), Google AI Studio, OpenRouter free models, NVIDIA NIM free endpoints, Paperspace limited, SageMaker Studio Lab limited.
+- Local stacks: llama.cpp, Ollama, vLLM, SGLang, MLX, Unsloth GGUFs. Strong support for DeepSeek V4.1 Flash (GGUF/EXL3), Qwen4 variants, new reward/edge models.
+- New tools: Diffusers.js (browser WebGPU diffusion); Copilot cloud sessions with computer use (desktop apps + browser).
 
 **Hosting & tools:**
-- Open weights: Qwen4 family + new quants, Nanbeige, LFM3, ZAYA, Kanana, ACE-Music, Dexter, Inkling, Clef 2, ETA0, MolmoAct2, etc.
-- Inference: Strong Transformers / vLLM / llama.cpp / Ollama / Unsloth support. HF Spaces / Gradio + ZeroGPU for free high-end demos.
-- Coding/agent tools: GitHub Copilot (GPT-6.3 Astra GA + Decision Models preview), Claude Code / Duet, OpenAI Codex, Cursor, Cline, Amp (persistent mode), Hermes Agent v1.0.3.
-- Decision models: Cloudflare Clef 2, GitHub Copilot decision models (structured scoring/routing).
+- Open weights: DeepSeek V4.1 Flash + quants, Nemotron Decision, Qwen4 family, Phonon TTS, Kreflux Reward, SLM4ALL, Crashstral, etc.
+- Inference: Strong Transformers / vLLM / llama.cpp / Ollama / Unsloth support. HF Spaces / Gradio + ZeroGPU for free high-end demos. Browser-native via Diffusers.js.
+- Coding/agent tools: GitHub Copilot computer use in cloud sessions; free Gemini Agent; OpenAI Skydive (Mac computer use); Claude Code / others.
+- Decision models: Nemotron 3.5 Decision, Gemini Decision 2, Cloudflare Clef 2 — for structured agent routing.
 
 ## Trending Themes
-- Frontier persistent agents + cost efficiency: GPT-6.3 Astra's long-horizon mode and strong coding at low cost continue to lead.
-- Efficient open models & quantization: Qwen4-35B-A3B wave with Basalt single-file Blackwell packs and QAT GGUFs claiming near-lossless quality. Local deployment remains practical.
-- Robotics & embodied AI: MolmoAct2, ETA0-27B robot control, Microduck hardware, world-action models.
-- 3D & multimodal: Direct3D-v3 rising, depth models (MoGe), spatial VLMs.
-- Fully open research models and limits of automation: Mini-Frontier-Lab low expert success; structured distillation for smaller agents.
+- DeepSeek open MoE dominance: V4.1 Flash (MIT, long context, coding gains) + aggressive quantization/packaging for local dual-GPU runs.
+- Decision models for agents: Probabilistic scoring (not generation) for fast/cheap routing, safety, and tool choice. NVIDIA, Google, Cloudflare active.
+- Autonomous scientific research: OpenPhysics-Bench shows agents making verifiable advances on open physics problems (proofs, certified results).
+- Efficient edge & browser AI: Tiny TTS, 135M SLMs, Diffusers.js WebGPU, ZeroGPU demos.
 - Free/low-cost compute stable (Kaggle primary for training; ZeroGPU for demos); local inference stacks critical. Always independently verify benchmarks, licenses, VRAM needs, and availability.
 
 ---

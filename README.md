@@ -24,12 +24,12 @@ Curated AI news, model releases, research, and developer tools — maintained as
 3. **Append** a short dated delta to the current month’s file under `archive/`.
 4. Do **not** create a new dated `.md` for every day.
 
-## Latest highlights (as of 2026-12-14)
+## Latest highlights (as of 2026-12-16)
 
-- **OpenAI GPT-6.3 Astra** — Continues leading: native audio/video + persistent mode (>24h), tops Terminal-Bench 4.1 at low cost, high Agent/BenchLeader scores. 3x limits, in Copilot/Amp.
-- **Qwen4 quant wave** — Basalt single-file Blackwell packs + QUASAR-QAT GGUFs claiming near-BF16 quality. Still #1 on HF trending.
-- **Robotics** — Ai2 MolmoAct2 (action reasoning + dataset), Shanghai ETA0-27B open robot arm control, HF Microduck robots shipping.
-- **Research** — CMU Structured Agent Distillation; Mini-Frontier-Lab low expert success on full automation; 3D Coding top HF papers.
-- **Free GPUs / tools** — Kaggle (~30h/week), Colab, HF ZeroGPU (Blackwell), Modal ($30/mo) stable. Strong local stacks (Unsloth, llama.cpp, etc.).
+- **DeepSeek-V4.1-Flash-1214** — #1 HF trending; MIT open weights, 1M context, coding gains; Unsloth/EXL3 packaging for local dual-GPU.
+- **NVIDIA Nemotron 3.5 Decision** — Open 8B probability decision model for agents (~18ms latency).
+- **Google Lyria 4 + Gemini Decision 2** — Editable music model; frontier decision model. Free Gemini Agent rolling out.
+- **OpenPhysics-Bench** — Agents advance 30/41 open physics problems + 35 new verified results (HF #1 paper).
+- **Free GPUs / tools** — Kaggle (~30h/week), HF ZeroGPU (Blackwell 5min/day), Colab, Modal stable. Diffusers.js browser diffusion; strong local stacks for DeepSeek/Qwen4.
 
 See [CURRENT.md](CURRENT.md) for the full snapshot.

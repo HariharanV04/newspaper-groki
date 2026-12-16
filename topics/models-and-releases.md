@@ -2,9 +2,46 @@
 
 Living document. New entries go at the top. Older entries are refined or marked superseded rather than duplicated.
 
-**Last refined:** 2026-12-14
+**Last refined:** 2026-12-16
 
 ---
+
+## New / Stabilizing Infrastructure (Dec 15-16)
+
+### DeepSeek-V4.1-Flash-1214 (Dec 14+, dominating Dec 16)
+- **Type:** Open multimodal MoE (image-text-to-text). MIT license. ~763B total, 1M context.
+- **Role:** Strong coding/agent gains (Terminal-Bench 4.1 ~61.1). Gravity well on HF.
+- **Status:** Official weights + Unsloth Dynamic 3.0 GGUF + EXL3 3bpw (dual RTX PRO 6000 optimized, host RAM pin). Day-0 local support.
+
+### NVIDIA Nemotron 3.5 Decision (Dec 15)
+- **Type:** Open 8B decision model (probabilities, not text). OpenMDW 1.1.
+- **Role:** Fast agent option scoring (~18ms on RTX PRO 6000). Fast/accurate modes. For routing/safety.
+- **Status:** On HF (NVFP4/BF16), OpenRouter, NIM, vLLM.
+
+### Google Gemini Decision 2 & Lyria 4 (Dec 15)
+- **Type:** Frontier decision model (multimodal probabilities); music generation/editing model (plan-then-generate, section edits).
+- **Role:** Decision for structured judgments; Lyria for creative audio with control.
+- **Status:** Live in Gemini API / AI Studio / Flow / YouTube. Decision ~$0.10/1M in.
+
+### Kreflux-Reward-9B (Dec 15)
+- **Type:** Scalar reward model on Qwen3.5-9B (vision stripped). Apache-2.0.
+- **Role:** Single-pass preference scoring. Strong RewardBench gains (factuality/safety).
+- **Status:** Open on HF. Fits 24GB.
+
+### Phonon TTS (Gradium) & SLM4ALL-v1 (Dec 15)
+- **Type:** Tiny open TTS (4.5M–13M, edge/microcontroller); 135M Llama-compatible edge model.
+- **Role:** Real-time on Pi; fast local inference.
+- **Status:** Open on HF.
+
+### Diffusers.js & Mistral Crashstral (Dec 15)
+- **Type:** Browser WebGPU diffusion library; vehicle crash physics model.
+- **Role:** Client-side gen; sim acceleration (far fewer samples needed).
+- **Status:** Open source / open weights.
+
+### Qwen4-35B-A3B (ongoing as of Dec 16)
+- Continues high on HF trending (#2) with uncensored/GGUF/quant variants. Multimodal MoE (~35B / ~3B active), 1M context, Apache 2.0. Excellent local support.
+
+[Prior entries from Dec 13-14 retained below for continuity. See git history for complete prior content.]
 
 ## New / Stabilizing Infrastructure (Dec 13-14)
 
@@ -48,51 +85,4 @@ Living document. New entries go at the top. Older entries are refined or marked 
 - **Role:** Open releases on Hugging Face.
 - **Status:** Available on HF.
 
-### Qwen4-35B-A3B (ongoing as of Dec 14)
-- Continues as clear #1 on HF trending with strong GGUF/FP8/Basalt/QAT/uncensored activity. Multimodal MoE (~35B total / ~3B active), 1M context, Apache 2.0. Excellent local inference support. Direct3D-v3 and other specialized models rising.
-
 [Prior entries from Dec 12-13 retained below for continuity. See git history for complete prior content.]
-
-## New / Stabilizing Infrastructure (Dec 12-13)
-
-### OpenAI GPT-6.3 Astra (Dec 11-12, 2026)
-- **Type:** Proprietary frontier model. Native audio/video tokens. Persistent mode (>24h autonomous).
-- **Role:** Strong coding (Terminal-Bench 4.1 67.3% at low cost), AA Index 64 (#2). 3x ChatGPT limits, same API pricing. Available in ChatGPT, Codex, API, GitHub Copilot.
-- **Status:** Rolling out. System card Critical cyber / High bio/self-improve.
-
-### ACE-Music-V1-Flash (Dec 12, 2026)
-- **Type:** Local song generator. Qwen3.5-2B looped transformer. Runs on 8GB GPU.
-- **Role:** Claims top on Artificial Analysis vocals. Prompt-to-song.
-- **Status:** Open on Hugging Face. Rising in trending.
-
-### thinkingmachines/Inkling-2-Mini-Base (Dec 11-12, 2026)
-- **Type:** Pretrained base of Inkling 2 Mini (26.4B MoE). Apache-2.0, unaligned.
-- **Role:** Foundation for character/post-training research. Text+image in.
-- **Status:** Open on Hugging Face.
-
-### SteelmanLabs/Dexter-1-0.8B (Dec 12, 2026)
-- **Type:** Vision-language-action for computer use. 0.8B. MCP server included.
-- **Role:** Watches screen video, executes mouse actions from instruction.
-- **Status:** Open on Hugging Face.
-
-### Cloudflare Clef 2 (Dec 11, 2026)
-- **Type:** Decision model (Qwen4 MoE backbone, 65k context, 32 images). Apache 2.0.
-- **Role:** Choice scoring with images/JSON. Faster/cheaper on Workers AI.
-- **Status:** Hosted on Cloudflare Workers AI; weights open.
-
-### Aleph Alpha Bienenelfe-Mini (Dec 12, 2026)
-- **Type:** Small English-German MoE. All training stages published (Apache 2.0).
-- **Role:** Research recipe testing. Not for production.
-- **Status:** Multiple repos on Hugging Face.
-
-### InclusionAI Ling-3.2-flash (recent)
-- **Type:** 560B MoE (25B active), 1M context, multimodal.
-- **Role:** Strong multi-step coding/engineering benchmarks.
-- **Status:** Open on Hugging Face.
-
-### Ai2 Molmo 3 (Dec 3 / details Dec 12)
-- **Type:** Open 4B/8B VLMs with 3D spatial (depth, normals, grounding).
-- **Role:** Beats larger APIs on internal 3D evals. Full open (data/code/datasets).
-- **Status:** Apache 2.0 on Hugging Face.
-
-[Prior entries from Dec 10-11 retained below for continuity. See git history for complete prior content.]

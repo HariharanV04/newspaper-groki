@@ -2,9 +2,16 @@
 
 Living document of notable papers, findings, and directions. Entries are refined over time; new work is added at the top of relevant sections.
 
-**Last refined:** 2026-12-14
+**Last refined:** 2026-12-16
 
 ---
+
+## New Directions (Dec 15-16)
+
+- **OpenPhysics-Bench** (arXiv:2612.18501, HF Daily Papers #1): 50 verifiable physics research tasks (41 open). 1,200 agent runs (6h each) advanced 30/41 open problems and yielded 35 new verified results (quantum codes, three-body orbits, charge equilibria). Stronger on proofs/certified work. Programmatic + expert verification.
+- **ArtRL (Meta / Berkeley / Princeton)**: In-loop coding agent rewrites tasks lacking signal. Lifts Qwen3.5-9B Terminal-Bench 2.1 from 22.2% → 40.2% (vs fixed RL). Scales to larger models.
+- **NexTron**: GPU-agnostic frontier training engine introducing new training paradigm claims.
+- Ongoing: Verified GPU kernels (KCert), agent decision models, world models, robotics.
 
 ## New Directions (Dec 13-14)
 
@@ -15,15 +22,5 @@ Living document of notable papers, findings, and directions. Entries are refined
 - **HF Daily Papers**: 3D Coding survey remains high; PyRUA-Coder (real-time open-world robot-use agent); latent knowledge in foundation models.
 - **Meta Universal Brain Model**: Encoder for five types of brain signals / neuroimaging.
 - Ongoing: agent harnesses (Harness² rule screening without weight changes), belief-grounded skill retrieval (B-MEM), video consistency (Object Anchor), multimodal search benchmarks.
-
-## New Directions (Dec 12-13)
-
-- **OpenAI GPT-6.3 Astra**: Native multimodal (audio/video as tokens) + persistent mode enables long-horizon autonomous work (>24h), lifting hard math research scores. Cost-efficient frontier coding performance.
-- **FM-Pochi-32B**: First fully open 32B LLM (weights + data + code + checkpoints) to reach IMO medal level. Enables study of emergent math reasoning.
-- **Mini-Frontier-Lab**: Agents can attempt full AI research automation including training LLMs from scratch, but reach expert thresholds on only ~3.4% of tasks. Highlights limits of current RSI.
-- **Diffusion LLMs (ZAYA1.5, SC-dLLM)**: Self-speculative / block drafting + verification delivers speedups without separate draft models while preserving distribution.
-- **Dexter-1-0.8B**: Small VLA for screen understanding and cursor control with MCP. Advances practical computer-use agents.
-- **Bienenelfe-Mini stages**: Full publication of training stages for small MoE enables recipe research.
-- Ongoing high activity: agentic systems, physical video generation, 3D coding/representations (top HF Daily Papers), belief-grounded skill retrieval.
 
 [Prior sections and entries retained below for continuity. Prefer refining existing bullets over duplication.]
