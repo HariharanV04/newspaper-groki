@@ -2,9 +2,28 @@
 
 High-level themes. Updated when the landscape shifts; not a daily dump.
 
-**Last refined:** 2026-12-14
+**Last refined:** 2026-12-17
 
 ---
+
+## Dominant Themes (mid-Dec 2026, updated Dec 17)
+
+1. **Decision models for agents**  
+   Probabilistic scoring (not generation) for fast/cheap routing, safety, and tool choice. Multiple open (Nemotron 3.5 Decision, Sage-Decision-1.5) and frontier (Gemini Decision 2) entries. Category is heating up rapidly.
+
+2. **Efficient open large models and extreme compression**  
+   DeepSeek V4.1 Flash dominance with aggressive GGUF/EXL3 packaging. Ternary 6 GB 27B assistants, LoopRes layer reuse, and strong Qwen4 local support make high-capability open weights practical on consumer dual-GPU or even single-card setups.
+
+3. **Specialized frontier models**  
+   Gemini Titanium (gated cybersecurity, vulnerability discovery at scale), Gemini Live Duplex (full-duplex voice), and interactive world models (HappyOyster) show labs carving out dedicated capabilities beyond general chat.
+
+4. **Agent infrastructure and evaluation**  
+   Long-context trajectory evaluators (raven-1), durable harnesses, self-evolving post-training frameworks (Sage Evolve), and autoresearch indexes. Focus on making agents reliable and measurable at scale.
+
+5. **Stable free/low-cost compute alongside local stacks**  
+   Kaggle ~30h/week remains primary free GPU quota. HF ZeroGPU (Blackwell), Modal $30/mo, Colab, Lightning, NIM, Groq, OpenRouter free tiers continue. Local inference (llama.cpp, Unsloth GGUFs, MLX, vLLM) critical for privacy, cost, and edge.
+
+[Prior historical theme sections retained below for continuity.]
 
 ## Dominant Themes (mid-Dec 2026, updated Dec 14)
 
@@ -24,25 +43,6 @@ High-level themes. Updated when the landscape shifts; not a daily dump.
    Mini-Frontier-Lab shows agents still struggle to fully automate open-ended research (low expert-bar success). Structured distillation and full-stage open models (Bienenelfe-Mini, FM-Pochi) enable study of capabilities.
 
 6. **Stable free/low-cost compute alongside local stacks**  
-   Kaggle ~30h/week remains primary free GPU quota. HF ZeroGPU (Blackwell), Modal $30/mo, Colab, Lightning, NIM, Groq, OpenRouter free tiers continue. Local inference (llama.cpp, Unsloth GGUFs, MLX, vLLM) critical for privacy, cost, and edge.
-
-[Prior historical theme sections retained below for continuity.]
-
-## Dominant Themes (mid-Dec 2026, updated Dec 13)
-
-1. **Persistent long-horizon frontier agents**  
-   GPT-6.3 Astra introduces native audio/video perception and a persistent mode that works autonomously for over 24 hours, improving hard research and coding tasks at competitive cost. Advances practical long-running agent workflows.
-
-2. **Efficient open small/open models and specialized VLAs**  
-   Dexter 0.8B computer-use VLA, ACE-Music local song generation on 8GB, Kanana on-device omni, and diffusion LMs (ZAYA) show continued progress in practical high-capability open weights for edge, music, and agentic computer use.
-
-3. **Continued Qwen4 dominance on open uptake**  
-   Qwen4-35B-A3B remains clear #1 on HF trending with strong quantized (GGUF/FP8) and local support. Multimodal MoE with 1M context continues as the practical high-capability open baseline.
-
-4. **Fully open high-capability math models and limits of automation**  
-   FM-Pochi-32B is the first fully open model to reach IMO medal level. Mini-Frontier-Lab shows agents still struggle to fully automate open-ended LLM training (low expert-bar success rates).
-
-5. **Stable free/low-cost compute alongside local stacks**  
    Kaggle ~30h/week remains primary free GPU quota. HF ZeroGPU (Blackwell), Modal $30/mo, Colab, Lightning, NIM, Groq, OpenRouter free tiers continue. Local inference (llama.cpp, Unsloth GGUFs, MLX, vLLM) critical for privacy, cost, and edge.
 
 [Prior historical theme sections retained below for continuity.]
