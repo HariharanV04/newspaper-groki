@@ -2,7 +2,7 @@
 
 Living reference for free/low-cost GPUs, hosting, inference stacks, and developer tooling. Quotas and offerings change; update entries in place.
 
-**Last refined:** 2026-12-16
+**Last refined:** 2026-12-17
 
 ---
 
@@ -33,14 +33,14 @@ Living reference for free/low-cost GPUs, hosting, inference stacks, and develope
 | SageMaker Studio Lab | Limited GPU hours | ~4h/day approved accounts |
 | ModelScope / Baidu AI Studio / Paperspace Gradient | Additional free quotas / public GPU notebooks | Check current daily/one-time limits |
 
-**Notes (Dec 16):** Free GPU landscape remains stable. Kaggle continues as the most reliable weekly quota for training/experiments. Hugging Face ZeroGPU on Blackwell is excellent for short high-VRAM demos (DeepSeek EXL3, large VLMs). Day-0 local support (llama.cpp / Ollama / Unsloth / MLX / vLLM) is strong for new open models including DeepSeek-V4.1-Flash (GGUF/EXL3), Qwen4 variants, Nemotron Decision, Phonon TTS, Kreflux Reward. New: Diffusers.js for browser WebGPU generation; Copilot cloud computer use.
+**Notes (Dec 17):** Free GPU landscape remains stable. Kaggle continues as the most reliable weekly quota for training/experiments. Hugging Face ZeroGPU on Blackwell is excellent for short high-VRAM demos. Day-0 local support (llama.cpp / Ollama / Unsloth / MLX / vLLM) is strong for new open models including DeepSeek-V4.1-Flash (GGUF/EXL3), Qwen4 variants, Nemotron Decision, Sage-Decision, loyal-6gb (check ternary compatibility), Sabi-Noema. New agent tools: raven-1 (trajectory eval), HarnessAgent v2 (durable execution), tokenizers 1.0.
 
 ## Hosting & Serving
 
-- Strong day-0 support continues for recent opens: DeepSeek V4.1 Flash (Unsloth/EXL3), Qwen4 variants, Nemotron Decision, etc.
-- Local stacks (llama.cpp, Ollama, Unsloth GGUFs, MLX) critical for edge and privacy use of new small/efficient models.
+- Strong day-0 support continues for recent opens: DeepSeek V4.1 Flash (Unsloth/EXL3), Qwen4 variants, Nemotron Decision, Sage-Decision, etc.
+- Local stacks (llama.cpp, Ollama, Unsloth GGUFs, MLX) critical for edge and privacy use of new small/efficient models. Ternary builds may need special loaders.
 - HF Spaces + ZeroGPU remain the best free high-end demo path.
 - Browser-native: Diffusers.js (WebGPU diffusion from Hub).
-- Coding agents: GitHub Copilot cloud computer use; free Gemini Agent; OpenAI Skydive (Mac); Claude Code / others.
+- Coding agents: GitHub Copilot cloud computer use; free Gemini Agent; OpenAI Skydive (Mac); Claude Code / others; raven-1 for evaluation.
 
 [Prior detailed entries retained below for continuity. Edit in place when offerings change.]
