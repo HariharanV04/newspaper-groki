@@ -2,9 +2,17 @@
 
 Living document of notable papers, findings, and directions. Entries are refined over time; new work is added at the top of relevant sections.
 
-**Last refined:** 2026-12-16
+**Last refined:** 2026-12-17
 
 ---
+
+## New Directions (Dec 16-17)
+
+- **Theta**: Foundation model of neural networks. Family of transformer autoencoders (200M, 1B, 3B) pretrained on 170B weight tokens from 50,000 open-weight models. Encodes arbitrary network weights into a smooth 2× compressed latent and decodes back to functional weights.
+- **360°-JEPA**: Simple latent-prediction adapter over frozen DINOv3 for 360° panoramic geometry and semantics. Improves performance with no inference-cost change.
+- **OpenResearch Intelligence Index** (alphaXiv): Composite index tracking end-to-end autoresearch (science tasks + post-training + literature relevancy). Current Pareto: DeepSeek V4.1 Flash (lowest cost), GPT-6.1 Sol, Opus 5.5.
+- **HiDream Video** series and related world/action / physical intelligence papers continue high community upvote on HF Daily Papers.
+- Ongoing: agent harness minimalism, recursive multi-agent systems, self-evolving post-training (Sage Evolve), multi-agent zero-trust cyber frameworks.
 
 ## New Directions (Dec 15-16)
 
