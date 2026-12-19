@@ -2,7 +2,7 @@
 
 Living reference for free/low-cost GPUs, hosting, inference stacks, and developer tooling. Quotas and offerings change; update entries in place.
 
-**Last refined:** 2026-12-17
+**Last refined:** 2026-12-19
 
 ---
 
@@ -29,18 +29,19 @@ Living reference for free/low-cost GPUs, hosting, inference stacks, and develope
 | Startup programs | Credit grants | Vary (e.g. Inference.net up to $10k, Hostkey GPU grants, Novita, Google/AWS/Microsoft, GMI Cloud, fal, Together AI, Baseten, etc.). Denvr AI, Runpod Growth, Modal for Startups, NVIDIA Inception, Vast.ai match open. |
 | RunPod / Vast.ai / Lambda / Nebius | Cheap spot / on-demand GPUs | H100 ~$3.8-4.5/hr typical; Shadeform marketplace from ~$2.73/hr H100 |
 | **Together AI Preemptible** | Same NVIDIA GPUs as on-demand at flat 50% rate | Interruptible; 5-min drain/SIGTERM for checkpoint; auto-refill; sub-hourly billing. For training/batch/sweeps. K8s/Slurm. |
+| **Hostinger GPU Hosting** (new, Dec 16+) | Hourly pay-as-you-go single Nvidia GPUs | From ~$0.42/hr, no subscription, integrated dashboard, dedicated or shared, storage included. For solo developers. |
 | Leafcloud (emerging) | Free Blackwell slices (waitlist) | 50h/month planned for RTX PRO 6000 slices |
 | SageMaker Studio Lab | Limited GPU hours | ~4h/day approved accounts |
 | ModelScope / Baidu AI Studio / Paperspace Gradient | Additional free quotas / public GPU notebooks | Check current daily/one-time limits |
 
-**Notes (Dec 17):** Free GPU landscape remains stable. Kaggle continues as the most reliable weekly quota for training/experiments. Hugging Face ZeroGPU on Blackwell is excellent for short high-VRAM demos. Day-0 local support (llama.cpp / Ollama / Unsloth / MLX / vLLM) is strong for new open models including DeepSeek-V4.1-Flash (GGUF/EXL3), Qwen4 variants, Nemotron Decision, Sage-Decision, loyal-6gb (check ternary compatibility), Sabi-Noema. New agent tools: raven-1 (trajectory eval), HarnessAgent v2 (durable execution), tokenizers 1.0.
+**Notes (Dec 19):** Free GPU landscape remains stable. Kaggle continues as the most reliable weekly quota for training/experiments. Hugging Face ZeroGPU on Blackwell is excellent for short high-VRAM demos. Day-0 local support (llama.cpp / Ollama / Unsloth / MLX / vLLM / muse-inference) is strong for new open models including Muse Glimmer 1.5 (local agentic priority), DeepSeek-V4.1-Flash (GGUF/EXL3), Qwen4 variants, Nemotron Decision, Mistral NemoChonk, Sabi-Noema. New hourly single-GPU option from Hostinger. New agent tools continue to emphasize reliability and evaluation.
 
 ## Hosting & Serving
 
-- Strong day-0 support continues for recent opens: DeepSeek V4.1 Flash (Unsloth/EXL3), Qwen4 variants, Nemotron Decision, Sage-Decision, etc.
-- Local stacks (llama.cpp, Ollama, Unsloth GGUFs, MLX) critical for edge and privacy use of new small/efficient models. Ternary builds may need special loaders.
+- Strong day-0 support continues for recent opens: Muse Glimmer 1.5 (muse-inference + major stacks), DeepSeek V4.1 Flash (Unsloth/EXL3), Qwen4 variants, Nemotron Decision, Mistral NemoChonk, etc.
+- Local stacks (llama.cpp, Ollama, Unsloth GGUFs, MLX, muse-inference) critical for edge and privacy use of new small/efficient models. Ternary builds may need special loaders.
 - HF Spaces + ZeroGPU remain the best free high-end demo path.
 - Browser-native: Diffusers.js (WebGPU diffusion from Hub).
-- Coding agents: GitHub Copilot cloud computer use; free Gemini Agent; OpenAI Skydive (Mac); Claude Code / others; raven-1 for evaluation.
+- Coding agents: GitHub Copilot cloud computer use; free Gemini Agent; OpenAI Skydive (Mac); Claude Code / others; evaluation tools for trajectories.
 
 [Prior detailed entries retained below for continuity. Edit in place when offerings change.]
