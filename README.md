@@ -24,14 +24,14 @@ Curated AI news, model releases, research, and developer tools — maintained as
 3. **Append** a short dated delta to the current month’s file under `archive/`.
 4. Do **not** create a new dated `.md` for every day.
 
-## Latest highlights (as of 2026-12-18)
+## Latest highlights (as of 2026-12-19)
 
-- **Mistral 5 Nano & Flash (NemoChonk)** — Open-weight efficient models with NVIDIA (95B/422B, 1M ctx). Challenge Chinese open frontier on cost/speed; Nano on single H100.
-- **Anthropic Claude Conjectures** — ~270 biology claims from agents + up to $100M for verification.
+- **Meta Muse Glimmer 1.5** — 30B dense open-weight (Apache 2.0) multimodal local agentic/coding model. 1M context, runs on single consumer GPU or 32GB Mac, leads <40B on AA Index (~31), strong agentic coding gains, quantized + muse-inference.
+- **Google Gemini Helium** — New midrange model with strong AutomationBench performance.
+- **OpenAI GPT-Live-1.2** — Full-duplex live video/audio model (ChatGPT voice default).
+- **Mistral 5 Nano & Flash (NemoChonk)** — Efficient open MoE with NVIDIA, competitive with larger Chinese models at lower cost/speed; Nano on single H100.
 - **DeepSeek-V4.1-Flash-1214** — Still #1 HF trending; MIT, 1M context, strong packaging for local.
-- **NVIDIA Nemotron 3.5 Decision** — Open 8B probability decision model for agents (tied #1 open <10B on AA).
-- **Sabi-Noema-1.5** — LoopRes 27B (fits single card), strong agentic claims.
-- **Research** — FWEM (1M-token recall constant mem); Implicit Neural Tokenizers; MolmoWeb2 open visual web agents; StreamDuo.
-- **Free GPUs / tools** — Kaggle (~30h/week), HF ZeroGPU (Blackwell 5min/day), Colab, Modal stable. Strong local stacks for new opens.
+- **Research** — Single vs multi-agent efficiency, agent memory revocation, harness livelock, local personal agents.
+- **Free GPUs / tools** — Kaggle (~30h/week), HF ZeroGPU (Blackwell 5min/day), Colab, Modal stable. Hostinger hourly single GPUs. Strong local stacks for Muse Glimmer and new opens.
 
 See [CURRENT.md](CURRENT.md) for the full snapshot.
