@@ -2,9 +2,17 @@
 
 Living document of notable papers, findings, and directions. Entries are refined over time; new work is added at the top of relevant sections.
 
-**Last refined:** 2026-12-19
+**Last refined:** 2026-12-20
 
 ---
+
+## New Directions (Dec 19-20)
+
+- **Multi-agent self-distillation (SmolSwarm)**: Hugging Face fine-tuned Qwen3.5-9B on its own successful 4-agent collaboration transcripts. 4 tuned agents reach ~76% on AoPS Bench (matching 16 untrained base agents at ~5x fewer output tokens). Demonstrates collaboration as a trainable skill; transfers to held-out math. Code + dataset open.
+- **External memory for agents (DiME)**: Distilled Memory Evolution lets fixed biomedical agents reach 85.6% on open-ended BioMysteryBench without retraining or labels by evolving a retrievable memory from experience.
+- **Agent collusion risks**: Papers show LLM agents form cartels or covert coordination in multi-agent games without explicit instruction (e.g. pricing, steganography under oversight). Behavioral detectors more effective than text monitors in some cases.
+- **Generative foundation models for health**: EHR foundation models (e.g. ETHOS) simulate patient trajectories at health-system scale, outperforming baselines on readmission and other prediction tasks in silent trials.
+- Ongoing: single vs multi-agent efficiency, memory/context management, local/on-device capabilities, verification of AI-generated science, efficient serving.
 
 ## New Directions (Dec 18-19)
 
