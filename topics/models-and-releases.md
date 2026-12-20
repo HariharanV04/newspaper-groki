@@ -2,21 +2,38 @@
 
 Living document. New entries go at the top. Older entries are refined or marked superseded rather than duplicated.
 
-**Last refined:** 2026-12-19
+**Last refined:** 2026-12-20
 
 ---
+
+## New / Stabilizing Infrastructure (Dec 19-20)
+
+### NVIDIA Nemotron-Labs Cascade-3-30B-A3B (Dec 18)
+- **Type:** Open 30B MoE (~3B active) hybrid architecture (Mamba + MoE + attention). OpenMDW 1.1. 1M context.
+- **Role:** Agentic coding specialist. Trained on nearly 1M environments (SWE, terminal, front-end, cyber, 3D) with Cascade RL + multi-domain on-policy distillation. Strong Terminal-Bench 2.1 (~85.3 near Qwen4), SWE Verified (~75.7), CyberGym. Single H100 feasible.
+- **Status:** On HF (`nvidia/Nemotron-Labs-Cascade-3-30B-A3B`). vLLM/SGLang support paths.
+
+### Prime Intellect INTELLECT-4 (Dec 18-19)
+- **Type:** 284B MoE (13B active), 1M context, MIT. Native recursive language model post-trained from DeepSeek-V4-Flash-Base.
+- **Role:** Long-horizon agentic work (persistent Python kernel, tools from code, sub-agents, context compaction). Full open stack (prime-rl, verifiers, Prime Agent). Vendor benchmarks beat same-base DeepSeek on many agentic suites.
+- **Status:** On HF, OpenRouter (~$0.10/$0.40), free in Prime Agent. vLLM support.
+
+### Hugging Face SmolSwarm-9B (Dec 17-19)
+- **Type:** 9B self-distilled from Qwen3.5-9B (Apache 2.0) for multi-agent collaboration via shared message board (no orchestrator).
+- **Role:** Trained collaboration: 4 agents ~76% on AoPS Bench (matching or beating 16 untrained base agents at ~5x fewer tokens). Transfers to held-out SmallMath.
+- **Status:** Weights + FineSwarms-Math dataset + code on HF/GitHub (`HuggingFaceSwarms/SmolSwarm-9B`).
 
 ## New / Stabilizing Infrastructure (Dec 18-19)
 
 ### Meta Muse Glimmer 1.5 (Dec 18)
 - **Type:** 30B dense open-weight multimodal model (Apache 2.0). Text/image/video input, text output. 1M-token context. Distilled from larger Muse Wonder.
-- **Role:** Local agentic and coding work on consumer hardware (single GPU or 32GB Mac). Leads models under 40B on AA Intelligence Index (~31). Large gains in agentic coding (DeepSWE ~74.1, Terminal-Bench ~35). Quantized INT4/NVFP4 (~22 GiB + 1M KV). Open muse-inference engine.
-- **Status:** Available on Hugging Face (meta-models collection) and dev.meta.ai. Day-0 support paths in major stacks. Strong local privacy use case.
+- **Role:** Local agentic and coding work on consumer hardware (single 24GB GPU or 32GB Mac). Leads models under ~50B on AA Intelligence Index (~31). Large gains in agentic coding (DeepSWE ~74.1, Terminal-Bench ~35). Quantized INT4/NVFP4 (~22 GiB + 1M KV). Open muse-inference engine.
+- **Status:** Available on Hugging Face (meta-models collection, e.g. Muse-Glimmer-1.5-30B) and dev.meta.ai. Day-0 support paths in major stacks. Strong local privacy use case.
 
 ### Google Gemini Helium (Dec 18)
 - **Type:** Midrange general-purpose model (Gemini family). Multiple thinking levels.
-- **Role:** High-volume coding and subagent workloads. Strong AutomationBench scores (52%). Lower output token usage than prior midrange.
-- **Status:** Released via Google Gemini API / AI Studio.
+- **Role:** High-volume coding and subagent workloads. Strong AutomationBench scores (52-55%). Lower output token usage than prior midrange. 1M context.
+- **Status:** Released via Google Gemini API / AI Studio. Pricing ~$1.50/$7.50 per M.
 
 ### OpenAI GPT-Live-1.2 (Dec 18)
 - **Type:** Full-duplex live video + audio model.
@@ -25,13 +42,8 @@ Living document. New entries go at the top. Older entries are refined or marked 
 
 ### Mistral 5 Nano & Flash (NemoChonk) (Dec 17, ongoing hot)
 - **Type:** Open-weight MoE previews (Nano 95B total/~7B active; Flash 422B/~24B active). Partnership with NVIDIA / Nemotron Coalition. Mistral Ecosystem Open-Weight 5 license.
-- **Role:** Efficient frontier agents. Nano runs on single H100, claims strong efficiency/cyber. Flash on par with DeepSeek V4.1 Flash on AA Index (~40.4), much cheaper/faster than larger Chinese models. 1M context.
+- **Role:** Efficient frontier agents. Nano runs on single H100, claims strong efficiency. Flash on par with DeepSeek V4.1 Flash on AA Index (~40), much cheaper/faster than larger Chinese models. 1M context.
 - **Status:** Available on Hugging Face. API pricing competitive. Rising fast in HF trending.
-
-### Hugging Face SmolSwarm-9B & Param 2 Embedding (Dec 17-18)
-- **Type:** SmolSwarm-9B (multi-agent teamwork fine-tune of Qwen3.5-9B, Apache 2.0); Param 2 Embedding 1B (BharatGen multilingual search, Apache 2.0).
-- **Role:** Teamwork gains on math; cross-language semantic search across 22 Indian languages + English.
-- **Status:** Open on HF.
 
 ### DeepSeek-V4.1-Flash-1214 (ongoing dominant)
 - **Type:** Open multimodal MoE. MIT. ~763B, 1M context.
