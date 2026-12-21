@@ -2,7 +2,7 @@
 
 Living reference for free/low-cost GPUs, hosting, inference stacks, and developer tooling. Quotas and offerings change; update entries in place.
 
-**Last refined:** 2026-12-19
+**Last refined:** 2026-12-21
 
 ---
 
@@ -34,7 +34,7 @@ Living reference for free/low-cost GPUs, hosting, inference stacks, and develope
 | SageMaker Studio Lab | Limited GPU hours | ~4h/day approved accounts |
 | ModelScope / Baidu AI Studio / Paperspace Gradient | Additional free quotas / public GPU notebooks | Check current daily/one-time limits |
 
-**Notes (Dec 19):** Free GPU landscape remains stable. Kaggle continues as the most reliable weekly quota for training/experiments. Hugging Face ZeroGPU on Blackwell is excellent for short high-VRAM demos. Day-0 local support (llama.cpp / Ollama / Unsloth / MLX / vLLM / muse-inference) is strong for new open models including Muse Glimmer 1.5 (local agentic priority), DeepSeek-V4.1-Flash (GGUF/EXL3), Qwen4 variants, Nemotron Decision, Mistral NemoChonk, Sabi-Noema. New hourly single-GPU option from Hostinger. New agent tools continue to emphasize reliability and evaluation.
+**Notes (Dec 21):** Free GPU landscape remains stable. Kaggle continues as the most reliable weekly quota for training/experiments. Hugging Face ZeroGPU on Blackwell is excellent for short high-VRAM demos. Day-0 local support (llama.cpp / Ollama / Unsloth / MLX / vLLM / muse-inference) is strong for new open models including Muse Glimmer 1.5 (local agentic priority), DeepSeek-V4.1-Flash (GGUF/EXL3), Qwen4 variants, Nemotron Decision, Mistral NemoChonk, Sabi-Noema. New hourly single-GPU option from Hostinger. New agent tools continue to emphasize reliability and evaluation.
 
 ## Hosting & Serving
 
