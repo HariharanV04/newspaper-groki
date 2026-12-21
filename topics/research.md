@@ -2,9 +2,16 @@
 
 Living document of notable papers, findings, and directions. Entries are refined over time; new work is added at the top of relevant sections.
 
-**Last refined:** 2026-12-20
+**Last refined:** 2026-12-21
 
 ---
+
+## New Directions (Dec 21)
+
+- **Speech deepfake detection (AASIST4)**: Large-scale study showing detectors that look solved on their own benchmarks break down on audio from new generators, languages, and channels. Releases model, code, data, and Arena.
+- **ARC-AGI-3D**: Physics-based benchmark for task execution from abstract goals in simulated 3D environments (12 scenes, 5 domains, 48 tasks). Probes rule discovery, planning, memory, and emergencies via standard vs abstract prompts.
+- **ESPA**: Efficient and Secure Personal Assistant approach for running trillion-parameter models on consumer devices, addressing privacy concerns of cloud inference.
+- Ongoing: agent reliability (memory, harnesses, single vs multi), local/on-device capabilities, verification of AI science, multi-agent coordination.
 
 ## New Directions (Dec 19-20)
 
