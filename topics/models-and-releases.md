@@ -2,9 +2,19 @@
 
 Living document. New entries go at the top. Older entries are refined or marked superseded rather than duplicated.
 
-**Last refined:** 2026-12-20
+**Last refined:** 2026-12-21
 
 ---
+
+## New / Stabilizing Infrastructure (Dec 21)
+
+### Hugging Face Trending Update (as of Dec 21)
+- DeepSeek-V4.1-Flash-1214 remains #1.
+- Mistral NemoChonk Nano and Flash previews continue strong rise.
+- Muse Glimmer 1.5 and its GGUF packs climbing.
+- LoyalAI loyal-6gb (ternary compression), Apple FLiTo (image-to-3D), NVIDIA Cascade-3, ACE-Music also notable.
+
+[Prior sections from Dec 19-20 and earlier retained below for continuity.]
 
 ## New / Stabilizing Infrastructure (Dec 19-20)
 
