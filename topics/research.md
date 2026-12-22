@@ -2,9 +2,20 @@
 
 Living document of notable papers, findings, and directions. Entries are refined over time; new work is added at the top of relevant sections.
 
-**Last refined:** 2026-12-21
+**Last refined:** 2026-12-22
 
 ---
+
+## New Directions (Dec 22)
+
+- **Agent harness verification (vHarness)**: First formalization of a real agent harness (e.g. DeepSeek-style) via microkernel architecture for verification.
+- **TwinEnv-Bench**: Counterfactual evaluation of reactive and proactive environment adaptation in software agents, going beyond greenhouse sandboxes.
+- **Recursive Task Evolution**: Learner-guided task construction for terminal agents; agents help identify needed next training tasks.
+- **FEAL (First Exam for Agentic Laboratories)**: Agents face scientific lab tasks; high failure rates often from misreading measurements or insufficient evidence. Safety violations noted in some runs.
+- **Cirrus-Search**: Self-improving search agents via policy-guided task synthesis (uses own results to set next question difficulty). Strong BrowseComp scores.
+- **Web2LongTraj**: Scaling long-horizon agent trajectories from natural web corpora for mid-training (corpus-first approach).
+- Ongoing high: AASIST4 speech deepfake detection; ARC-AGI-3D abstract 3D task execution; Recurva RSI infrastructure.
+- Themes: agent verification and reliability, self-improving systems, long-horizon scaling, embodied/robotics models.
 
 ## New Directions (Dec 21)
 
