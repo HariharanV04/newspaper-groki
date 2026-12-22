@@ -24,17 +24,15 @@ Curated AI news, model releases, research, and developer tools — maintained as
 3. **Append** a short dated delta to the current month’s file under `archive/`.
 4. Do **not** create a new dated `.md` for every day.
 
-## Latest highlights (as of 2026-12-21)
+## Latest highlights (as of 2026-12-22)
 
-- **Meta Muse Glimmer 1.5** — 30B dense open-weight (Apache 2.0) multimodal local agentic/coding model. 1M context, runs on single consumer GPU or 32GB Mac, leads <50B on AA Index (~31), strong agentic coding gains, quantized + muse-inference. High HF trending.
-- **Mistral 5 Nano & Flash (NemoChonk)** — Efficient open MoE with NVIDIA, competitive with larger Chinese models at lower cost/speed; Nano on single H100.
-- **NVIDIA Nemotron-Labs Cascade-3** — 30B MoE (~3B active) agentic coding specialist, strong Terminal-Bench, OpenMDW 1.1.
-- **Prime Intellect INTELLECT-4** — 284B/13B-active MIT recursive agent model with full open post-training stack; long-horizon work, OpenRouter available.
-- **HF SmolSwarm-9B** — Self-distilled 9B for multi-agent collaboration; 4 agents match 16 untrained on math at far fewer tokens.
-- **Google Gemini Helium** — New midrange model with strong AutomationBench performance.
-- **OpenAI GPT-Live-1.2** — Full-duplex live video/audio model (ChatGPT voice default).
-- **DeepSeek-V4.1-Flash-1214** — Still #1 HF trending; MIT, 1M context, strong packaging for local.
-- **Research** — AASIST4 deepfake detection, ARC-AGI-3D, ESPA on-device models; multi-agent self-distillation efficiency, external memory for agents, collusion risks, generative biomedical models.
-- **Free GPUs / tools** — Kaggle (~30h/week), HF ZeroGPU (Blackwell 5min/day), Colab, Modal stable. Strong local stacks for Muse Glimmer, Cascade-3, NemoChonk, INTELLECT-4 and new opens.
+- **OpenAI GPT-Ada** — Frontier model (Voyager) for chip design (RISC-V cores ~5x faster in sim), large coding (375k-line JS engine), and physics advances (M-theory, Standard Model).
+- **Anthropic Claude Opus 5.6 / Sonnet 5.6** — Improved coding, spatial/visual reasoning, and computer use at same prices; new safeguards (some high-risk to older models).
+- **DeepSeek V4.1 Flash 1214** — Still #1 HF trending; low-cost on Together AI ($0.24/$0.96), 16B-active MoE, MIT, strong agents. Trained on Huawei + Nvidia.
+- **TaichuAI ZDTaichu5.1-4B** — Open 4B multimodal robotics model generating executable Python for robot control.
+- **Meta Muse Glimmer 1.5** — Continuing strong as 30B dense open local agentic model (Apache 2.0, single GPU/Mac).
+- **Mistral NemoChonk / NVIDIA Cascade-3** — Efficient open MoEs and coding specialists remain highly relevant.
+- **Research** — Agent harness verification (vHarness), TwinEnv-Bench, FEAL lab exam, self-improving search (Cirrus), long-horizon trajectories; AASIST4, ARC-AGI-3D ongoing.
+- **Free GPUs / tools** — Kaggle (~30h/week), HF ZeroGPU (Blackwell 5min/day), Colab, Modal stable. Strong local stacks. Security alert on malicious agent skills.
 
 See [CURRENT.md](CURRENT.md) for the full snapshot.
