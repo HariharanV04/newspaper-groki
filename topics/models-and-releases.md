@@ -2,9 +2,37 @@
 
 Living document. New entries go at the top. Older entries are refined or marked superseded rather than duplicated.
 
-**Last refined:** 2026-12-21
+**Last refined:** 2026-12-22
 
 ---
+
+## New / Stabilizing Infrastructure (Dec 22)
+
+### OpenAI GPT-Ada (Dec 21)
+- **Type:** Frontier model via new Voyager program. Specialized for complex engineering and scientific tasks.
+- **Role:** Chip design (RISC-V CPU cores ~5x faster in simulations vs reference, >2x prior Astra uplift); large-scale coding (375k-line JS engine from one prompt); physics advances (M-theory accelerating-universe models, full Standard Model simulation).
+- **Status:** Available through Voyager program. Not open weights.
+
+### Anthropic Claude Opus 5.6 and Sonnet 5.6 (Dec 21-22)
+- **Type:** Frontier models with improved coding, visual/spatial reasoning, and computer use. Same pricing as prior versions.
+- **Role:** Stronger agentic and 3D/spatial capabilities. New safeguards route some high-risk requests (e.g. capabilities research) to older models; tested "speed limit" pause. Discussion/backlash on restrictions.
+- **Status:** Released via Anthropic API / Claude.ai.
+
+### TaichuAI ZDTaichu5.1-4B (Dec 21)
+- **Type:** Open 4B multimodal embodied foundation model (text/image/video → reasoning/plans/executable Python for robots). Qwen3.5-4B + C-RADIOv4-H.
+- **Role:** Physical-world understanding and long-horizon robot control. Strong spatial/embodied benchmark gains vs larger prior model.
+- **Status:** Fully open on Hugging Face and ModelScope. Code on GitHub.
+
+### Kimi K3.2 Flash (Dec 22)
+- **Type:** Small low-cost model from Moonshot/Kimi. $0.30/M input, 1M context.
+- **Role:** Efficient general/reasoning model. AA Intelligence Index 43 (above median). Open weights forthcoming.
+- **Status:** Released; weights coming.
+
+### Hugging Face Trending Update (as of Dec 22)
+- DeepSeek-V4.1-Flash-1214 remains #1 (Together AI low-price availability, MIT, strong packaging).
+- Muse Glimmer 1.5, NemoChonk Nano/Flash, Qwen4 variants, NVIDIA Cascade-3 continue strong.
+
+[Prior sections from Dec 21 and earlier retained below for continuity.]
 
 ## New / Stabilizing Infrastructure (Dec 21)
 
@@ -56,9 +84,9 @@ Living document. New entries go at the top. Older entries are refined or marked 
 - **Status:** Available on Hugging Face. API pricing competitive. Rising fast in HF trending.
 
 ### DeepSeek-V4.1-Flash-1214 (ongoing dominant)
-- **Type:** Open multimodal MoE. MIT. ~763B, 1M context.
-- **Role:** Still #1 HF trending. Strong coding/agent packaging wave (Unsloth GGUF, etc.).
-- **Status:** Official + community quants. Day-0 local support.
+- **Type:** Open multimodal MoE. MIT. ~552B total / 16B active, 1M context.
+- **Role:** Still #1 HF trending. Strong coding/agent packaging wave (Unsloth GGUF, etc.). Low-cost API on Together AI.
+- **Status:** Official + community quants. Day-0 local support. Jointly trained on Huawei + Nvidia.
 
 [Prior entries from Dec 17-18 and earlier retained below for continuity. See git history for complete prior content.]
 
