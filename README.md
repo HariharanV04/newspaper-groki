@@ -24,15 +24,13 @@ Curated AI news, model releases, research, and developer tools — maintained as
 3. **Append** a short dated delta to the current month’s file under `archive/`.
 4. Do **not** create a new dated `.md` for every day.
 
-## Latest highlights (as of 2026-12-22)
+## Latest highlights (as of 2026-12-23)
 
-- **OpenAI GPT-Ada** — Frontier model (Voyager) for chip design (RISC-V cores ~5x faster in sim), large coding (375k-line JS engine), and physics advances (M-theory, Standard Model).
-- **Anthropic Claude Opus 5.6 / Sonnet 5.6** — Improved coding, spatial/visual reasoning, and computer use at same prices; new safeguards (some high-risk to older models).
-- **DeepSeek V4.1 Flash 1214** — Still #1 HF trending; low-cost on Together AI ($0.24/$0.96), 16B-active MoE, MIT, strong agents. Trained on Huawei + Nvidia.
-- **TaichuAI ZDTaichu5.1-4B** — Open 4B multimodal robotics model generating executable Python for robot control.
-- **Meta Muse Glimmer 1.5** — Continuing strong as 30B dense open local agentic model (Apache 2.0, single GPU/Mac).
-- **Mistral NemoChonk / NVIDIA Cascade-3** — Efficient open MoEs and coding specialists remain highly relevant.
-- **Research** — Agent harness verification (vHarness), TwinEnv-Bench, FEAL lab exam, self-improving search (Cirrus), long-horizon trajectories; AASIST4, ARC-AGI-3D ongoing.
-- **Free GPUs / tools** — Kaggle (~30h/week), HF ZeroGPU (Blackwell 5min/day), Colab, Modal stable. Strong local stacks. Security alert on malicious agent skills.
+- **Moonshot Kimi K3.2 Flash** — First Flash model (1M context, native image/video, optimized for Huawei/Alibaba chips; low cost; API + weights soon).
+- **Mistral 5 Flash/Nano (NemoChonk)** — Open MoEs with NVIDIA; Flash highest open AA Index outside China + strong cyber.
+- **Ant Group Ichnia-base** — 35B MoE research-loop agent model.
+- **HF trending** — NemoChonk-Nano #1, then Muse-Glimmer-1.5, DeepSeek-V4.1-Flash-1214, Qwen4-35B-A3B.
+- **Research** — GPT-6.3-Astra agent builds superior chip design tools; Datum-4B matches large robotics models at tiny compute; harnesses for constrained reasoning.
+- **Free GPUs / tools** — Kaggle (~30h/week), HF ZeroGPU, NVIDIA NIM free endpoints, Colab, Modal all stable. Strong local stacks.
 
 See [CURRENT.md](CURRENT.md) for the full snapshot.
