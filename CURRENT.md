@@ -1,6 +1,6 @@
 # Current AI Briefing
 
-**Last updated:** 2026-12-22
+**Last updated:** 2026-12-23
 
 This file is always overwritten with the latest full snapshot. For history and refined topic tracking, see `topics/` and `archive/`.
 
@@ -8,55 +8,53 @@ This file is always overwritten with the latest full snapshot. For history and r
 
 ## Major Frontier & Open Model Releases (Past 24h focus)
 
-### New / notable in past ~24-48h (Dec 21 - Dec 22)
-- **OpenAI GPT-Ada** (Dec 21): Frontier model introduced via new Voyager program for complex tasks. Chip design: generated RISC-V CPU cores with simulations showing ~5x faster average performance than reference (more than double the uplift from prior GPT-6.3 Astra). Coding: produced a 375,000-line JavaScript engine from a single prompt. Physics: assisted with simpler accelerating-universe models in M-theory and methods to simulate the full Standard Model over time. Positions as advancing specialized scientific and engineering frontiers.
-- **Anthropic Claude Opus 5.6 and Sonnet 5.6** (Dec 21-22): Released with large gains in coding, visual/spatial reasoning, and computer use at unchanged prices. New safeguards route some high-risk requests (including certain capabilities-research work) to older models; Anthropic tested a first 14-day "speed limit" pause. Backlash and discussion around the safeguards limiting some advanced uses. Strong reported performance in agentic and 3D/spatial tasks.
-- **DeepSeek V4.1 Flash 1214** (Dec 21 updates): Available on Together AI at $0.24 input / $0.96 output per 1M tokens (undercuts many frontier models by 70%+ on coding agent tasks). 552B total / ~16B active MoE, 1M context, parallel tool calls, image input, MIT license. Coding Agent Index ~49 (tying larger models), Terminal-Bench gains, OSWorld strong. Jointly trained on Huawei Ascend 950DT + Nvidia GPUs. Still #1 on HF trending with heavy GGUF/quant packaging.
-- **TaichuAI ZDTaichu5.1-4B** (Dec 21): Fully open-sourced 4B multimodal embodied foundation model for robotics. Accepts text, images, multi-view, video; outputs natural language reasoning, structured plans, and executable Python code for robot control. Based on Qwen3.5-4B + C-RADIOv4-H vision encoder. Strong gains on spatial perception, reasoning, and embodied benchmarks vs prior larger model and base. Weights on Hugging Face and ModelScope.
-- **Kimi K3.2 Flash** (Dec 22): Moonshot/Kimi's new small, low-cost model priced at $0.30 per million input tokens, 1M-token context. Scores 43 on Artificial Analysis Intelligence Index (above median). Open weights expected soon.
-- **Continuing strong from prior days**: Meta Muse Glimmer 1.5 (30B dense Apache 2.0 local agentic/coding, 1M context, single consumer GPU/Mac, high AA for size, muse-inference); Mistral 5 Nano/Flash (NemoChonk efficient MoE); NVIDIA Nemotron-Labs Cascade-3 (3B-active coding specialist); Prime Intellect INTELLECT-4 (recursive agents); HF SmolSwarm-9B.
+### New / notable in past ~24h (Dec 22 – Dec 23)
+- **Moonshot AI Kimi K3.2 Flash** (Dec 22): First Flash-series model — faster, cheaper everyday workhorse with 1M-token context and native image + video input. Optimized for domestic Chinese chips (Huawei Ascend 950DT, Alibaba T-Head Zhenwu) with no quality loss. Rolling out across Kimi Work, Kimi Code, Kimi.com and mobile app; API access and open weights planned in coming weeks. Pricing: $0.30/M input, $1.20/M output (cache $0.006/M). Aimed at high-volume extraction, classification, real-time assistants and as efficient sub-agents under the stronger K3.1 Pro.
+- **Mistral 5 Flash & Nano** (NemoChonk previews, continued strong): Open-weight multimodal MoEs developed with NVIDIA via the Nemotron Coalition. Flash (422B total / ~24B active) scored 40 on Artificial Analysis Intelligence Index (highest open-weight outside China) and leads preliminary Cyber Index among open models. Nano (95B / ~7B active) fits a single Hopper. Available on Hugging Face, Mistral API and OpenRouter under Mistral Ecosystem Open-Weight 5 license. Low pricing.
+- **Ant Group / AQ-MedAI Ichnia-base**: 35B MoE (256 routed experts, 8 active → ~3B active parameters) trained for research-loop agents. Reported strong results on BrowseComp, BrowseComp-ZH, Humanity's Last Exam (tools) and DeepSearchQA. Weights on HF.
+- **Apple FLiTo**: One-step image-to-3D generator gained official paper link + ICLR 2027 venue listing; still climbing HF trending on earlier checkpoints.
+- **Google GNM v4**: Generative aNthropometric Model expanded from head-only to full body (identity, expression, pose, eyes, teeth, tongue). Apache license.
+- **Liquid AI LFM3-1.7B DFlash2**: Speculative draft models delivering up to 4.5× faster on-device decoding for quantized edge models.
+- **Continuing strong**: Meta Muse Glimmer 1.5 (30B dense Apache local agentic), DeepSeek V4.1 Flash 1214 (still high downloads + low-cost APIs), Qwen4-35B-A3B and its GGUF packs, NVIDIA Nemotron-Labs Cascade-3, OpenAI GPT-Ada (Voyager) and Anthropic Claude 5.6 series from prior days.
 
-### Hugging Face trending (as of Dec 22, 2026)
-1. **deepseek-ai/DeepSeek-V4.1-Flash-1214** — still #1 (high likes/downloads, strong GGUF packaging wave)
-2. **mistralai/NemoChonk-Nano-95B-A7B-Preview** — strong
-3. **meta-models/Muse-Glimmer-1.5-30B** and related GGUF packs (high local interest)
-4. **Qwen/Qwen4-35B-A3B** + uncensored/GGUF/quant variants (unsloth, AtomicChat, etc.)
+### Hugging Face trending (as of Dec 23, 2026)
+1. **mistralai/NemoChonk-Nano-95B-A7B-Preview**
+2. **meta-models/Muse-Glimmer-1.5-30B** (and related GGUF packs)
+3. **deepseek-ai/DeepSeek-V4.1-Flash-1214**
+4. **Qwen/Qwen4-35B-A3B**
 5. **nvidia/Nemotron-Labs-Cascade-3-30B-A3B**
-6. apple/FLiTo, LoyalAI/loyal-6gb, community packs, and others.
+6. mistralai/NemoChonk-Flash-422B-A24B-Preview, apple/FLiTo, LoyalAI/loyal-6gb, unsloth GGUFs, etc.
 
 ## Hugging Face & Ecosystem Updates
-- HF Blog highlights: Microduck’s agent stack closer to real-robot test (hardware-in-the-loop with Jetson + Isaac Sim); MS-SWIFT 5.0 modular training components; Qwen4 multi-effort coding adapter (low/high/xhigh with one LoRA); Granite Switch 4.1.2 for smaller specialized routing layers; up to 4.5x faster LFM3 on laptops/phones with DFlash2 drafters; prompt engineering insights for Nemotron Arabic ASR.
-- DeepSeek V4.1 Flash packaging and local support continue dominating downloads. Muse Glimmer 1.5 gaining traction for consumer-hardware agents (eomoe and other local engines improving speeds).
-- Community: Uncensored/GGUF packs for Qwen4 and others circulating; eomoe v0.9.3 improving large-model performance on 8GB GPUs.
+- Daily Papers and Hub activity focused on Ichnia (research agents), FLiTo (image-to-3D), GNM body model, and continued packaging of Muse Glimmer / DeepSeek / Qwen4 / NemoChonk.
+- Liquid AI DFlash2 and MS-SWIFT 5.0 modular training components noted in recent HF blog coverage.
+- Community quant and local inference support remains very active for the top trending models.
 
-## Research (recent arXiv / HF Papers ~Dec 21-22 focus)
-- Agent systems and verification: TwinEnv-Bench (counterfactual evaluation of reactive/proactive environment adaptation in software agents beyond simple sandboxes); Recursive Task Evolution (learner-guided task construction for terminal agents); vHarness (formal verification of AI agent harnesses via microkernel architecture, e.g. DeepSeek-style); FEAL (First Exam for Agentic Laboratories — agents on scientific lab tasks with high failure rates on evidence interpretation); Cirrus-Search (self-improving search agents via policy-guided task synthesis, 85.6% on BrowseComp); Web2LongTraj (scaling long-horizon agent trajectories from natural web corpora for mid-training).
-- Other high-upvote: AASIST4 (large-scale speech deepfake detection across foundation models, data, and benchmarks); ARC-AGI-3D (physics-based abstract goal task execution in 3D environments); Recurva (infrastructure for recursive self-improvement algorithms).
-- Ongoing themes: agent reliability, harness verification, self-improving systems, long-horizon/embodied agents, efficient local inference, verification of AI science.
+## Research (recent arXiv / HF Papers ~Dec 22-23 focus)
+- GPT-6.3-Astra agent autonomously wrote C++ placement and routing tools for RISC-V designs that beat both OpenROAD and a leading commercial flow on all five PPA metrics with zero DRC/DRV violations (and transferred to an unseen design).
+- Datum-4B (open-weight, scripted-simulator fine-tune) matched PEAR-27B on LIBERO robotics benchmark at roughly 1/880 the estimated training compute; online RL further improved multi-stage tasks; zero-shot transfer to a real robot arm.
+- Proposer-composer harness (PCH) lifted OLMo-2-32B from 4.5% to 61.7% on heavily constrained math (Omega); models re-apply banned methods under new names; auxiliary feedback is not free lunch in agentic algorithm discovery.
+- Other recent work: post-training loops improve hybrid/looped transformers; recursive self-improvement and multi-agent scientific co-design papers; feedback costs in agentic discovery.
 
 ## Free GPUs, Hosting & Developer Tools
-**Free / low-cost compute (as of Dec 22 2026):**
-- **Kaggle Notebooks**: ~30 GPU hours/week on 2×T4 (sessions ≤12h). Most reliable free quota for experiments.
-- Google Colab free: T4 when available; session/quota limits (not guaranteed, up to ~12h).
-- Hugging Face ZeroGPU: Shared NVIDIA RTX Pro 6000 Blackwell (48/96GB slices). Free accounts ~5 minutes/day for Gradio Spaces; limited hosting of ZeroGPU Spaces. Ideal for short high-VRAM demos.
+**Free / low-cost compute (as of Dec 23 2026):**
+- **Kaggle Notebooks**: ~30 GPU hours/week on 2× T4 (sessions ≤12 h, phone verification). Most predictable free quota.
+- Google Colab free: T4 when available (up to ~12 h, not guaranteed).
+- Hugging Face ZeroGPU: Short shared Blackwell slices (useful for Gradio demos).
 - Modal: $30 free compute credits/month on Starter.
-- Lightning AI: Free studios + credits (T4/L4 options).
-- Others: Cloudflare Workers AI, Groq free tier, Google AI Studio, OpenRouter free models, NVIDIA NIM free endpoints, Daytona/E2B sandbox credits.
-- Cheap paid: H200 rental ~$4.41/hr (Vast.ai, slightly down). Hostinger hourly single Nvidia GPUs from low rates.
-- Local stacks: llama.cpp, Ollama, vLLM, SGLang, MLX, Unsloth GGUFs, muse-inference, eomoe. Strong/expected support for Muse Glimmer 1.5, DeepSeek V4.1 Flash, Qwen4, Mistral NemoChonk, Nemotron Cascade, etc. 30B-class models increasingly practical on consumer hardware.
+- NVIDIA NIM / Build: Free serverless inference endpoints for many models (including large ones such as Kimi K3.1 Pro) for development.
+- Google AI Studio, Groq free tier, OpenRouter `:free` models, Cloudflare Workers AI — all still available.
+- Local stacks: llama.cpp, Unsloth GGUF, vLLM, SGLang, Ollama, muse-inference, etc. remain excellent for Muse Glimmer 1.5, DeepSeek V4.1 Flash, Qwen4, NemoChonk and similar models.
 
 **Hosting & tools:**
-- Open weights priority: DeepSeek V4.1 Flash (cheap efficient), Muse Glimmer 1.5 (local agents), ZDTaichu 4B (robotics), Mistral NemoChonk, NVIDIA Cascade-3.
-- Inference: Transformers / vLLM / llama.cpp / Ollama / Unsloth / muse-inference. HF Spaces + ZeroGPU for free high-end demos.
-- Agent tooling: Continued focus on reliable harnesses, evaluation, verification (vHarness), multi-agent, recursive/long-horizon.
-- **Security note**: Ongoing campaign flooding skills.sh with malicious agent skills that drop Windows infostealers (fake install counts, targeted crypto/passwords). Always cross-check skills before adding to agents.
+- Priority open weights: Kimi K3.2 Flash (weights pending), Mistral NemoChonk Nano/Flash, Ichnia-base, Muse Glimmer 1.5, DeepSeek V4.1 Flash, Qwen4 variants.
+- Agent tooling continues to emphasize reliable harnesses, verification, long-horizon and recursive systems.
 
 ## Trending Themes
-- Specialized frontier capabilities: GPT-Ada advancing chip design, large-scale coding, and physics simulation; Claude 5.6 improving computer use and spatial reasoning (with tighter safeguards).
-- Efficient open models as the practical default: DeepSeek V4.1 Flash still dominates HF downloads with low cost and strong agent packaging; smaller active-parameter MoEs and dense local models (Muse Glimmer) closing gaps.
-- Embodied and robotics AI accelerating: Compact multimodal models like ZDTaichu5.1-4B generating executable robot control code.
-- Agent infrastructure maturing: Verification of harnesses, self-improving task generation, long-horizon trajectory scaling, and reliability research.
-- Free/low-cost compute stable (Kaggle primary for training; ZeroGPU for demos); local inference stacks critical for privacy and consumer-hardware deployment of capable models. Always independently verify benchmarks, licenses, VRAM needs, and availability.
+- Efficient open MoEs (Mistral NemoChonk, DeepSeek Flash, Kimi Flash, Qwen4) dominating practical use and HF activity; Chinese labs optimizing for domestic silicon.
+- Specialized frontier capabilities (chip design agents, robotics efficiency, research-loop models).
+- Local / consumer-hardware agentic models (Muse Glimmer) and free inference endpoints staying highly relevant.
+- Agent infrastructure and self-improvement research maturing quickly.
 
 ---
 *Always verify latest benchmarks, pricing, VRAM needs, licenses, and availability on official sources (HF model cards, vendor blogs, arXiv, GitHub). Vendor-reported scores are not independent. Caution on unauthenticated claims and gated releases. For cyber/specialized models, access is often restricted. Community licenses may exclude regions or restrict commercial use. Security of agent skills and third-party tools requires diligence.*
