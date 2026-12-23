@@ -2,7 +2,7 @@
 
 Living reference for free/low-cost GPUs, hosting, inference stacks, and developer tooling. Quotas and offerings change; update entries in place.
 
-**Last refined:** 2026-12-22
+**Last refined:** 2026-12-23
 
 ---
 
@@ -13,7 +13,7 @@ Living reference for free/low-cost GPUs, hosting, inference stacks, and develope
 | Google Colab (free) | Hosted notebook, limited T4 (16GB) | Session limits (~12h); quota fluctuates; signed-out sees CPU/T4/v5e TPU |
 | Kaggle Notebooks | 2×T4, ~30h/week (sometimes higher) | Phone verification; sessions ≤12h GPU; best reliable free quota for experiments |
 | Hugging Face ZeroGPU | Shared RTX Pro 6000 Blackwell for Gradio Spaces | Short daily quota (~5 min free); demo-oriented. Free accounts can host limited ZeroGPU Spaces. PRO increases quota. |
-| NVIDIA NIM / build.nvidia.com | Free endpoints for many open models (Nemotron, DeepSeek-V4.1-Flash, GLM, Muse, Gemma, etc.) | OpenAI-compatible; NVIDIA Developer Program key (phone verification in supported countries). Rate limits vary. |
+| NVIDIA NIM / build.nvidia.com | Free endpoints for many open models (Nemotron, DeepSeek-V4.1-Flash, GLM, Muse, Gemma, Kimi K3.1 Pro, etc.) | OpenAI-compatible; NVIDIA Developer Program key (phone verification in supported countries). Rate limits vary. |
 | Groq free tier | Fast inference on supported models (gpt-oss, Qwen3.8-27B, etc.) | Rate limits (e.g. 30 RPM / 1k RPD for coding models); no card |
 | Google AI Studio / Gemini free | Flash/Hydrogen models (Gemini family + Omni), Gemma 4 | May train on prompts; usage per model; no card for free tier. Hydrogen available. |
 | OpenRouter free | Limited free models / daily requests (Nemotron, Gemma, Inkling, Ling-3.2-flash 1M free, etc.) | Card-free options; ~50-1000 requests/day depending on plan |
@@ -34,11 +34,11 @@ Living reference for free/low-cost GPUs, hosting, inference stacks, and develope
 | SageMaker Studio Lab | Limited GPU hours | ~4h/day approved accounts |
 | ModelScope / Baidu AI Studio / Paperspace Gradient | Additional free quotas / public GPU notebooks | Check current daily/one-time limits |
 
-**Notes (Dec 22):** Free GPU landscape remains stable. Kaggle continues as the most reliable weekly quota for training/experiments. Hugging Face ZeroGPU on Blackwell is excellent for short high-VRAM demos. Day-0 local support (llama.cpp / Ollama / Unsloth / MLX / vLLM / muse-inference / eomoe) is strong for new open models including Muse Glimmer 1.5 (local agentic priority), DeepSeek-V4.1-Flash (GGUF), Qwen4 variants, Nemotron Cascade, Mistral NemoChonk. 30B-class models increasingly practical on consumer hardware. **Security:** Campaign of malicious agent skills on skills.sh dropping infostealers — always verify sources.
+**Notes (Dec 23):** Free GPU landscape remains stable. Kaggle continues as the most reliable weekly quota for training/experiments. Hugging Face ZeroGPU on Blackwell is excellent for short high-VRAM demos. NVIDIA NIM free endpoints now cover more large models (including Kimi K3.1 Pro). Day-0 local support (llama.cpp / Ollama / Unsloth / MLX / vLLM / muse-inference) is strong for Muse Glimmer 1.5, DeepSeek-V4.1-Flash, Qwen4, NemoChonk, and upcoming Kimi K3.2 Flash weights. 30B-class models increasingly practical on consumer hardware. **Security:** Campaign of malicious agent skills on skills.sh dropping infostealers — always verify sources.
 
 ## Hosting & Serving
 
-- Strong day-0 support continues for recent opens: Muse Glimmer 1.5 (muse-inference + major stacks), DeepSeek V4.1 Flash (Unsloth/EXL3), Qwen4 variants, Nemotron Cascade, Mistral NemoChonk, etc.
+- Strong day-0 support continues for recent opens: Muse Glimmer 1.5 (muse-inference + major stacks), DeepSeek V4.1 Flash (Unsloth/EXL3), Qwen4 variants, Nemotron Cascade, Mistral NemoChonk, etc. Kimi K3.2 Flash weights expected soon.
 - Local stacks (llama.cpp, Ollama, Unsloth GGUFs, MLX, muse-inference, eomoe) critical for edge and privacy use of new small/efficient models. Ternary builds may need special loaders.
 - HF Spaces + ZeroGPU remain the best free high-end demo path.
 - Browser-native: Diffusers.js (WebGPU diffusion from Hub).
