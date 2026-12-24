@@ -2,9 +2,30 @@
 
 Living document. New entries go at the top. Older entries are refined or marked superseded rather than duplicated.
 
-**Last refined:** 2026-12-23
+**Last refined:** 2026-12-24
 
 ---
+
+## New / Stabilizing Infrastructure (Dec 24)
+
+### Z.ai / Zhipu GLM-5.4 (open weights Dec 23)
+- **Type:** First flagship Loop Transformer. ~754B parameters. Middle 28 layers loop twice (78 distinct → 106 effective layer passes) with gated progressive updates, hybrid KV, index reuse. Sparse MoE elements.
+- **Role:** Generalized Coding — code as foundation for wider tasks. Claims intelligence of 2T–3T models. 1M context, vision/video input, strong long-horizon agentic/coding potential.
+- **Status:** Open weights on HF (zai-org/GLM-5.4; MXFP8 ~780GB, BF16 ~1.5TB). Day-0 SGLang, vLLM, TokenSpeed, Transformers. API available. License: other (review commercial/revenue terms). Technical report arXiv 2602.15763.
+
+### NVIDIA Nemotron-Labs Dory2.0-4B (Dec 22)
+- **Type:** 4B looped hybrid (Gated DeltaProduct + attention). Shared 24-layer recurrent block runs 1–4 times for elastic compute.
+- **Role:** Accuracy scales with loops (NVIDIA: AIME25 74.8→94.6, SWE-bench Verified 47.1→65.5). Fewer tokens at higher loops. 256K context. Self-speculative possible.
+- **Status:** Open weights (BF16, NVFP4, GGUF) under OpenMDW-1.1 on HF. Good for local reasoning experiments.
+
+### Other recent HF notes
+- Meta CoWTracker2 (sparse point tracker), Telegram TinyASR (on-device multilingual), SenseNova-Decision-4B, Agent-Venus family.
+
+### Hugging Face Trending Update (as of Dec 24)
+- GLM-5.4 rising rapidly (new open weights).
+- NemoChonk Nano/Flash, Muse Glimmer, DeepSeek V4.1 Flash, Qwen4, Dory2.0 quantizations remain high.
+
+[Prior sections from Dec 23 and earlier retained below for continuity.]
 
 ## New / Stabilizing Infrastructure (Dec 23)
 
