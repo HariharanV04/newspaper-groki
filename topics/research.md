@@ -2,9 +2,19 @@
 
 Living document of notable papers, findings, and directions. Entries are refined over time; new work is added at the top of relevant sections.
 
-**Last refined:** 2026-12-23
+**Last refined:** 2026-12-24
 
 ---
+
+## New Directions (Dec 24)
+
+- **WorkX: Privacy-first and Cost-efficient AI Assistant** (top HF Daily Papers): Desktop agents using local-cloud hybrid inference, shared context, and device optimizations to reduce cloud costs and latency while maintaining performance.
+- **Nested-MoE**: Learning a family of models across memory budgets from a single pretrained MoE by nesting experts.
+- **BeyondDRC**: Stress-testing LLM agents against human experts on analog IC layout (beyond basic DRC/LVS).
+- **Learning What to Remember**: Dedicated memory writers for long-term AI agents to better extract and organize interaction history.
+- **Situational context vs CoT**: Study showing ~95 words of context improved LLM decision quality more than chain-of-thought instructions (0.33 point gap).
+- **AlienLab and other**: Benchmarks for AI agents discovering counterfactual scientific laws via experimentation; ongoing agent memory, world models, and specialized domain papers (genetics, robotics).
+- GLM-5 technical report reinforces agentic engineering shift from vibe coding.
 
 ## New Directions (Dec 23)
 
