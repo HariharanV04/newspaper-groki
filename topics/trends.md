@@ -2,9 +2,28 @@
 
 High-level themes. Updated when the landscape shifts; not a daily dump.
 
-**Last refined:** 2026-12-23
+**Last refined:** 2026-12-24
 
 ---
+
+## Dominant Themes (mid-Dec 2026, updated Dec 24)
+
+1. **Loop / recurrent architectures for deeper reasoning**  
+   Z.ai GLM-5.4 (754B Loop Transformer flagship, 28-layer block looped twice) and NVIDIA Dory2.0-4B (elastic 1–4 loops on shared block) demonstrate trading compute for accuracy without pure parameter scaling. Claims of matching much larger models.
+
+2. **Efficient open MoEs and domestic silicon optimization**  
+   Moonshot Kimi K3.2 Flash (1M context, native multimodal, optimized for Huawei/Alibaba chips) and Mistral NemoChonk Flash/Nano (NVIDIA co-developed, top open AA scores outside China) continue the shift toward smaller-active-parameter models that are practical and geopolitically resilient. DeepSeek V4.1 Flash and Qwen4 remain high-volume anchors.
+
+3. **Privacy-first local-cloud hybrids and specialized agents**  
+   WorkX-style desktop agents balancing privacy/cost with performance; continued progress in research-loop models, chip design agents, and domain-specific autonomy.
+
+4. **Local agentic models + stable free compute**  
+   Muse Glimmer 1.5 and strong GGUF ecosystems keep high-capability agents on consumer hardware. Free tiers (Kaggle ~30h/week, HF ZeroGPU, NVIDIA NIM free endpoints, Colab, Modal) remain reliable for experimentation while local stacks handle production privacy needs. Large models like GLM-5.4 require multi-GPU but have day-0 serving support.
+
+5. **Agent infrastructure maturity**  
+   Memory systems, harness design, verification, and long-horizon self-improvement continue to dominate research focus.
+
+[Prior historical theme sections retained below for continuity.]
 
 ## Dominant Themes (mid-Dec 2026, updated Dec 23)
 
