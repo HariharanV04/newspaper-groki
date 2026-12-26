@@ -2,9 +2,32 @@
 
 Living document. New entries go at the top. Older entries are refined or marked superseded rather than duplicated.
 
-**Last refined:** 2026-12-24
+**Last refined:** 2026-12-26
 
 ---
+
+## New / Stabilizing Infrastructure (Dec 26)
+
+### inclusionAI / Ant Group Ling-3.3-flash (open ~Dec 24-25)
+- **Type:** Native multimodal MoE, 560B total / 25B active (same scale as Ling-3.2-flash). MIT license. 1M-token context, text + image + video.
+- **Role:** Strong claimed gains on Artificial Analysis Intelligence Index (~30 → 41, second among large opens); better science scores, lower hallucination. Practical large open multimodal under permissive license.
+- **Status:** Open weights on HF. Multi-GPU for self-host; available via providers like DeepInfra at low cost. Day-one availability.
+
+### Tencent Hy4.1-flash (open ~Dec 23-24)
+- **Type:** 220B MoE (~12B active, large Engram n-gram tables ~63.5B). Hybrid attention (IndexPool + sliding windows). Multimodal, 1M context.
+- **Role:** Agentic/office/frontend tasks; strong reported OSWorld (~74.9% success). Efficient active parameters.
+- **Status:** BF16 + INT4 on HF/ModelScope/AtomGit under custom Tencent Hy license. Day-0 vLLM and SGLang support.
+
+### Fermion Research Neutrino-2 (Dec 23-25)
+- **Type:** Extreme compression of 26.4B looped Inkling-2-Mini to ~4.80-4.84 GB (sub-2-bit).
+- **Role:** Practical local looped reasoning on consumer hardware (e.g. 16GB M5 MacBook Air). Optional decoder boosts throughput.
+- **Status:** Weights on HF. Demonstrates compression advances for looped models.
+
+### Continuing / refined
+- **Z.ai GLM-5.4**: Remains key as first open Loop Transformer flagship (~754B, looped depth, 1M context, vision). Strong community interest and engine support.
+- **HF trending (Dec 26)**: Muse-Glimmer-1.5-30B #1, NemoChonk Nano high, GLM-5.4 rising rapidly, Neutrino-2 climbing, strong GGUF activity for major models.
+
+[Prior sections from Dec 24 and earlier retained below for continuity.]
 
 ## New / Stabilizing Infrastructure (Dec 24)
 
