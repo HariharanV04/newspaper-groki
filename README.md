@@ -24,14 +24,14 @@ Curated AI news, model releases, research, and developer tools — maintained as
 3. **Append** a short dated delta to the current month’s file under `archive/`.
 4. Do **not** create a new dated `.md` for every day.
 
-## Latest highlights (as of 2026-12-24)
+## Latest highlights (as of 2026-12-26)
 
-- **Z.ai GLM-5.4** — Open weights for first Loop Transformer flagship (~754B, 28-layer block looped twice, 1M context, vision; claims 2T–3T level; day-0 vLLM/SGLang).
-- **NVIDIA Dory2.0-4B** — Small looped hybrid model (1–4 loops; AIME25 74.8→94.6).
-- **Mistral 5 Flash/Nano (NemoChonk)** — Open MoEs with NVIDIA; strong AA scores.
-- **Moonshot Kimi K3.2 Flash** — Efficient 1M-context multimodal (weights pending).
-- **HF trending** — GLM-5.4 rising; NemoChonk, Muse-Glimmer, DeepSeek V4.1 Flash, Qwen4 strong.
-- **Research** — WorkX privacy-first agents, Nested-MoE, agent memory writers; context > CoT in decisions.
-- **Free GPUs / tools** — Kaggle (~30h/week), HF ZeroGPU, NVIDIA NIM free endpoints, Colab, Modal all stable. Strong local stacks; large models need multi-GPU.
+- **inclusionAI Ling-3.3-flash** — Open MIT multimodal MoE (560B/25B-active, 1M context); strong AA Index jump.
+- **Tencent Hy4.1-flash** — Open 220B MoE (~12B active, Engram, 1M context, vision); day-0 vLLM/SGLang.
+- **Fermion Neutrino-2** — Extreme compression (~4.8GB for 26B looped model); runs on 16GB M5 Air.
+- **Z.ai GLM-5.4** — Continuing strong as first open Loop Transformer flagship.
+- **HF trending** — Muse-Glimmer-1.5-30B #1; GLM-5.4 rising; Neutrino-2 climbing.
+- **Research** — RSIBench (agents improve own harnesses), 3DGameAgentBench, MoRA-World (robot success 18%→66%).
+- **Free GPUs / tools** — Kaggle (~30h/week), HF ZeroGPU, Modal, Colab, free API routes all stable. Strong local stacks; large models need multi-GPU, compressed ones on consumer hardware.
 
 See [CURRENT.md](CURRENT.md) for the full snapshot.
