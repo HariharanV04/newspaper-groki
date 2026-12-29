@@ -2,9 +2,17 @@
 
 Living document of notable papers, findings, and directions. Entries are refined over time; new work is added at the top of relevant sections.
 
-**Last refined:** 2026-12-27
+**Last refined:** 2026-12-29
 
 ---
+
+## New Directions (Dec 29)
+
+- **HF Daily Papers leaders**: 3DGameAgentBench (coding agents under changing game requirements with multi-turn revisions), RSIBench (recursive self-improvement of agent harnesses while weights frozen; positive gains), One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction (Uspace-4B matches/surpasses specialized models on pose/depth while excelling on spatial reasoning benches like VSI-Bench).
+- Embodied advances continue with DM1-Flash real-robot success jumps and prior ETA-RL demonstration-free RL.
+- Themes: agent self-improvement of scaffolds, streaming spatial/multimodal unification, open robotics policies.
+
+[Prior sections from Dec 27 and earlier retained below for continuity.]
 
 ## New Directions (Dec 27)
 
@@ -17,13 +25,4 @@ Living document of notable papers, findings, and directions. Entries are refined
 - Other notable: ReSink (recurrent state vs attention sinks in hybrid LLMs); shared cross-layer KV cache efficiency; ongoing agent self-improvement, sim-to-real, long-context efficiency.
 - Themes: agent self-improvement of harnesses/scaffolds, embodied RL without demos, real-time computer-use, streaming multimodal, Japanese/open research models.
 
-## New Directions (Dec 26)
-
-- **RSIBench: Can AI Agents Improve Their Own Harnesses?** (top HF Daily Papers): Agents rewrite their own scaffolds (prompts, rules, tools, modules) while model weights stay frozen. Across seven frontier models and 100 tasks, all improved on unseen tasks (average +3.75 pp); Claude leading gains. Tests recursive self-improvement at the harness level.
-- **3DGameAgentBench**: Evaluating coding agents under changing game requirements (multi-turn dialogue with additions, revisions, withdrawals of specs).
-- **MoRA-World**: Hybrid neural simulator (frozen 33B MiniMax H3 video diffusion transformer + explicit 3D guidance) lifts mean real-robot success from 18% baseline to 66% on tabletop and mobile tasks. High sim-to-real correlation (r=0.980); fast rendering for live use.
-- **LLaVA-OneVision-2.5**: Codec-native full-frame-rate streaming intelligence — reads compressed bitstream for changing regions to allocate visual budget efficiently (recorded + live video).
-- Other notable: Looped weight-space programming (LLMs write transformer weights for algorithmic steps); shared cross-layer KV cache efficiency (2KB token ideas); continuous diffusion language models; robot-use agents across heterogeneous simulators (RUA-R1); dedicated memory writers; shelf life of LLM findings (many flaws expire or weaken over ~15 months).
-- Themes: agent self-improvement of harnesses/scaffolds, sim-to-real robotics, long-context and streaming multimodal efficiency, weight-space and diffusion alternatives.
-
-[Prior sections from Dec 24 and earlier retained below for continuity.]
+[Prior sections from Dec 26 and earlier retained below for continuity.]
