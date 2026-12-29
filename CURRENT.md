@@ -1,6 +1,6 @@
 # Current AI Briefing
 
-**Last updated:** 2026-12-27
+**Last updated:** 2026-12-29
 
 This file is always overwritten with the latest full snapshot. For history and refined topic tracking, see `topics/` and `archive/`.
 
@@ -8,50 +8,48 @@ This file is always overwritten with the latest full snapshot. For history and r
 
 ## Major Frontier & Open Model Releases (Past 24h focus)
 
-### New / notable in past ~24-48h (Dec 25 – Dec 27)
-- **OpenMOSS ETA-RL-27B** (open weights Dec 26): 27B multimodal robot agent fine-tuned from Qwen3.8-27B purely via end-to-end reinforcement learning from verifiable rewards (RLVR), zero human demonstrations. Hybrid architecture (48 GDN linear-attention + 16 full-attention layers), 262k context. Reads multi-view RGB/RGB-D + robot state; issues commands via Clean MCP inside open coding harnesses (pi, codex, kimi_code, opencode, deepseek_harness). Full BF16 checkpoint (~55 GB, 8 shards) under Apache 2.0 on HF. Maker-reported: 79.27% success on Full-Bench (438 tasks / 2,190 episodes); 76.00% on OOD VLABench (vs 23.89% base). Companion DSpine draft model for speculative decoding. Strong sim-to-real claims in related materials (e.g. zero-shot Franka transfer). Practical open embodied agent advance.
-- **Japan NII LLM-jp-4.2-8b-thinking** (Dec 25): Dense ~8.59B (32 layers, 65k context) from same pretrained base as LLM-jp-4.1 8B. Expanded SFT (~35B tokens) + DPO + first RL stages (math, programming, bug-fixing). Five-area average score rises 55.45 → 67.14, surpassing the prior 33B model (65.16) and roughly matching Qwen3.5-9B. Apache 2.0. FP8, GGUF (Q4_K_M ~5.5 GB), and EAGLE3 draft available. Strong Japanese + English/coding focus; portions of post-training data released.
-- **inclusionAI / Ant Group Ling-3.3-flash** (open ~Dec 24-26, continued coverage): Native multimodal MoE, 560B total / 25B active (same scale as Ling-3.2-flash). MIT license. 1M-token context, text + image + video. AA Intelligence Index 41 (up from 30), second among large open models; science scores roughly doubled (e.g. Terminal-Bench-Science 19.1% → 39.0%); hallucination rate 34.7% → 20.8%. Throughput gains up to 2.75	imes in long-context tests via architecture + engine optimizations. Day-0 SGLang/vLLM cookbooks. Needs multi-GPU (e.g. 8× H200-class) for self-host; served cheaply via DeepInfra (~$0.30/M input). Major permissive open multimodal drop.
-- **Continuing strong**: Tencent Hy4.1-flash (220B/~12B-active multimodal MoE, 1M context, strong OSWorld, INT4 + day-0 engines); Fermion Neutrino-2 (~4.8 GB extreme compression of 26.4B looped model, runs on 16 GB M5 Air); Z.ai GLM-5.4 Loop Transformer flagship (~754B); Muse-Glimmer-1.5-30B local agentic (Apache 2.0, 1M+ context); DeepSeek-V4.1-Flash-1214; Qwen4-35B-A3B; NemoChonk Nano. Liquid AI LFM3 edge multimodal family (2B-class) and ISTA DASLab high-accuracy quant packs also noted.
+### New / notable in past ~24-48h (Dec 28 – Dec 29)
+- **Dexmal DM1-Flash** (open Dec 28): 5B parameter vision-language-action robot foundation model built on Qwen3.5-4B under Apache 2.0. Includes Thinking mode (CoT) and low-latency non-thinking. Day-0 vLLM-Omni support. Reports 62.92% zero-shot success on 178 real-world tasks (vs 24.16% for prior DM0.5), ~2.6x improvement with similar time per success. Strong on RoboChallenge and RoboDojo-Sim. Practical open robot policy advance.
+- **Sand.ai MAGI-2** (weights Dec 28): 482B total / ~27B active MoE for generating video + synchronized audio in one pass from text, first frame, or references. 540p/720p at 25 or 12.5 fps. Inference code released. Major open video generation model.
+- **inclusionAI / Ant Group Ling-3.3-flash** (continued strong, details refined Dec 28): Native multimodal MoE, 560B total / 25B active. MIT license. 1M-token context for text, image, video. AA Intelligence Index 41 (up from 30 for 3.2), ranking high among open Flash models. Gains in agentic/code (FrontierCode-AA, Terminal-Bench surpassing some closed), lower token consumption (~27% reduction), up to 2.75x long-context throughput on same hardware. Available on HF/ModelScope with SGLang/vLLM quickstarts. Needs multi-GPU for self-host (~567 GB weights).
+- **Tencent Hy4.1-flash** (trending/continuing): 220B MoE (~12B active), text+image, 1M context. Claims near-DeepSeek performance on office tasks at much lower cost ($0.07/$0.281 per M tokens on OpenRouter). Open weights under Tencent Hy License. Day-0 engines.
+- **InclusionAI additional**: Duo 1.2 distilled weights for real-time full-duplex audio-visual interaction. Uni-Merge-Qwen4 training-free fusion of specialist models into one MoE with benchmark gains.
+- **Others**: Cohere Transcribe 2 open ASR (2B, strong on leaderboards, Apache 2.0). Various GGUF/quants for major models. Telegram TinyASR trending for ASR.
 
-### Hugging Face trending (as of Dec 27, 2026)
-Top: meta-models/Muse-Glimmer-1.5-30B (#1), zai-org/GLM-5.4 (#2, rising), mistralai/NemoChonk-Nano-95B-A7B-Preview (#3), Qwen/Qwen4-35B-A3B (#4), deepseek-ai/DeepSeek-V4.1-Flash-1214 (#5). Strong GGUF/uncensored quant activity for Muse Glimmer and others. Neutrino-2, Ling-3.3-flash, Hy4.1-flash, and Nemotron Cascade variants climbing or holding attention. Ling-3.3-flash and ETA-RL-27B gaining post-release traction.
+### Hugging Face trending (as of Dec 29, 2026)
+Top: zai-org/GLM-5.4 (#1, Loop Transformer flagship), TelegramMessenger/TinyASR (#2), meta-models/Muse-Glimmer-1.5-30B (#3), Qwen/Qwen4-35B-A3B (#4), mistralai/NemoChonk-Nano..., Fermion Neutrino-2, deepseek-ai/DeepSeek-V4.1-Flash-1214, tencent/Hy4.1-flash, inclusionAI/Ling-3.3-flash climbing. Strong video (LTX-2.5, MAGI-2) and ASR activity. Massive download counts for Chinese opens.
 
 ## Hugging Face & Ecosystem Updates
-- Wave of high-quality open multimodal MoEs and embodied agents from Chinese labs (Ling-3.3-flash MIT, Hy4.1-flash, ETA-RL-27B Apache, GLM-5.4 Loop). Strong day-0 inference support and extreme compression examples.
-- Extreme local practicality: Neutrino-2 ~4.8 GB for looped 26B; Muse Glimmer 30B quant packs and 720K-context demos on consumer GPUs; LLM-jp-4.2 4-bit GGUF ~5.5 GB.
-- HF blog notes: CPU-first / backprop-free training challenges (data quality focus), Indic speech data pipelines, practical 1B text-to-image training recipes on 8 GPUs, draft trees for edge decoding (Liquid DFlash2), provenance issues with code-rendered video.
-- vLLM 0.36.0 adds broader MoE support (including Qwen4) and Anthropic-compatible endpoints.
+- Continued wave of high-quality open multimodal MoEs and robotics models from Chinese labs under permissive licenses (Ling MIT, DM1 Apache). Extreme practicality for smaller models via compression and quants.
+- Video generation: MAGI-2 open weights for joint video+audio.
+- ASR advances with open models like Cohere Transcribe 2 and TinyASR.
+- HF Daily Papers focus on agent benchmarks (3DGameAgentBench, RSIBench), spatial multimodal (Uspace unifying streaming reasoning + reconstruction).
 
-## Research (recent arXiv / HF Papers ~Dec 25-27 focus)
-- Top HF Daily Papers: RSIBench (can AI agents improve their own harnesses? — models rewrite prompts/tools/memory while weights frozen; average positive gains, Claude leading; 181+ upvotes), 3DGameAgentBench (coding agents under changing game requirements), ReSink (recurrent state vs attention sinks in hybrid LLMs), Omni-Agent (any-modality agents).
-- DeepMind MultiVerse: Tool-use benchmark simulating 35 everyday services (809 tools). Best agent (GPT-6 Astra + OpenHands) ~70% success; strongest open (Kimi K3) ~52%. Key failure mode: agents often skip asking the user for private info, tanking success.
-- CMU FlashCUA: Open Apache-2.0 serving stack turns off-the-shelf VLMs into ~100 ms real-time computer-use agents (screenshot-to-action). Qwen4-35B-A3B on single B300 ~100 ms/turn; faster than some closed systems on Aim Trainer.
-- LLaVA-OneVision-2.5: Codec-native full-frame-rate streaming video understanding (4B/9B); spends visual budget on changing regions via bitstream.
-- Other: OpenMOSS ETA-RL details (sim RLVR for robotics), MoRA-World neural simulator (prior 18%→66% real-robot gains), KV-cache efficiency (e.g. shared cross-layer 2KB tokens), agent self-improvement of harnesses, sim-to-real robotics.
-- Themes: agent self-improvement of scaffolds, embodied RL without demos, real-time computer-use, streaming multimodal, long-context efficiency, Japanese/open research models.
+## Research (recent arXiv / HF Papers ~Dec 28-29 focus)
+- Top HF Daily Papers: 3DGameAgentBench (coding agents under changing game requirements), RSIBench (recursive self-improvement of harnesses), One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction (Uspace-4B strong on spatial/video).
+- Themes continue: agent self-improvement, embodied robotics (DM1-Flash, prior ETA-RL), streaming multimodal, efficient open models.
+- Other: InclusionAI training-free model merging gains; various on agent memory, self-managing teams, web agents.
 
 ## Free GPUs, Hosting & Developer Tools
-**Free / low-cost compute (as of Dec 27 2026):**
-- **Kaggle Notebooks**: ~30 GPU hours/week on 2× T4 (sessions ≤12 h, phone verification). Most predictable free quota for training/experiments.
-- Google Colab free: T4 when available (up to ~12 h, not guaranteed).
-- Hugging Face ZeroGPU: Short shared Blackwell slices (~5 min/day free for Gradio demos; free accounts host limited ZeroGPU Spaces).
-- Modal: $30 free compute credits/month on Starter.
-- NVIDIA NIM free endpoints, Google AI Studio (Gemini free tiers), Groq free tier, OpenRouter free routes, Cloudflare Workers AI (10k Neurons/day) — all still available and useful.
-- Local stacks: llama.cpp, Unsloth GGUF, vLLM, SGLang, Ollama, muse-inference, etc. remain excellent. New large opens (Ling-3.3, Hy4.1, GLM-5.4, ETA-RL) need multi-GPU; smaller/compressed ones (Neutrino-2, LLM-jp-4.2 4-bit, Muse Glimmer quant) practical on consumer hardware / Macs.
+**Free / low-cost compute (as of Dec 29 2026):**
+- **Kaggle Notebooks**: ~30 GPU hours/week on 2× T4 (sessions ≤12 h, phone verification). Most predictable free quota.
+- Google Colab free: T4 when available (up to ~12 h).
+- Hugging Face ZeroGPU: Short shared high-end GPU slices (~5 min/day free for Gradio demos; limited Spaces hosting).
+- Modal: $30 free compute credits/month on Starter (card required).
+- NVIDIA NIM free endpoints, Google AI Studio, Groq free tier (rate-limited), OpenRouter free models, Cloudflare Workers AI (10k Neurons/day), Inferaft free DeepSeek tokens — all stable and useful for developers.
+- Local stacks: llama.cpp, Unsloth GGUF, vLLM, SGLang, Ollama excellent. Large models (Ling-3.3, MAGI-2, GLM-5.4) need multi-GPU; compressed/small ones practical on consumer hardware.
 
 **Hosting & tools:**
-- Priority open weights: Ling-3.3-flash (MIT large MoE), ETA-RL-27B (robotics RL agent), Hy4.1-flash (agentic), GLM-5.4 (Loop), Neutrino-2 (tiny local), LLM-jp-4.2 (Japanese reasoning), Muse Glimmer 1.5, DeepSeek V4.1 Flash, Qwen4, NemoChonk.
-- Agent tooling: Continued focus on harness self-improvement (RSIBench), memory systems, computer-use agents (FlashCUA), robotics simulators + Clean MCP interfaces.
-- Free LLM APIs and coding agents: Multiple free routes on OpenRouter/OpenCode for models like DeepSeek V4.1 Flash, Nemotron variants, etc.
+- Priority opens: Ling-3.3-flash (large multimodal MIT), DM1-Flash (robotics), MAGI-2 (video), Hy4.1-flash, GLM-5.4, Muse Glimmer, DeepSeek V4.1 Flash, Qwen4, Neutrino-2.
+- Free LLM APIs and coding/agent tools widely available via the above providers.
 
 ## Trending Themes
-- Christmas / Boxing Day open-weight flood from Chinese labs: high-quality multimodal MoEs under permissive licenses (Ling-3.3 MIT) alongside embodied RL agents (ETA-RL-27B Apache), Loop architectures (GLM-5.4), and extreme compression (Neutrino-2).
-- Pure simulation RL for robotics without human demos (ETA-RL 11%→79% on broad tasks, strong OOD).
-- Agent self-improvement of their own scaffolds/harnesses (RSIBench positive across models).
-- Practical local inference: 30B-class + compressed 8B/26B models on consumer GPUs/Macs; large models for multi-GPU or API.
-- Real-time computer-use and streaming multimodal (FlashCUA, LLaVA-OneVision-2.5).
-- Stable free compute options continue to support developer experimentation. Japanese open research models advancing via post-training.
+- Open robotics and embodied agents (DM1-Flash big success jump, prior ETA-RL).
+- Large multimodal MoEs under MIT (Ling-3.3-flash) with efficiency gains.
+- Open video+audio generation (MAGI-2).
+- Chinese open models dominating HF downloads and trending.
+- Agent benchmarks and self-improvement research.
+- Stable free compute supporting local and API experimentation. Extreme compression enabling consumer local runs.
 
 ---
-*Always verify latest benchmarks, pricing, VRAM needs, licenses, and availability on official sources (HF model cards, vendor blogs, arXiv, GitHub). Vendor-reported scores are not independent. Caution on unauthenticated claims and gated releases. For cyber/specialized models, access is often restricted. Community licenses may exclude regions or restrict commercial use. Security of agent skills and third-party tools requires diligence.*
+*Always verify latest benchmarks, pricing, VRAM needs, licenses, and availability on official sources (HF model cards, vendor blogs, arXiv, GitHub). Vendor-reported scores are not independent. Caution on unauthenticated claims. Community licenses may restrict use. Security of agent tools requires diligence.*

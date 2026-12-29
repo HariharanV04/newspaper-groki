@@ -24,14 +24,14 @@ Curated AI news, model releases, research, and developer tools — maintained as
 3. **Append** a short dated delta to the current month’s file under `archive/`.
 4. Do **not** create a new dated `.md` for every day.
 
-## Latest highlights (as of 2026-12-26)
+## Latest highlights (as of 2026-12-29)
 
-- **inclusionAI Ling-3.3-flash** — Open MIT multimodal MoE (560B/25B-active, 1M context); strong AA Index jump.
-- **Tencent Hy4.1-flash** — Open 220B MoE (~12B active, Engram, 1M context, vision); day-0 vLLM/SGLang.
-- **Fermion Neutrino-2** — Extreme compression (~4.8GB for 26B looped model); runs on 16GB M5 Air.
-- **Z.ai GLM-5.4** — Continuing strong as first open Loop Transformer flagship.
-- **HF trending** — Muse-Glimmer-1.5-30B #1; GLM-5.4 rising; Neutrino-2 climbing.
-- **Research** — RSIBench (agents improve own harnesses), 3DGameAgentBench, MoRA-World (robot success 18%→66%).
-- **Free GPUs / tools** — Kaggle (~30h/week), HF ZeroGPU, Modal, Colab, free API routes all stable. Strong local stacks; large models need multi-GPU, compressed ones on consumer hardware.
+- **Dexmal DM1-Flash** — 5B Apache 2.0 robot VLA model; ~2.6x success rate jump on real tasks.
+- **Sand.ai MAGI-2** — 482B MoE open weights for joint video + synchronized audio generation.
+- **inclusionAI Ling-3.3-flash** — Open MIT multimodal MoE (560B/25B-active, 1M context); AA Index 41, efficiency gains.
+- **Tencent Hy4.1-flash** — Continuing strong as efficient 220B multimodal MoE.
+- **HF trending** — GLM-5.4 #1; TinyASR, Muse-Glimmer, Qwen4 high; Ling and Hy4.1 climbing.
+- **Research** — Agent benches (3DGameAgentBench, RSIBench), spatial streaming MLLMs.
+- **Free GPUs / tools** — Kaggle (~30h/week), HF ZeroGPU, Modal, Colab, free API routes all stable.
 
 See [CURRENT.md](CURRENT.md) for the full snapshot.
