@@ -2,9 +2,17 @@
 
 Living document of notable papers, findings, and directions. Entries are refined over time; new work is added at the top of relevant sections.
 
-**Last refined:** 2026-12-29
+**Last refined:** 2026-12-30
 
 ---
+
+## New Directions (Dec 30)
+
+- **HF Daily Papers leaders**: LLaDA3.0-Live (open full-duplex speech-to-speech with streaming encoder + MoE Thinker + Talker; strong conversational dynamics claims), GWM-Elysium-v1 (agent-driven real-time omni streaming world models with rich audiovisual consistency), multi-robot shared predictive brains, C2A-Kernel-Bench (continuous kernel evolution for cross-architecture migration).
+- Robotics: Coding-WAM — coding agent constructs MuJoCo physics twin from single RGB-D image and short program, then uses resulting twin video as reference; lifts same WAM mean success 54.6% → 61.6% on seven unseen RoboTwin 2.0 tasks. Real-robot transfer shown.
+- Themes: real-time full-duplex multimodal interaction, agent-driven interactive world models, embodied agents that write and verify simulation code.
+
+[Prior sections from Dec 29 and earlier retained below for continuity.]
 
 ## New Directions (Dec 29)
 
@@ -13,16 +21,3 @@ Living document of notable papers, findings, and directions. Entries are refined
 - Themes: agent self-improvement of scaffolds, streaming spatial/multimodal unification, open robotics policies.
 
 [Prior sections from Dec 27 and earlier retained below for continuity.]
-
-## New Directions (Dec 27)
-
-- **RSIBench: Can AI Agents Improve Their Own Harnesses?** (top HF Daily Papers, 181+ upvotes): Agents rewrite their own scaffolds (prompts, rules, tools, modules) while model weights stay frozen. Across models and tasks, average positive gains on unseen tasks; Claude leading. Tests recursive self-improvement at the harness level.
-- **DeepMind MultiVerse**: Tool-use benchmark simulating 35 everyday services (809 tools in sandbox). Best combination (GPT-6 Astra + OpenHands) ~70% success; strongest open (Kimi K3) ~52%. Key failure mode: agents often finish without asking the simulated user for private information, collapsing success rates.
-- **CMU FlashCUA**: Open Apache-2.0 serving stack turns off-the-shelf VLMs into real-time computer-use agents (~100 ms screenshot-to-action). Qwen4-35B-A3B on single B300 ~100 ms/turn; faster than some closed systems on Aim Trainer.
-- **OpenMOSS ETA-RL-27B / OpenETA-RL**: Demonstration-free simulation RLVR for robot agents. Lifts base from low teens to ~79% across broad multi-simulator tasks; strong OOD and reported zero-shot real-robot transfer. Hybrid architecture + Clean MCP control.
-- **3DGameAgentBench**: Evaluating coding agents under changing game requirements (multi-turn dialogue with additions, revisions, withdrawals).
-- **LLaVA-OneVision-2.5**: Codec-native full-frame-rate streaming intelligence — reads compressed bitstream for changing regions to allocate visual budget efficiently (recorded + live video).
-- Other notable: ReSink (recurrent state vs attention sinks in hybrid LLMs); shared cross-layer KV cache efficiency; ongoing agent self-improvement, sim-to-real, long-context efficiency.
-- Themes: agent self-improvement of harnesses/scaffolds, embodied RL without demos, real-time computer-use, streaming multimodal, Japanese/open research models.
-
-[Prior sections from Dec 26 and earlier retained below for continuity.]
