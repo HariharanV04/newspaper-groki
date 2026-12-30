@@ -2,9 +2,41 @@
 
 Living document. New entries go at the top. Older entries are refined or marked superseded rather than duplicated.
 
-**Last refined:** 2026-12-29
+**Last refined:** 2026-12-30
 
 ---
+
+## New / Stabilizing Infrastructure (Dec 30)
+
+### OpenBMB MiniCPM-o 5.5 (weights open Dec 29)
+- **Type:** 35B-A3B MoE full-duplex omni-modal agent. Apache-2.0. Continuous live video + audio perception while speaking, reasoning, and tool-calling (barge-in support).
+- **Role:** Practical open full-duplex agent. Day-0 vLLM-Omni / SGLang-Omni / llama.cpp-omni. Runs on M4 iPad (~7.58 GiB). Strong author-reported Omni-StreamingEval / FDB scores.
+- **Status:** Weights + guides on HF/ModelScope. First fully open full-duplex omni agent.
+
+### inclusionAI LLaDA3.0-Live (open Dec 28-29)
+- **Type:** Full-duplex speech-to-speech (zh/en). 7.9B MoE Thinker (1.3B active) + streaming encoder + Talker.
+- **Role:** Listens while speaking; clean interruption (~990 ms). Top HF Daily Papers. Claims strong conversational quality.
+- **Status:** ~22 GB weights on HF. Serving recipe available.
+
+### Sand.ai MAGI-2 (weights open Dec 28)
+- **Type:** 482B / ~27B-active MoE joint video + synchronized audio.
+- **Role:** Open T2V/I2V/R2V at 540p/720p. Inference code released.
+- **Status:** Major open generative video model. Higgsfield MAGI-2 Pro post-trained (weights soon).
+
+### vLLM-SR mobius-1-flash & inclusionAI DT-OCR-1.0 & Simeron Marlin
+- **mobius-1-flash:** Apache-2.0 looped Transformer decision model (text/image/video/PDF classification/extraction, calibrated confidence, low VRAM).
+- **DT-OCR-1.0:** 0.8B Apache-2.0 document OCR (tables/formulas) from Qwen3.5.
+- **Marlin-4B/9B:** Apache-2.0 recurrent KV memory on looped LMs. Efficient local long-context (Marlin-4B ~2.6 GB Q4).
+
+### HF Diffusers 0.44.0 (Dec 29)
+- Ideogram 4.6 dev editing, experimental `diffusers serve` HTTP CLI, quantization paths, hybrid parallelism.
+
+### Continuing / refined
+- **inclusionAI Ling-3.3-flash**: Still strong multimodal MoE (MIT).
+- **Tencent Hy4.1-flash**: Trending efficient multimodal.
+- **HF trending (Dec 30)**: TinyASR #1, GLM-5.4 #2, MAGI-2 and MiniCPM-o rising. Chinese opens dominate.
+
+[Prior sections from Dec 29 and earlier retained below for continuity.]
 
 ## New / Stabilizing Infrastructure (Dec 29)
 
@@ -28,28 +60,3 @@ Living document. New entries go at the top. Older entries are refined or marked 
 - **HF trending (Dec 29)**: GLM-5.4 #1, TinyASR #2, Muse-Glimmer #3, Qwen4 #4; Ling-3.3-flash and Hy4.1 climbing. Strong Chinese open dominance.
 
 [Prior sections from Dec 27 and earlier retained below for continuity.]
-
-## New / Stabilizing Infrastructure (Dec 27)
-
-### OpenMOSS ETA-RL-27B (open Dec 26)
-- **Type:** 27B multimodal robot agent fine-tuned from Qwen3.8-27B purely via end-to-end RL from verifiable rewards (RLVR), zero human demos. Hybrid (48 GDN linear + 16 full attention), 262k context.
-- **Role:** Embodied agent that reads multi-view RGB/RGB-D + robot state and issues Clean MCP commands inside open coding harnesses. Strong reported gains: 79.27% Full-Bench, 76% OOD VLABench (vs ~24% base). Sim-to-real transfer claims.
-- **Status:** Full BF16 (~55 GB) Apache 2.0 on HF. Companion DSpine draft for speculative decoding. Practical open robotics agent advance.
-
-### Japan NII llm-jp-4.2-8b-thinking (Dec 25)
-- **Type:** Dense ~8.59B (32 layers, 65k context) from same base as LLM-jp-4.1 8B. Expanded SFT/DPO + first RL (math, programming, bugs).
-- **Role:** Japanese-strong reasoning model; five-area score 55.45 → 67.14, beats prior 33B and roughly matches Qwen3.5-9B. Portions of post-training data released.
-- **Status:** Apache 2.0 on HF. FP8, GGUF (Q4_K_M ~5.5 GB), EAGLE3 draft. Excellent local option.
-
-### inclusionAI Ling-3.3-flash (continued, open ~Dec 24-26)
-- **Type:** Native multimodal MoE, 560B total / 25B active (same scale as prior). MIT. 1M context, text/image/video.
-- **Role:** Large claimed jump on AA Intelligence Index (30 → 41, second among large opens); science scores roughly doubled; hallucination 34.7% → 20.8%; up to 2.75× long-context throughput.
-- **Status:** Open weights on HF. Multi-GPU self-host; cheap via DeepInfra etc. Day-0 SGLang/vLLM. Major permissive open multimodal.
-
-### Continuing / refined
-- **Tencent Hy4.1-flash**: 220B/~12B-active multimodal MoE with large Engram tables, 1M context, strong OSWorld, INT4 + day-0 engines.
-- **Fermion Neutrino-2**: Extreme compression (~4.8 GB) of 26.4B looped model; runs on 16 GB M5 Air.
-- **Z.ai GLM-5.4**: Remains key as first open Loop Transformer flagship (~754B).
-- **HF trending (Dec 27)**: Muse-Glimmer-1.5-30B #1, GLM-5.4 #2 rising, NemoChonk Nano #3, Qwen4 #4, DeepSeek V4.1 Flash #5. Strong GGUF activity; Neutrino-2 and Ling climbing.
-
-[Prior sections from Dec 26 and earlier retained below for continuity.]
