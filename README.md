@@ -24,14 +24,15 @@ Curated AI news, model releases, research, and developer tools — maintained as
 3. **Append** a short dated delta to the current month’s file under `archive/`.
 4. Do **not** create a new dated `.md` for every day.
 
-## Latest highlights (as of 2026-12-29)
+## Latest highlights (as of 2026-12-30)
 
-- **Dexmal DM1-Flash** — 5B Apache 2.0 robot VLA model; ~2.6x success rate jump on real tasks.
-- **Sand.ai MAGI-2** — 482B MoE open weights for joint video + synchronized audio generation.
-- **inclusionAI Ling-3.3-flash** — Open MIT multimodal MoE (560B/25B-active, 1M context); AA Index 41, efficiency gains.
-- **Tencent Hy4.1-flash** — Continuing strong as efficient 220B multimodal MoE.
-- **HF trending** — GLM-5.4 #1; TinyASR, Muse-Glimmer, Qwen4 high; Ling and Hy4.1 climbing.
-- **Research** — Agent benches (3DGameAgentBench, RSIBench), spatial streaming MLLMs.
-- **Free GPUs / tools** — Kaggle (~30h/week), HF ZeroGPU, Modal, Colab, free API routes all stable.
+- **OpenBMB MiniCPM-o 5.5** — 35B-A3B Apache-2.0 full-duplex omni-modal agent (live video+audio + tools); runs on M4 iPad.
+- **inclusionAI LLaDA3.0-Live** — Full-duplex speech-to-speech (7.9B MoE); top HF Daily Papers.
+- **Sand.ai MAGI-2** — 482B MoE open weights for joint video + synchronized audio.
+- **Simeron Marlin-4B** — Efficient recurrent KV memory model (~2.6 GB Q4, strong local tok/s).
+- **HF Diffusers 0.44.0** — Ideogram 4.6, experimental serve CLI, quantization, hybrid parallelism.
+- **HF trending** — TinyASR #1; GLM-5.4 #2; MAGI-2 and MiniCPM-o rising.
+- **Research** — LLaDA paper, GWM-Elysium world models, Coding-WAM robot success lift.
+- **Free GPUs / tools** — Kaggle (~30h/week), HF ZeroGPU, Modal, Colab, free API routes all stable. Fireworks free training through Jan 7.
 
 See [CURRENT.md](CURRENT.md) for the full snapshot.
