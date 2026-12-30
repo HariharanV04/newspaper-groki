@@ -2,9 +2,28 @@
 
 High-level themes. Updated when the landscape shifts; not a daily dump.
 
-**Last refined:** 2026-12-27
+**Last refined:** 2026-12-30
 
 ---
+
+## Dominant Themes (late-Dec 2026, updated Dec 30)
+
+1. **Open full-duplex / omni-modal agents under permissive licenses**  
+   OpenBMB MiniCPM-o 5.5 (35B-A3B Apache-2.0 full-duplex live video+audio agent with tool-calling) and inclusionAI LLaDA3.0-Live (speech-to-speech) mark practical open real-time interaction. Combined with prior Ling-3.3-flash multimodal MoE and DM1-Flash robotics, Chinese labs continue flooding high-quality open drops.
+
+2. **Open joint video+audio generation and efficient local architectures**  
+   Sand.ai MAGI-2 (482B/~27B-active MoE open weights for synchronized video+audio) advances generative media. Marlin recurrent KV memory models and Neutrino-2 extreme compression keep long-context and looped architectures practical on consumer hardware. GLM-5.4 Loop Transformer remains a flagship.
+
+3. **Agent-driven world models, embodied coding agents, and real-time systems**  
+   Research on GWM-Elysium agent-driven omni world models, Coding-WAM (coding agents building simulation twins for robot success lifts), and full-duplex interaction. RSIBench-style harness self-improvement continues.
+
+4. **Local agentic models + stable free compute**  
+   MiniCPM-o, Marlin, Muse Glimmer, and compressed models keep high-capability agents on consumer/edge hardware. Free tiers (Kaggle ~30h/week, HF ZeroGPU, NVIDIA NIM free endpoints, Colab, Modal) remain reliable. Large models (MAGI-2, Ling, GLM) need multi-GPU or API but have day-0 serving.
+
+5. **Agent infrastructure maturity and open research models**  
+   Memory systems, harness design, verification, and long-horizon self-improvement continue to dominate research focus. Japanese open models and specialized domain advances persist.
+
+[Prior historical theme sections retained below for continuity.]
 
 ## Dominant Themes (late-Dec 2026, updated Dec 27)
 
@@ -22,24 +41,5 @@ High-level themes. Updated when the landscape shifts; not a daily dump.
 
 5. **Agent infrastructure maturity and open research models**  
    Memory systems, harness design, verification, and long-horizon self-improvement continue to dominate research focus. Japanese open models (LLM-jp-4.2) advance via post-training and data release.
-
-[Prior historical theme sections retained below for continuity.]
-
-## Dominant Themes (mid-Dec 2026, updated Dec 24)
-
-1. **Loop / recurrent architectures for deeper reasoning**  
-   Z.ai GLM-5.4 (754B Loop Transformer flagship, 28-layer block looped twice) and NVIDIA Dory2.0-4B (elastic 1–4 loops on shared block) demonstrate trading compute for accuracy without pure parameter scaling. Claims of matching much larger models.
-
-2. **Efficient open MoEs and domestic silicon optimization**  
-   Moonshot Kimi K3.2 Flash (1M context, native multimodal, optimized for Huawei/Alibaba chips) and Mistral NemoChonk Flash/Nano (NVIDIA co-developed, top open AA scores outside China) continue the shift toward smaller-active-parameter models that are practical and geopolitically resilient. DeepSeek V4.1 Flash and Qwen4 remain high-volume anchors.
-
-3. **Privacy-first local-cloud hybrids and specialized agents**  
-   WorkX-style desktop agents balancing privacy/cost with performance; continued progress in research-loop models, chip design agents, and domain-specific autonomy.
-
-4. **Local agentic models + stable free compute**  
-   Muse Glimmer 1.5 and strong GGUF ecosystems keep high-capability agents on consumer hardware. Free tiers (Kaggle ~30h/week, HF ZeroGPU, NVIDIA NIM free endpoints, Colab, Modal) remain reliable for experimentation while local stacks handle production privacy needs. Large models like GLM-5.4 require multi-GPU but have day-0 serving support.
-
-5. **Agent infrastructure maturity**  
-   Memory systems, harness design, verification, and long-horizon self-improvement continue to dominate research focus.
 
 [Prior historical theme sections retained below for continuity.]
