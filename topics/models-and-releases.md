@@ -2,9 +2,36 @@
 
 Living document. New entries go at the top. Older entries are refined or marked superseded rather than duplicated.
 
-**Last refined:** 2026-12-30
+**Last refined:** 2026-12-31
 
 ---
+
+## New / Stabilizing Infrastructure (Dec 31)
+
+### inclusionAI LLaDA3.0-Air-Preview (weights open Dec 30)
+- **Type:** 125B total / 5.5B-active MoE vision-language model. MIT. Block-diffusion self-speculative decoding (parallel block drafting + single AR verification on same weights).
+- **Role:** Strong open reasoning, coding, and tool-using VLM with claimed 2.4–3.3× speedups vs plain AR. Native 262K context (YaRN to ~1M). High author scores on AIME 2026, GPQA Diamond, Terminal-Bench.
+- **Status:** Weights on HF (~233 GiB BF16). SGLang support. Preview — no quants yet in initial release.
+
+### China Telecom Xing4.1-Flash (open Dec 30)
+- **Type:** 285B total / 17B-active MoE for agentic coding and long-horizon tasks. Apache-2.0. Native 1M context. Trained on Huawei Ascend 910C.
+- **Role:** Open large agentic coding model from domestic chip training stack.
+- **Status:** Weights loadable via Transformers / SGLang / vLLM.
+
+### OpenBMB MiniCPM-o 5.5 (refined)
+- **Type:** 35B-A3B MoE full-duplex omni-modal agent. Apache-2.0. Continuous live video + audio while speaking, reasoning, and tool-calling.
+- **Role:** Leading practical open full-duplex agent. Optimized for M4 iPad (~7.58 GiB). Strong day-0 omni serving support.
+- **Status:** Weights + guides widely available. Rising hard on HF trending.
+
+### Alibaba Qwen-Image-3.5 & Qwen-Audio-4
+- **Qwen-Image-3.5:** API-only unified generation/editing with 100+ round consistency, multi-reference, mask/brush control, native transparency.
+- **Qwen-Audio-4:** Real-time full-duplex Live voice + multi-language TTS/ASR upgrades.
+
+### Continuing / refined
+- **inclusionAI LLaDA3.0-Live**, **Sand.ai MAGI-2**, **Ling-3.3-flash**, **mobius-1-flash**, **Marlin series**, **Hy4.1-flash**, **GLM-5.4**, **Muse-Glimmer-1.5** remain strong open options.
+- **HF trending (Dec 31)**: TinyASR #1, MiniCPM-o rising rapidly, MAGI-2 and Ling-3.3-flash solid. Chinese opens continue to dominate.
+
+[Prior sections from Dec 30 and earlier retained below for continuity.]
 
 ## New / Stabilizing Infrastructure (Dec 30)
 
@@ -37,26 +64,3 @@ Living document. New entries go at the top. Older entries are refined or marked 
 - **HF trending (Dec 30)**: TinyASR #1, GLM-5.4 #2, MAGI-2 and MiniCPM-o rising. Chinese opens dominate.
 
 [Prior sections from Dec 29 and earlier retained below for continuity.]
-
-## New / Stabilizing Infrastructure (Dec 29)
-
-### Dexmal DM1-Flash (open Dec 28)
-- **Type:** 5B vision-language-action robot foundation model on Qwen3.5-4B. Apache 2.0. Thinking (CoT) + non-thinking modes.
-- **Role:** Practical open robot policy; 62.92% zero-shot success on 178 real tasks (~2.6x prior DM0.5) with similar time. Day-0 vLLM-Omni.
-- **Status:** Weights on HF. Strong embodied open advance.
-
-### Sand.ai MAGI-2 (weights Dec 28)
-- **Type:** 482B total / ~27B active MoE for joint video + synchronized audio generation.
-- **Role:** Open weights for text/image-to-video+audio at 540p/720p.
-- **Status:** Inference code released. Major open generative video model.
-
-### inclusionAI Ling-3.3-flash (refined)
-- **Type:** 560B/25B-active native multimodal MoE. MIT. 1M context text/image/video.
-- **Role:** AA Index 41 (up from 30); agentic gains, ~27% less output tokens, up to 2.75x long-context throughput.
-- **Status:** HF/ModelScope, SGLang/vLLM. Multi-GPU self-host.
-
-### Continuing / refined
-- **Tencent Hy4.1-flash**: Trending; 220B/~12B-active multimodal, low-cost claims on office tasks.
-- **HF trending (Dec 29)**: GLM-5.4 #1, TinyASR #2, Muse-Glimmer #3, Qwen4 #4; Ling-3.3-flash and Hy4.1 climbing. Strong Chinese open dominance.
-
-[Prior sections from Dec 27 and earlier retained below for continuity.]

@@ -2,7 +2,7 @@
 
 Living reference for free/low-cost GPUs, hosting, inference stacks, and developer tooling. Quotas and offerings change; update entries in place.
 
-**Last refined:** 2026-12-30
+**Last refined:** 2026-12-31
 
 ---
 
@@ -35,15 +35,14 @@ Living reference for free/low-cost GPUs, hosting, inference stacks, and develope
 | ModelScope / Baidu AI Studio / Paperspace Gradient | Additional free quotas / public GPU notebooks | Check current daily/one-time limits |
 | **Fireworks AI** | Free training runs on select models | Inkling 2 Small and GLM-5.3-Flash free training through Jan 7, 2027 |
 
-**Notes (Dec 30):** Free GPU landscape remains stable. Kaggle continues as the most reliable weekly quota for training/experiments. Hugging Face ZeroGPU on Blackwell is excellent for short high-VRAM demos. NVIDIA NIM free endpoints cover many large open models. Day-0 local support (llama.cpp / Ollama / Unsloth / MLX / vLLM / SGLang / vLLM-Omni) is strong for MiniCPM-o 5.5, Marlin, Muse Glimmer, DeepSeek-V4.1-Flash, Qwen4, Neutrino-2, and related. Large models (MAGI-2, Ling-3.3-flash, GLM-5.4) need multi-GPU; compressed/quant versions practical on consumer hardware. **Security:** Always verify third-party agent skills and tools.
+**Notes (Dec 31):** Free GPU landscape remains stable. Kaggle continues as the most reliable weekly quota for training/experiments. Hugging Face ZeroGPU on Blackwell is excellent for short high-VRAM demos. NVIDIA NIM free endpoints cover many large open models. Day-0 local support (llama.cpp / Ollama / Unsloth / MLX / vLLM / SGLang / vLLM-Omni) is strong for MiniCPM-o 5.5, Marlin, Neutrino-2, Muse Glimmer, and related. Large models (LLaDA3 Air, Xing4.1-Flash, MAGI-2, Ling-3.3-flash, GLM-5.4) need multi-GPU or API; compressed/quant versions practical on consumer hardware. **Security:** Always verify third-party agent skills and tools.
 
 ## Hosting & Serving
 
-- Strong day-0 support continues for recent opens: MiniCPM-o 5.5 (vLLM-Omni/SGLang-Omni/llama.cpp-omni), LLaDA3.0-Live, MAGI-2, Marlin, Ling-3.3-flash (SGLang/vLLM), Hy4.1-flash, GLM-5.4, Muse Glimmer 1.5, DeepSeek V4.1 Flash, Qwen4 variants.
+- Strong day-0 support continues for recent opens: MiniCPM-o 5.5 (vLLM-Omni/SGLang-Omni/llama.cpp-omni), LLaDA3.0-Air-Preview / LLaDA3.0-Live (SGLang), MAGI-2, Marlin, Ling-3.3-flash (SGLang/vLLM), Hy4.1-flash, GLM-5.4, Muse Glimmer 1.5, DeepSeek V4.1 Flash, Qwen4 variants, Xing4.1-Flash.
 - Local stacks (llama.cpp, Ollama, Unsloth GGUFs, MLX, vLLM-Omni) critical for edge and privacy use of new small/efficient models. MiniCPM-o and Marlin especially practical on Apple Silicon / consumer GPUs.
 - HF Spaces + ZeroGPU remain the best free high-end demo path.
-- Diffusers 0.44.0 adds experimental `diffusers serve` for quick HTTP pipeline endpoints.
-- Browser-native: Diffusers.js (WebGPU diffusion from Hub).
-- Coding agents and design tools: Bleed (MIT design tool with agent MCP). Verify third-party skills.
+- Diffusers continue advancing local and browser generation paths.
+- Coding agents and design tools: Verify third-party skills and MCP integrations.
 
 [Prior detailed entries retained below for continuity. Edit in place when offerings change.]

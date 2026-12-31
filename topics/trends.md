@@ -2,9 +2,28 @@
 
 High-level themes. Updated when the landscape shifts; not a daily dump.
 
-**Last refined:** 2026-12-30
+**Last refined:** 2026-12-31
 
 ---
+
+## Dominant Themes (late-Dec 2026, updated Dec 31)
+
+1. **Open full-duplex / omni-modal agents and self-speculative decoding**  
+   OpenBMB MiniCPM-o 5.5 (Apache-2.0 live video+audio agent) and inclusionAI LLaDA family (LLaDA3.0-Live S2S + LLaDA3.0-Air-Preview VLM with block-diffusion self-spec) deliver practical open real-time interaction and speedups under permissive licenses. Chinese labs continue high-volume quality open drops.
+
+2. **Agentic coding MoEs and domestic chip training**  
+   China Telecom Xing4.1-Flash (285B/17B-active Apache-2.0, 1M context, Ascend-trained) joins Ling-3.3-flash, Hy4.1-flash, and others as strong open agentic options. Continued Chinese open dominance on HF trending.
+
+3. **Interactive world models, agent self-modification, and cost-aware planning**  
+   Research on GWM-Elysium agent-driven omni world models, agents rewriting model weights, DECAF budget-constrained planning, and SQL action spaces. Full-duplex systems and embodied agents remain hot.
+
+4. **Efficient local models + stable free compute**  
+   MiniCPM-o, Marlin, Neutrino-2, Muse Glimmer, and compressed models keep high-capability agents on consumer/edge hardware. Free tiers (Kaggle ~30h/week, HF ZeroGPU, NVIDIA NIM free endpoints, Colab, Modal) remain reliable. Large models (LLaDA Air, Xing, MAGI-2, Ling, GLM) need multi-GPU or API but have day-0 serving.
+
+5. **Image consistency and real-time audio/voice advances**  
+   Qwen-Image-3.5 (100+ round editing consistency) and Qwen-Audio-4 (full-duplex Live + multi-lang TTS/ASR) push practical generative media and voice agents.
+
+[Prior historical theme sections retained below for continuity.]
 
 ## Dominant Themes (late-Dec 2026, updated Dec 30)
 
@@ -22,24 +41,5 @@ High-level themes. Updated when the landscape shifts; not a daily dump.
 
 5. **Agent infrastructure maturity and open research models**  
    Memory systems, harness design, verification, and long-horizon self-improvement continue to dominate research focus. Japanese open models and specialized domain advances persist.
-
-[Prior historical theme sections retained below for continuity.]
-
-## Dominant Themes (late-Dec 2026, updated Dec 27)
-
-1. **Open multimodal MoEs and embodied RL under permissive licenses**  
-   inclusionAI Ling-3.3-flash (560B/25B-active MIT multimodal, AA Index jump to 41, high throughput) and OpenMOSS ETA-RL-27B (27B pure RLVR robot agent, Apache 2.0, 79% Full-Bench / 76% OOD) exemplify high-quality open drops from Chinese labs. Combined with Hy4.1-flash and GLM-5.4 Loop, the open frontier is advancing rapidly on agentic, multimodal, and embodied tasks.
-
-2. **Loop / recurrent architectures and extreme compression for practical local use**  
-   GLM-5.4 Loop Transformer flagship and Neutrino-2 (~4.8 GB for 26B looped model on Mac) plus LLM-jp-4.2 4-bit GGUF (~5.5 GB) show paths to deeper reasoning and local deployment without pure parameter scaling. Muse Glimmer 1.5 continues as the local agentic workhorse.
-
-3. **Agent self-improvement of harnesses and real-time systems**  
-   RSIBench shows models can rewrite their own scaffolds for positive gains on unseen tasks. FlashCUA enables ~100 ms open computer-use; MultiVerse highlights everyday tool-use failure modes. Robotics advances via demonstration-free RL.
-
-4. **Local agentic models + stable free compute**  
-   30B-class and compressed models keep high-capability agents on consumer hardware. Free tiers (Kaggle ~30h/week, HF ZeroGPU, NVIDIA NIM free endpoints, Colab, Modal) remain reliable for experimentation while local stacks handle production privacy needs. Large models require multi-GPU or API but have day-0 serving support.
-
-5. **Agent infrastructure maturity and open research models**  
-   Memory systems, harness design, verification, and long-horizon self-improvement continue to dominate research focus. Japanese open models (LLM-jp-4.2) advance via post-training and data release.
 
 [Prior historical theme sections retained below for continuity.]

@@ -24,15 +24,14 @@ Curated AI news, model releases, research, and developer tools — maintained as
 3. **Append** a short dated delta to the current month’s file under `archive/`.
 4. Do **not** create a new dated `.md` for every day.
 
-## Latest highlights (as of 2026-12-30)
+## Latest highlights (as of 2026-12-31)
 
+- **inclusionAI LLaDA3.0-Air-Preview** — 125B-A5.5B MIT vision-language MoE with block-diffusion self-speculative decoding (3×+ speedups); strong AIME/GPQA/Terminal-Bench scores.
 - **OpenBMB MiniCPM-o 5.5** — 35B-A3B Apache-2.0 full-duplex omni-modal agent (live video+audio + tools); runs on M4 iPad.
-- **inclusionAI LLaDA3.0-Live** — Full-duplex speech-to-speech (7.9B MoE); top HF Daily Papers.
-- **Sand.ai MAGI-2** — 482B MoE open weights for joint video + synchronized audio.
-- **Simeron Marlin-4B** — Efficient recurrent KV memory model (~2.6 GB Q4, strong local tok/s).
-- **HF Diffusers 0.44.0** — Ideogram 4.6, experimental serve CLI, quantization, hybrid parallelism.
-- **HF trending** — TinyASR #1; GLM-5.4 #2; MAGI-2 and MiniCPM-o rising.
-- **Research** — LLaDA paper, GWM-Elysium world models, Coding-WAM robot success lift.
+- **China Telecom Xing4.1-Flash** — 285B/17B-active Apache-2.0 MoE for agentic coding, 1M context, Ascend-trained.
+- **Qwen-Image-3.5** — API model for consistent 100+ round image editing with multi-reference control.
+- **HF trending** — TinyASR #1; MiniCPM-o rising fast; MAGI-2, Ling-3.3-flash, GLM-5.4 strong.
+- **Research** — Agents rewriting model weights, GWM-Elysium world models, cost-aware agentic planning (DECAF), SQL action spaces.
 - **Free GPUs / tools** — Kaggle (~30h/week), HF ZeroGPU, Modal, Colab, free API routes all stable. Fireworks free training through Jan 7.
 
 See [CURRENT.md](CURRENT.md) for the full snapshot.
