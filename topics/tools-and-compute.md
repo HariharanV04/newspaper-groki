@@ -2,7 +2,7 @@
 
 Living reference for free/low-cost GPUs, hosting, inference stacks, and developer tooling. Quotas and offerings change; update entries in place.
 
-**Last refined:** 2026-12-31
+**Last refined:** 2027-01-01
 
 ---
 
@@ -26,7 +26,7 @@ Living reference for free/low-cost GPUs, hosting, inference stacks, and develope
 | AMD Developer Cloud | Complimentary credits on Instinct (e.g. MI300X) | Approved developers via AI Developer Program |
 | IteraCompute / others | Free token routes | No card for some; rate limited |
 | NVIDIA Run:ai (open-sourced) | Full GPU orchestration (Apache 2.0) | Self-host; supply own K8s/GPUs |
-| Startup programs | Credit grants | Vary (e.g. Inference.net up to $10k, Hostkey GPU grants, Novita, Google/AWS/Microsoft, GMI Cloud, fal, Together AI, Baseten, Runpod, Modal for Startups, NVIDIA Inception, Vast.ai match open). |
+| Startup programs | Credit grants | Vary (e.g. Inference.net up to $10k for open-source AI, Hostkey GPU grants, Novita, Google/AWS/Microsoft, GMI Cloud, fal, Together AI, Baseten, Runpod, Modal for Startups, NVIDIA Inception, Vast.ai match open). |
 | RunPod / Vast.ai / Lambda / Nebius | Cheap spot / on-demand GPUs | H100 ~$3.8-4.5/hr typical; H200 competitive; Shadeform marketplace from low rates |
 | **Together AI Preemptible** | Same NVIDIA GPUs as on-demand at flat 50% rate | Interruptible; 5-min drain/SIGTERM for checkpoint; auto-refill; sub-hourly billing. For training/batch/sweeps. K8s/Slurm. |
 | **Hostinger GPU Hosting** (ongoing) | Hourly pay-as-you-go single Nvidia GPUs | From low rates, no subscription, integrated dashboard, dedicated or shared, storage included. For solo developers. |
@@ -34,15 +34,16 @@ Living reference for free/low-cost GPUs, hosting, inference stacks, and develope
 | SageMaker Studio Lab | Limited GPU hours | Approved accounts |
 | ModelScope / Baidu AI Studio / Paperspace Gradient | Additional free quotas / public GPU notebooks | Check current daily/one-time limits |
 | **Fireworks AI** | Free training runs on select models | Inkling 2 Small and GLM-5.3-Flash free training through Jan 7, 2027 |
+| **Inference.net** | Up to $10k free compute | Grants for developers/researchers on open-source AI projects (added late Dec 2026). |
 
-**Notes (Dec 31):** Free GPU landscape remains stable. Kaggle continues as the most reliable weekly quota for training/experiments. Hugging Face ZeroGPU on Blackwell is excellent for short high-VRAM demos. NVIDIA NIM free endpoints cover many large open models. Day-0 local support (llama.cpp / Ollama / Unsloth / MLX / vLLM / SGLang / vLLM-Omni) is strong for MiniCPM-o 5.5, Marlin, Neutrino-2, Muse Glimmer, and related. Large models (LLaDA3 Air, Xing4.1-Flash, MAGI-2, Ling-3.3-flash, GLM-5.4) need multi-GPU or API; compressed/quant versions practical on consumer hardware. **Security:** Always verify third-party agent skills and tools.
+**Notes (Jan 1):** Free GPU landscape remains stable. Kaggle continues as the most reliable weekly quota for training/experiments. Hugging Face ZeroGPU on Blackwell is excellent for short high-VRAM demos. NVIDIA NIM free endpoints cover many large open models. Inference.net grants expand free options for open projects. Day-0 local support (llama.cpp / Ollama / Unsloth / MLX / vLLM / SGLang / custom engines like Abyss) is strong for Agnes Flash, MiniCPM-o 5.5, Marlin, Neutrino-2, Muse Glimmer, and related. Large models (River-1-Base, Agnes Pro, LLaDA3 Air, Xing4.1-Flash, MAGI-2, Ling-3.3-flash, GLM-5.4) need multi-GPU or API; compressed/quant versions practical on consumer hardware. **Security:** Always verify third-party agent skills and tools.
 
 ## Hosting & Serving
 
-- Strong day-0 support continues for recent opens: MiniCPM-o 5.5 (vLLM-Omni/SGLang-Omni/llama.cpp-omni), LLaDA3.0-Air-Preview / LLaDA3.0-Live (SGLang), MAGI-2, Marlin, Ling-3.3-flash (SGLang/vLLM), Hy4.1-flash, GLM-5.4, Muse Glimmer 1.5, DeepSeek V4.1 Flash, Qwen4 variants, Xing4.1-Flash.
-- Local stacks (llama.cpp, Ollama, Unsloth GGUFs, MLX, vLLM-Omni) critical for edge and privacy use of new small/efficient models. MiniCPM-o and Marlin especially practical on Apple Silicon / consumer GPUs.
+- Strong day-0 support continues for recent opens: Agnes 3.1 Flash, LLaDA3.0-Air-Preview / LLaDA3.0-Live (SGLang), MAGI-2, MiniCPM-o 5.5 (vLLM-Omni/SGLang-Omni/llama.cpp-omni), Marlin, Ling-3.3-flash (SGLang/vLLM), Hy4.1-flash, GLM-5.4, Muse Glimmer 1.5, DeepSeek V4.1 Flash, Qwen4 variants, Xing4.1-Flash.
+- Local stacks (llama.cpp, Ollama, Unsloth GGUFs, MLX, vLLM-Omni, Abyss) critical for edge and privacy use of new small/efficient models. Agnes Flash, MiniCPM-o and Marlin especially practical on Apple Silicon / consumer GPUs.
 - HF Spaces + ZeroGPU remain the best free high-end demo path.
 - Diffusers continue advancing local and browser generation paths.
-- Coding agents and design tools: Verify third-party skills and MCP integrations.
+- Coding agents and design tools: Verify third-party skills and MCP integrations. HF speech-to-speech for local voice agents.
 
 [Prior detailed entries retained below for continuity. Edit in place when offerings change.]

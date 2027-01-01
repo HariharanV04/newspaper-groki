@@ -2,9 +2,28 @@
 
 High-level themes. Updated when the landscape shifts; not a daily dump.
 
-**Last refined:** 2026-12-31
+**Last refined:** 2027-01-01
 
 ---
+
+## Dominant Themes (early-Jan 2027, updated Jan 1)
+
+1. **Massive sparse MoEs and efficient activation under open licenses**  
+   River AI River-1-Base (2.66T/52.8B-active, 1M ctx, small-team trained) and Agnes 3.1 Flash/Pro (Apache-2.0 Flash practical, multimodal 1M) push the largest open models. Combined with LLaDA self-spec and existing Chinese MoEs, open frontier-scale efficiency accelerates.
+
+2. **Open full-duplex / omni-modal agents and self-speculative/looped decoding**  
+   MiniCPM-o 5.5, LLaDA family (Air-Preview with 3×+ speedups), and Agnes continue practical real-time interaction and speed. Grok 5 beta as closed looped counterpart for engineering.
+
+3. **Agentic coding, computer-use, robotics, and world models**  
+   Xing4.1-Flash, SkyCUA-27B, WoRV-0 (sim-trained robot control), Reelvolve self-evolving agents, and VisionCoder physical understanding. Interactive world models and agent self-evolution remain central in research.
+
+4. **Efficient local models + stable free compute**  
+   Agnes Flash, MiniCPM-o, Neutrino-2, Muse Glimmer keep high-capability on consumer/edge. Free tiers (Kaggle ~30h/week, HF ZeroGPU, NIM, Colab, Modal, Inference.net grants) reliable. Largest models (River-1, Agnes Pro, LLaDA Air, MAGI-2) multi-GPU/API with day-0 serving.
+
+5. **Real-time media and voice advances**  
+   MAGI-2 open video, Qwen-Audio-4 full-duplex, and related generative tools.
+
+[Prior historical theme sections retained below for continuity.]
 
 ## Dominant Themes (late-Dec 2026, updated Dec 31)
 
@@ -22,24 +41,5 @@ High-level themes. Updated when the landscape shifts; not a daily dump.
 
 5. **Image consistency and real-time audio/voice advances**  
    Qwen-Image-3.5 (100+ round editing consistency) and Qwen-Audio-4 (full-duplex Live + multi-lang TTS/ASR) push practical generative media and voice agents.
-
-[Prior historical theme sections retained below for continuity.]
-
-## Dominant Themes (late-Dec 2026, updated Dec 30)
-
-1. **Open full-duplex / omni-modal agents under permissive licenses**  
-   OpenBMB MiniCPM-o 5.5 (35B-A3B Apache-2.0 full-duplex live video+audio agent with tool-calling) and inclusionAI LLaDA3.0-Live (speech-to-speech) mark practical open real-time interaction. Combined with prior Ling-3.3-flash multimodal MoE and DM1-Flash robotics, Chinese labs continue flooding high-quality open drops.
-
-2. **Open joint video+audio generation and efficient local architectures**  
-   Sand.ai MAGI-2 (482B/~27B-active MoE open weights for synchronized video+audio) advances generative media. Marlin recurrent KV memory models and Neutrino-2 extreme compression keep long-context and looped architectures practical on consumer hardware. GLM-5.4 Loop Transformer remains a flagship.
-
-3. **Agent-driven world models, embodied coding agents, and real-time systems**  
-   Research on GWM-Elysium agent-driven omni world models, Coding-WAM (coding agents building simulation twins for robot success lifts), and full-duplex interaction. RSIBench-style harness self-improvement continues.
-
-4. **Local agentic models + stable free compute**  
-   MiniCPM-o, Marlin, Muse Glimmer, and compressed models keep high-capability agents on consumer/edge hardware. Free tiers (Kaggle ~30h/week, HF ZeroGPU, NVIDIA NIM free endpoints, Colab, Modal) remain reliable. Large models (MAGI-2, Ling, GLM) need multi-GPU or API but have day-0 serving.
-
-5. **Agent infrastructure maturity and open research models**  
-   Memory systems, harness design, verification, and long-horizon self-improvement continue to dominate research focus. Japanese open models and specialized domain advances persist.
 
 [Prior historical theme sections retained below for continuity.]

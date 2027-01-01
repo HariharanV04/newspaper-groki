@@ -24,14 +24,14 @@ Curated AI news, model releases, research, and developer tools — maintained as
 3. **Append** a short dated delta to the current month’s file under `archive/`.
 4. Do **not** create a new dated `.md` for every day.
 
-## Latest highlights (as of 2026-12-31)
+## Latest highlights (as of 2027-01-01)
 
-- **inclusionAI LLaDA3.0-Air-Preview** — 125B-A5.5B MIT vision-language MoE with block-diffusion self-speculative decoding (3×+ speedups); strong AIME/GPQA/Terminal-Bench scores.
-- **OpenBMB MiniCPM-o 5.5** — 35B-A3B Apache-2.0 full-duplex omni-modal agent (live video+audio + tools); runs on M4 iPad.
-- **China Telecom Xing4.1-Flash** — 285B/17B-active Apache-2.0 MoE for agentic coding, 1M context, Ascend-trained.
-- **Qwen-Image-3.5** — API model for consistent 100+ round image editing with multi-reference control.
-- **HF trending** — TinyASR #1; MiniCPM-o rising fast; MAGI-2, Ling-3.3-flash, GLM-5.4 strong.
-- **Research** — Agents rewriting model weights, GWM-Elysium world models, cost-aware agentic planning (DECAF), SQL action spaces.
-- **Free GPUs / tools** — Kaggle (~30h/week), HF ZeroGPU, Modal, Colab, free API routes all stable. Fireworks free training through Jan 7.
+- **River AI River-1-Base** — 2.66T/52.8B-active open MoE base with 1M context; small-team trained on GB300s; largest downloadable open model.
+- **Agnes AI Agnes 3.1 Flash & Pro** — Multimodal MoEs with 1M context, tool calling; Flash Apache-2.0 and practical to run.
+- **xAI Grok 5 beta** — 1.8T looped transformer for engineering/coding; trained on 100T tokens.
+- **inclusionAI LLaDA3.0-Air-Preview** — 124B-A5.5B MIT VLM with self-speculative decoding (3×+ speedups); strong benchmarks.
+- **HF trending** — Neutrino-2, MiniCPM-o 5.5, Qwen4 variants, Muse-Glimmer, MAGI-2 strong.
+- **Research** — WoRV-0 robot control from sim, agent self-evolution (Reelvolve), looped LMs (Dory2.0), physical understanding via code.
+- **Free GPUs / tools** — Kaggle (~30h/week), HF ZeroGPU, Modal, Colab, Inference.net grants stable. Fireworks free training through Jan 7.
 
 See [CURRENT.md](CURRENT.md) for the full snapshot.

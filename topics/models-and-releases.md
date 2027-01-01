@@ -2,9 +2,36 @@
 
 Living document. New entries go at the top. Older entries are refined or marked superseded rather than duplicated.
 
-**Last refined:** 2026-12-31
+**Last refined:** 2027-01-01
 
 ---
+
+## New / Stabilizing Infrastructure (Jan 1 / Dec 31)
+
+### River AI River-1-Base (weights open Dec 31)
+- **Type:** 2.66T total / 52.8B-active MoE base model. River Open Model License (commercial + fine-tuning OK). Native 1M context. Trained by 4 people in ~60 days on 2,304 GB300s (15.42T tokens).
+- **Role:** Largest open downloadable model; claims strong performance vs higher-compute open peers. Raw base checkpoint.
+- **Status:** Weights on HF (~5.32 TB BF16 shards). Datacenter-scale.
+
+### Agnes AI Agnes 3.1 Pro & Flash (weights open Dec 31)
+- **Type:** Multimodal MoEs (text/image/video, 1M ctx, tool calling, selectable thinking). Flash: Apache-2.0, ~42B/4.4B-active + host n-gram table. Pro: custom license, ~147B/8.3B-active + larger table (~198B total).
+- **Role:** Practical open multimodal agents; Flash runnable on multi-GPU workstations. Strong maker coding/GPQA scores.
+- **Status:** Weights on HF. Flash more accessible.
+
+### xAI Grok 5 beta (announced Dec 31)
+- **Type:** 1.8T looped transformer for engineering/coding/knowledge work. Trained on 100T tokens / 220k GPUs in 11 days.
+- **Role:** Frontier closed/beta model claiming SpaceX/Tesla engineering leadership.
+- **Status:** Beta release; not open weights.
+
+### inclusionAI LLaDA3.0-Air-Preview (refined)
+- **Type:** 124B/5.5B-active MIT VLM with self-speculative decoding (3.27× claimed speedup).
+- **Role:** Strong open reasoning/coding/tool-use VLM with efficiency gains.
+- **Status:** Weights on HF (~233 GiB). SGLang support. High author benchmarks.
+
+### Continuing / refined
+- **Sand.ai MAGI-2**, **China Telecom Xing4.1-Flash**, **OpenBMB MiniCPM-o 5.5**, **Qwen-Audio-4**, **Kimi K3.2 Flash** remain strong. HF trending led by Neutrino-2, MiniCPM-o, Qwen4 variants, Muse-Glimmer, MAGI-2. 748 new models on Dec 31.
+
+[Prior sections from Dec 31 and earlier retained below for continuity.]
 
 ## New / Stabilizing Infrastructure (Dec 31)
 
@@ -32,35 +59,3 @@ Living document. New entries go at the top. Older entries are refined or marked 
 - **HF trending (Dec 31)**: TinyASR #1, MiniCPM-o rising rapidly, MAGI-2 and Ling-3.3-flash solid. Chinese opens continue to dominate.
 
 [Prior sections from Dec 30 and earlier retained below for continuity.]
-
-## New / Stabilizing Infrastructure (Dec 30)
-
-### OpenBMB MiniCPM-o 5.5 (weights open Dec 29)
-- **Type:** 35B-A3B MoE full-duplex omni-modal agent. Apache-2.0. Continuous live video + audio perception while speaking, reasoning, and tool-calling (barge-in support).
-- **Role:** Practical open full-duplex agent. Day-0 vLLM-Omni / SGLang-Omni / llama.cpp-omni. Runs on M4 iPad (~7.58 GiB). Strong author-reported Omni-StreamingEval / FDB scores.
-- **Status:** Weights + guides on HF/ModelScope. First fully open full-duplex omni agent.
-
-### inclusionAI LLaDA3.0-Live (open Dec 28-29)
-- **Type:** Full-duplex speech-to-speech (zh/en). 7.9B MoE Thinker (1.3B active) + streaming encoder + Talker.
-- **Role:** Listens while speaking; clean interruption (~990 ms). Top HF Daily Papers. Claims strong conversational quality.
-- **Status:** ~22 GB weights on HF. Serving recipe available.
-
-### Sand.ai MAGI-2 (weights open Dec 28)
-- **Type:** 482B / ~27B-active MoE joint video + synchronized audio.
-- **Role:** Open T2V/I2V/R2V at 540p/720p. Inference code released.
-- **Status:** Major open generative video model. Higgsfield MAGI-2 Pro post-trained (weights soon).
-
-### vLLM-SR mobius-1-flash & inclusionAI DT-OCR-1.0 & Simeron Marlin
-- **mobius-1-flash:** Apache-2.0 looped Transformer decision model (text/image/video/PDF classification/extraction, calibrated confidence, low VRAM).
-- **DT-OCR-1.0:** 0.8B Apache-2.0 document OCR (tables/formulas) from Qwen3.5.
-- **Marlin-4B/9B:** Apache-2.0 recurrent KV memory on looped LMs. Efficient local long-context (Marlin-4B ~2.6 GB Q4).
-
-### HF Diffusers 0.44.0 (Dec 29)
-- Ideogram 4.6 dev editing, experimental `diffusers serve` HTTP CLI, quantization paths, hybrid parallelism.
-
-### Continuing / refined
-- **inclusionAI Ling-3.3-flash**: Still strong multimodal MoE (MIT).
-- **Tencent Hy4.1-flash**: Trending efficient multimodal.
-- **HF trending (Dec 30)**: TinyASR #1, GLM-5.4 #2, MAGI-2 and MiniCPM-o rising. Chinese opens dominate.
-
-[Prior sections from Dec 29 and earlier retained below for continuity.]
