@@ -2,7 +2,7 @@
 
 Living reference for free/low-cost GPUs, hosting, inference stacks, and developer tooling. Quotas and offerings change; update entries in place.
 
-**Last refined:** 2027-01-01
+**Last refined:** 2027-01-02
 
 ---
 
@@ -36,11 +36,11 @@ Living reference for free/low-cost GPUs, hosting, inference stacks, and develope
 | **Fireworks AI** | Free training runs on select models | Inkling 2 Small and GLM-5.3-Flash free training through Jan 7, 2027 |
 | **Inference.net** | Up to $10k free compute | Grants for developers/researchers on open-source AI projects (added late Dec 2026). |
 
-**Notes (Jan 1):** Free GPU landscape remains stable. Kaggle continues as the most reliable weekly quota for training/experiments. Hugging Face ZeroGPU on Blackwell is excellent for short high-VRAM demos. NVIDIA NIM free endpoints cover many large open models. Inference.net grants expand free options for open projects. Day-0 local support (llama.cpp / Ollama / Unsloth / MLX / vLLM / SGLang / custom engines like Abyss) is strong for Agnes Flash, MiniCPM-o 5.5, Marlin, Neutrino-2, Muse Glimmer, and related. Large models (River-1-Base, Agnes Pro, LLaDA3 Air, Xing4.1-Flash, MAGI-2, Ling-3.3-flash, GLM-5.4) need multi-GPU or API; compressed/quant versions practical on consumer hardware. **Security:** Always verify third-party agent skills and tools.
+**Notes (Jan 2):** Free GPU landscape remains stable. Kaggle continues as the most reliable weekly quota for training/experiments. Hugging Face ZeroGPU on Blackwell is excellent for short high-VRAM demos. NVIDIA NIM free endpoints cover many large open models. Inference.net grants expand free options for open projects. Day-0 local support (llama.cpp / Ollama / Unsloth / MLX / vLLM / SGLang / custom engines) is strong for efficient models (Agnes Flash, MiniCPM-o 5.5, Marlin, Neutrino-2, Muse Glimmer, and related). Largest models (River-1-Base, Arcee Neo-Flash, Agnes Pro, LLaDA Air, MAGI-2) need multi-GPU or API; compressed/quant versions practical on consumer hardware. **Security:** Always verify third-party agent skills and tools.
 
 ## Hosting & Serving
 
-- Strong day-0 support continues for recent opens: Agnes 3.1 Flash, LLaDA3.0-Air-Preview / LLaDA3.0-Live (SGLang), MAGI-2, MiniCPM-o 5.5 (vLLM-Omni/SGLang-Omni/llama.cpp-omni), Marlin, Ling-3.3-flash (SGLang/vLLM), Hy4.1-flash, GLM-5.4, Muse Glimmer 1.5, DeepSeek V4.1 Flash, Qwen4 variants, Xing4.1-Flash.
+- Strong day-0 support continues for recent opens: Agnes 3.1 Flash, LLaDA3.0-Air-Preview / LLaDA3.0-Live (SGLang), MAGI-2, MiniCPM-o 5.5 (vLLM-Omni/SGLang-Omni/llama.cpp-omni), Marlin, Ling-3.3-flash (SGLang/vLLM), Hy4.1-flash, GLM-5.4, Muse Glimmer 1.5, DeepSeek V4.1 Flash, Qwen4 variants, Xing4.1-Flash. Neo and River bases primarily for multi-GPU research/fine-tuning.
 - Local stacks (llama.cpp, Ollama, Unsloth GGUFs, MLX, vLLM-Omni, Abyss) critical for edge and privacy use of new small/efficient models. Agnes Flash, MiniCPM-o and Marlin especially practical on Apple Silicon / consumer GPUs.
 - HF Spaces + ZeroGPU remain the best free high-end demo path.
 - Diffusers continue advancing local and browser generation paths.

@@ -2,9 +2,18 @@
 
 Living document of notable papers, findings, and directions. Entries are refined over time; new work is added at the top of relevant sections.
 
-**Last refined:** 2027-01-01
+**Last refined:** 2027-01-02
 
 ---
+
+## New Directions (Jan 2 / Jan 1)
+
+- **ABForge** (arXiv 2612.49973, HF Papers): Post-training (SFT + GRPO) of Qwen-3-8B for paper-grounded ablation design. Two tasks — Ablation Objective Identification and Ablation Experiment Synthesis — with audit-in-the-loop CoT synthesis that recovers omitted baselines/protocols. ABForge-8B shows large gains on Ablation-Eval and beats prior larger open models. Models and data released.
+- **DreamOne** (arXiv 2612.51192): Video-only test-time self-improvement for unified world-action models. Model generates candidate future videos for unseen robot tasks, self-filters successful trajectories via video understanding, and fine-tunes on the selected videos (no new action labels or physical interactions). Substantial reported gains on unseen tasks in simulation (LIBERO) and real-world Franka manipulation.
+- Other recent: MatDuet (agentic procedural material extraction from generative video), HiBlock (hierarchical block-size policy for diffusion LLMs), various agent evaluation and self-improvement works.
+- Themes: automated scientific reasoning and experiment design grounded in papers, video-only / imagination-based self-improvement for robotics and world models, continued focus on looped/sparse efficiency and agent systems.
+
+[Prior sections from Jan 1 and earlier retained below for continuity.]
 
 ## New Directions (Jan 1 / Dec 31)
 
@@ -12,10 +21,3 @@ Living document of notable papers, findings, and directions. Entries are refined
 - Themes: agent self-evolution and recursive improvement, sim-to-real robotics with memory/reasoning, looped and self-speculative architectures for efficiency, physical world understanding via code, verifiable and cost-aware agent systems.
 
 [Prior sections from Dec 31 and earlier retained below for continuity.]
-
-## New Directions (Dec 31)
-
-- **HF Daily Papers leaders / highly voted**: When Agents Can Rewrite Model Weights (coding agents edit model weights without gradients; limited pure reasoning gains but stronger on format control, training fault repair, and architecture restructuring); GWM-Elysium-v1 (agent-driven real-time omni streaming world models with audiovisual consistency); DECAF (cost-based dynamic agentic planning under budget constraints — searching for cheaper plans can exhaust the budget); SQLAct (SQL as a succinct, expressive action space for web agents); FocalRL and related methods improving agentic search/coding under fixed rollout budgets; PixelWorld and world-model comparisons; robotics privileged distillation approaches (Robota-PD).
-- Themes: agent self-modification (weights and harnesses), cost-aware and succinct action/planning spaces, interactive real-time world models, efficient RL for agents and robotics.
-
-[Prior sections from Dec 30 and earlier retained below for continuity.]

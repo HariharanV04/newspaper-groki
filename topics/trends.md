@@ -2,9 +2,28 @@
 
 High-level themes. Updated when the landscape shifts; not a daily dump.
 
-**Last refined:** 2027-01-01
+**Last refined:** 2027-01-02
 
 ---
+
+## Dominant Themes (early-Jan 2027, updated Jan 2)
+
+1. **Extreme-sparsity and looped MoEs under open licenses**  
+   River AI River-1-Base (2.66T/52.8B-active, 1M ctx, small-team trained) and Arcee Neo-Flash-Base / Neo-Lite-Base (426B looped / 206B with 65T tokens) push the largest open bases. Combined with Agnes 3.1 and LLaDA self-spec, open frontier-scale efficiency accelerates.
+
+2. **Base checkpoints + automated post-training research**  
+   Large recent releases are raw bases. Research like ABForge (paper-grounded ablation design on 8B) points toward more systematic experiment and post-training pipelines.
+
+3. **Open full-duplex / omni-modal agents and self-speculative/looped decoding**  
+   MiniCPM-o 5.5, LLaDA family, and Agnes continue practical real-time interaction and speed. Grok 5 beta as closed looped counterpart for engineering.
+
+4. **Agentic coding, computer-use, robotics, and world-model self-improvement**  
+   Xing4.1-Flash, SkyCUA, WoRV-0, DreamOne (video-only dreaming for unseen robot tasks), and related work. Interactive world models and agent self-evolution remain central.
+
+5. **Efficient local models + stable free compute**  
+   Agnes Flash, MiniCPM-o, Neutrino-2, Muse Glimmer keep high-capability on consumer/edge. Free tiers (Kaggle ~30h/week, HF ZeroGPU, NIM, Colab, Modal, Inference.net grants) reliable. Largest models (River-1, Neo-Flash, Agnes Pro, LLaDA Air, MAGI-2) multi-GPU/API with day-0 serving.
+
+[Prior historical theme sections retained below for continuity.]
 
 ## Dominant Themes (early-Jan 2027, updated Jan 1)
 
@@ -22,24 +41,5 @@ High-level themes. Updated when the landscape shifts; not a daily dump.
 
 5. **Real-time media and voice advances**  
    MAGI-2 open video, Qwen-Audio-4 full-duplex, and related generative tools.
-
-[Prior historical theme sections retained below for continuity.]
-
-## Dominant Themes (late-Dec 2026, updated Dec 31)
-
-1. **Open full-duplex / omni-modal agents and self-speculative decoding**  
-   OpenBMB MiniCPM-o 5.5 (Apache-2.0 live video+audio agent) and inclusionAI LLaDA family (LLaDA3.0-Live S2S + LLaDA3.0-Air-Preview VLM with block-diffusion self-spec) deliver practical open real-time interaction and speedups under permissive licenses. Chinese labs continue high-volume quality open drops.
-
-2. **Agentic coding MoEs and domestic chip training**  
-   China Telecom Xing4.1-Flash (285B/17B-active Apache-2.0, 1M context, Ascend-trained) joins Ling-3.3-flash, Hy4.1-flash, and others as strong open agentic options. Continued Chinese open dominance on HF trending.
-
-3. **Interactive world models, agent self-modification, and cost-aware planning**  
-   Research on GWM-Elysium agent-driven omni world models, agents rewriting model weights, DECAF budget-constrained planning, and SQL action spaces. Full-duplex systems and embodied agents remain hot.
-
-4. **Efficient local models + stable free compute**  
-   MiniCPM-o, Marlin, Neutrino-2, Muse Glimmer, and compressed models keep high-capability agents on consumer/edge hardware. Free tiers (Kaggle ~30h/week, HF ZeroGPU, NVIDIA NIM free endpoints, Colab, Modal) remain reliable. Large models (LLaDA Air, Xing, MAGI-2, Ling, GLM) need multi-GPU or API but have day-0 serving.
-
-5. **Image consistency and real-time audio/voice advances**  
-   Qwen-Image-3.5 (100+ round editing consistency) and Qwen-Audio-4 (full-duplex Live + multi-lang TTS/ASR) push practical generative media and voice agents.
 
 [Prior historical theme sections retained below for continuity.]
